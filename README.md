@@ -16,7 +16,6 @@ Modpack para **Minecraft 26.1.2** com **NeoForge 26.1.2.130**.
 |---|---|
 | `config/` | Configurações dos mods |
 | `kubejs/` | Scripts de receitas e ajustes do pack |
-| `defaultconfigs/` | Configurações padrão |
 | `MODS.txt` | Lista dos mods |
 | `CHANGELOG.md` | Histórico de mudanças |
 
