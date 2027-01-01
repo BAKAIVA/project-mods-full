@@ -1,0 +1,272 @@
+{
+  id: "0B57A5AC3A9EC11A",
+  group: "0EE7CECC811EDFB1",
+  order_index: 0,
+  icon: {
+    id: "avaritia:extreme_crafting_table",
+    count: 1,
+  },
+  filename: "crafting_tables",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "avaritia:extreme_crafting_table",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "1944CE827F7BD358",
+      ],
+      size: 2.0,
+      id: "5229780AE6185E64",
+      tasks: [
+        {
+          id: "25021A41F86B1545",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "25354E667BA534E6",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: 2.2,
+      y: 0.0,
+      dependencies: [
+        "5229780AE6185E64",
+      ],
+      size: 1.0,
+      id: "1D349EB2A72D8A56",
+      tasks: [
+        {
+          id: "1595AB095FD02D7C",
+          type: "item",
+          item: {
+            id: "avaritia:compressed_crafting_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "071D9FE271BBC645",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0C8DD79DD187A45C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 3.8,
+      y: 0.0,
+      dependencies: [
+        "1D349EB2A72D8A56",
+      ],
+      size: 1.0,
+      id: "5441F9C6156FA2F9",
+      tasks: [
+        {
+          id: "2DA8069EB13ADEE2",
+          type: "item",
+          item: {
+            id: "avaritia:double_compressed_crafting_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "16775965A76D2266",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "351F0D0AD2E0C022",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 5.4,
+      y: -1.4,
+      dependencies: [
+        "5441F9C6156FA2F9",
+      ],
+      size: 1.0,
+      id: "39A8BD2EF95113EB",
+      tasks: [
+        {
+          id: "7329C354D4552EF8",
+          type: "item",
+          item: {
+            id: "avaritia:end_crafting_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "75C01EEEA0781A8D",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "67CDDCA6E06E6985",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 5.4,
+      y: 1.4,
+      dependencies: [
+        "5441F9C6156FA2F9",
+      ],
+      size: 1.0,
+      id: "09C68808FDACD9D6",
+      tasks: [
+        {
+          id: "3A31F7CD0E3E2D40",
+          type: "item",
+          item: {
+            id: "avaritia:diamond_lattice",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3E3E94F6A12E2158",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "54A356275D43BC12",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 1.4,
+      dependencies: [
+        "09C68808FDACD9D6",
+      ],
+      size: 1.0,
+      id: "1B954DE462B2FAD8",
+      tasks: [
+        {
+          id: "0F9ED3669AF1B504",
+          type: "item",
+          item: {
+            id: "avaritia:crystal_matrix_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4ED349C71E4214A4",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2C0CC133D29D3D6C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 8.6,
+      y: 1.4,
+      dependencies: [
+        "1B954DE462B2FAD8",
+      ],
+      size: 1.0,
+      id: "02BF91D76F51040C",
+      tasks: [
+        {
+          id: "244EB969B0231970",
+          type: "item",
+          item: {
+            id: "avaritia:crystal_matrix",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "36CFB40BA3AEFFB1",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6FB14417557B4690",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 10.4,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "02BF91D76F51040C",
+        "5441F9C6156FA2F9",
+      ],
+      size: 2.0,
+      id: "5DD2EB709A0996F4",
+      tasks: [
+        {
+          id: "0F8B6362822D785E",
+          type: "item",
+          item: {
+            id: "avaritia:extreme_crafting_table",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4DE5CF8A842DF588",
+          type: "xp",
+          xp: 100,
+        },
+        {
+          id: "2950108701DC8C19",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

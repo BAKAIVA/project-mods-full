@@ -1,0 +1,881 @@
+{
+  id: "3FFC40E4DBC4F695",
+  group: "0EE7CECC811EDFB1",
+  order_index: 5,
+  icon: {
+    id: "kubejs:fragmento_aventura",
+    count: 1,
+  },
+  filename: "fragment_adventure",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "kubejs:fragmento_aventura",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "27BC39CCF447BEE1",
+        "5DD2EB709A0996F4",
+      ],
+      size: 2.0,
+      id: "015000C57183EF45",
+      tasks: [
+        {
+          id: "0C4A58F86A88097C",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "5F4704B43AFEF28D",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 2.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "012412146910195D",
+      tasks: [
+        {
+          id: "12AAA4FA6922BE8B",
+          type: "item",
+          item: {
+            id: "apotheosis:godforged_pearl",
+            count: 1,
+          },
+          count: 11,
+        },
+      ],
+      rewards: [
+        {
+          id: "2886BD1CDC38FD2E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "54B57618BD7D6690",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 2.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "294B3B8E1FD65839",
+      tasks: [
+        {
+          id: "3DDCA4FC51E1A587",
+          type: "item",
+          item: {
+            id: "apotheosis:sigil_of_supremacy",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "022272016EF0D18C",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "676C7903F2A38CAE",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 2.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "6EA9D397CB5A3BEF",
+      tasks: [
+        {
+          id: "46C3156EA4A937DB",
+          type: "item",
+          item: {
+            id: "iceandfire:dragonsteel_fire_ingot",
+            count: 1,
+          },
+          count: 6,
+        },
+      ],
+      rewards: [
+        {
+          id: "3FCADC7ECE91B8AD",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0E0CE33D2FFC045B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 2.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "1A47766A416C3A31",
+      tasks: [
+        {
+          id: "36C9E2479DE813E6",
+          type: "item",
+          item: {
+            id: "iceandfire:dragonsteel_ice_ingot",
+            count: 1,
+          },
+          count: 3,
+        },
+      ],
+      rewards: [
+        {
+          id: "6A0EF80D37DBC18B",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "214DEB04C6687A58",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 2.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "184E86DC0407E4B0",
+      tasks: [
+        {
+          id: "60F0354E9E830F22",
+          type: "item",
+          item: {
+            id: "iceandfire:dragonsteel_lightning_ingot",
+            count: 1,
+          },
+          count: 3,
+        },
+      ],
+      rewards: [
+        {
+          id: "259400AFF72F5D2C",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "25A464C718846C98",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 3.75,
+      y: 2.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "4E80045D2F4E78BA",
+      tasks: [
+        {
+          id: "67F57C066FC8E78D",
+          type: "item",
+          item: {
+            id: "iceandfire:fire_dragon_heart",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "31AD848CAF44FA24",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7BBA03AF6D8690F0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 3.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "03028A26ACA951F1",
+      tasks: [
+        {
+          id: "3DAE46D2521F0EE5",
+          type: "item",
+          item: {
+            id: "iceandfire:hydra_heart",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "19BF196B69C94C91",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "381B7A6B8EE32791",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 3.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "46BD7593BBCF8D98",
+      tasks: [
+        {
+          id: "263154ECFEF69223",
+          type: "item",
+          item: {
+            id: "iceandfire:ice_dragon_heart",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1FF093730603D9C2",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7224D6B0608D8D60",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 3.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "04997A7D87EEEC4C",
+      tasks: [
+        {
+          id: "7530F5AF4E03313D",
+          type: "item",
+          item: {
+            id: "iceandfire:lightning_dragon_heart",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6A44B08D0C1241F7",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "40DB8756159E80AA",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 3.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "63D284522FFBFB57",
+      tasks: [
+        {
+          id: "1832457CFDC27C10",
+          type: "item",
+          item: {
+            id: "minecraft:heavy_core",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5C6F8C30F9BDC3C1",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "30250C99C482A016",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 3.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "5E4035707852F856",
+      tasks: [
+        {
+          id: "13B3802674EB1C4C",
+          type: "item",
+          item: {
+            id: "minecraft:nether_star",
+            count: 1,
+          },
+          count: 12,
+        },
+      ],
+      rewards: [
+        {
+          id: "519AF53A7653F555",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "630815A647849FC9",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 3.75,
+      y: 3.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "778E77E3689370B3",
+      tasks: [
+        {
+          id: "26D5A74B95D19CA6",
+          type: "item",
+          item: {
+            id: "twilightforest:alpha_yeti_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0F101620B409D5E5",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "662D2FAD9DF7DCBE",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 5.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "494F0BBD3DC0774F",
+      tasks: [
+        {
+          id: "63BE1E1ECC04C9D7",
+          type: "item",
+          item: {
+            id: "twilightforest:carminite",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "35F943A3F00BA4B4",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2AEDC251C0C0D25E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 5.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "3CE3958D58866CE1",
+      tasks: [
+        {
+          id: "280CE01E4251D5E8",
+          type: "item",
+          item: {
+            id: "twilightforest:fiery_blood",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "245EEB0E570AAF37",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "365AE13871819A35",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 5.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "0E5C64F0C5BF0755",
+      tasks: [
+        {
+          id: "53D5C4247B0CF57E",
+          type: "item",
+          item: {
+            id: "twilightforest:fiery_tears",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "54B38806D2CBFE44",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "53A40054CD42EFE0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 5.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "1F8FB9DEB379C1B2",
+      tasks: [
+        {
+          id: "49E3086529938DA6",
+          type: "item",
+          item: {
+            id: "twilightforest:hydra_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "34F175B8790C3D36",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "780F60C34B1B8D5F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 5.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "04A18630964EE739",
+      tasks: [
+        {
+          id: "6FB44DF23944E54F",
+          type: "item",
+          item: {
+            id: "twilightforest:knight_phantom_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "08AC2AD48B8186E4",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4707CCE7309A6999",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 3.75,
+      y: 5.0,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "35E53B25C95F1FAB",
+      tasks: [
+        {
+          id: "3A6C9B09F03A04C2",
+          type: "item",
+          item: {
+            id: "twilightforest:knightmetal_ingot",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "729C02A09443F7D5",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "29E048CC52E81914",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 6.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "7736537E70609F0E",
+      tasks: [
+        {
+          id: "3F720AF4D3176148",
+          type: "item",
+          item: {
+            id: "twilightforest:lich_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2794C45AFBE0592E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "72FF6426F2F60204",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 6.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "5EBDDA6E388FA807",
+      tasks: [
+        {
+          id: "50D317003E5E9F7F",
+          type: "item",
+          item: {
+            id: "twilightforest:minoshroom_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3ED47F6CD04AEC52",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0D5307F3A1AD2B4B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 6.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "01DDAA1B2747C157",
+      tasks: [
+        {
+          id: "765FFF87E8A0C43E",
+          type: "item",
+          item: {
+            id: "twilightforest:naga_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2353D997E661B2FC",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "290503E535673DCB",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 6.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "5396DE1353525A59",
+      tasks: [
+        {
+          id: "3710E81413C1A4C3",
+          type: "item",
+          item: {
+            id: "twilightforest:quest_ram_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4C8D0A3FE59F709A",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "00D8D18DEE427F8B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 6.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "403F3D280C0B7296",
+      tasks: [
+        {
+          id: "671AA746F9D71818",
+          type: "item",
+          item: {
+            id: "twilightforest:snow_queen_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "069CA1631E8F386E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7B2E716945843726",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 3.75,
+      y: 6.5,
+      dependencies: [
+        "015000C57183EF45",
+      ],
+      size: 1.0,
+      id: "58A24E6A7DB98F6C",
+      tasks: [
+        {
+          id: "458F336BCAB94E7B",
+          type: "item",
+          item: {
+            id: "twilightforest:ur_ghast_trophy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29558F77AC97116F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0C7FAA9B5537D2E7",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 8.8,
+      shape: "pentagon",
+      dependencies: [
+        "012412146910195D",
+        "294B3B8E1FD65839",
+        "6EA9D397CB5A3BEF",
+        "1A47766A416C3A31",
+        "184E86DC0407E4B0",
+        "4E80045D2F4E78BA",
+        "03028A26ACA951F1",
+        "46BD7593BBCF8D98",
+        "04997A7D87EEEC4C",
+        "63D284522FFBFB57",
+        "5E4035707852F856",
+        "778E77E3689370B3",
+        "494F0BBD3DC0774F",
+        "3CE3958D58866CE1",
+        "0E5C64F0C5BF0755",
+        "1F8FB9DEB379C1B2",
+        "04A18630964EE739",
+        "35E53B25C95F1FAB",
+        "7736537E70609F0E",
+        "5EBDDA6E388FA807",
+        "01DDAA1B2747C157",
+        "5396DE1353525A59",
+        "403F3D280C0B7296",
+        "58A24E6A7DB98F6C",
+      ],
+      size: 2.0,
+      id: "2E0192C3B7EAD07A",
+      tasks: [
+        {
+          id: "12029FC391CB9BAA",
+          type: "item",
+          item: {
+            id: "kubejs:fragmento_aventura",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "40984C9656A2B040",
+          type: "xp",
+          xp: 200,
+        },
+        {
+          id: "5C7551A6B792F532",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

@@ -937,6 +937,50 @@
 		# Default: 3
 		# Range: 1 ~ 10000000
 		MYSTIC_STAFF_AOE_DELAY = 3
+		#Ticks from pressing use to firing. Releasing early locks in the charge.
+		# Default: 17
+		# Range: 1 ~ 1200
+		BURST_BEAM_DELAY = 17
+		#Ticks the beam remains visible after firing. Each target takes damage once per shot.
+		# Default: 12
+		# Range: 1 ~ 1200
+		BURST_BEAM_DURATION = 12
+		#Beam length in blocks at minimum charge.
+		# Default: 15.0
+		# Range: 0.0 ~ 512.0
+		BURST_BEAM_MIN_RANGE = 15.0
+		#Beam length in blocks at full charge. Terrain can stop the beam sooner.
+		# Default: 120.0
+		# Range: 0.0 ~ 512.0
+		BURST_BEAM_MAX_RANGE = 120.0
+		#Beam diameter in blocks at minimum charge.
+		# Default: 1.2
+		# Range: 0.01 ~ 16.0
+		BURST_BEAM_MIN_WIDTH = 1.2
+		#Beam diameter in blocks at full charge. Width also determines which targets the beam hits.
+		# Default: 2.1
+		# Range: 0.01 ~ 16.0
+		BURST_BEAM_MAX_WIDTH = 2.1
+		#Either a fraction of the max mana (if scaling) or a flat damage value at full charge
+		# Default: 0.006
+		# Range: 0.0 ~ 1.0E8
+		BURST_BEAM_FACTOR = 0.006
+		#Whether the damage is flat or scales with the caster's max mana
+		BURST_BEAM_SCALES = true
+		#Mana spent on a one-tick burst beam shot.
+		# Default: 2500
+		# Range: 0 ~ 100000000
+		BURST_BEAM_MIN_MANA = 2500
+		#Mana spent at full charge. The cost increases linearly from the minimum mana cost as the caster holds use.
+		# Default: 4000
+		# Range: 0 ~ 100000000
+		BURST_BEAM_MANA = 4000
+		#Radius in blocks of the endpoint blast in Burst Beam Mode (Terrain Damage).
+		# Default: 4
+		# Range: 1 ~ 32
+		BURST_BEAM_BLAST_RADIUS = 4
+		#Enables block damage from the endpoint blast in Burst Beam Mode (Terrain Damage).
+		BURST_BEAM_TERRAIN = true
 
 	[mystic.beam]
 		#Mystic Staff Beam Mana Per Tick
@@ -985,6 +1029,18 @@
 		RHO_AIAS_KILL_DEBUG = false
 		#Whether Rho Aias boops all the time or just when caster sneaking
 		RHO_AIAS_SNEAK_BOOP = true
+		#Construct mana per second at minimum size
+		# Default: 5
+		# Range: 0 ~ 1000000
+		RHO_AIAS_CONSTRUCT_MANA_PER_SECOND = 5
+		#Maximum Construct scale relative to the size of the Rho Aias Projection
+		# Default: 10.0
+		# Range: 1.0 ~ 100.0
+		RHO_AIAS_CONSTRUCT_MAX_SCALE = 10.0
+		#Ticks to hold use for the Construct to reach maximum size
+		# Default: 1000
+		# Range: 1 ~ 72000
+		RHO_AIAS_CONSTRUCT_CHARGE_TICKS = 1000
 
 	[mystic."shared pain"]
 		#This is the cost of using the scroll

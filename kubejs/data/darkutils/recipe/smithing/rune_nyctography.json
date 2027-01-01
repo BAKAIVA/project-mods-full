@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:never"
+    }
+  ],
+  "type": "darkutils:smithing_font_name",
+  "template": "darkutils:rune_nyctography",
+  "base": "minecraft:stick",
+  "addition": "#minecraft:dyes",
+  "font": "nyctography:nyctography"
+}

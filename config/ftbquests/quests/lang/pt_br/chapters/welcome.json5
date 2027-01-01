@@ -1,0 +1,73 @@
+{
+  "quest.254EFAAABF3EE029.title": "&6Bem-vindo ao No Limits Project",
+  "quest.254EFAAABF3EE029.quest_desc": [
+    "Um pack &equase expert&r: todos os mods estão aqui, mas muitas máquinas importantes agora pedem &dcomponentes de progressão&r.",
+    "",
+    "Siga as fases em ordem e você nunca vai ficar travado.",
+    "",
+    "Marque esta quest para começar."
+  ],
+  "quest.69E0717BF478D485.title": "&dA Lenda Sem Limites",
+  "quest.69E0717BF478D485.quest_desc": [
+    "Há muito tempo, &bNatureza&r, &5Arcano&r, &7Indústria&r, &3Dados&r e &cAventura&r eram um só poder.",
+    "",
+    "Ele se partiu em &ecinco Fragments&r, cada um escondido atrás do domínio de um ramo inteiro de mods.",
+    "",
+    "Seu objetivo: dominar todos, reunir os Fragments na &cHephaestus Forge&r e forjar o &6&lNo Limits Core&r."
+  ],
+  "quest.4C8EEFE104C07FBE.title": "&aComo as Quests Funcionam",
+  "quest.4C8EEFE104C07FBE.quest_desc": [
+    "Os capítulos são divididos em &eFases&r. Cada fase crafta um &dcomponente&r, e esse componente libera máquinas novas.",
+    "",
+    "Faça em ordem: Fase 1 à Fase 9, depois os Fragments, depois o Core.",
+    "",
+    "Toda quest de uma fase mostra um item cuja receita &nmudou&r neste pack."
+  ],
+  "quest.1BEF1C0A169CB4BC.title": "&aUsando o JEI",
+  "quest.1BEF1C0A169CB4BC.quest_desc": [
+    "Aperte &eR&r sobre um item para ver a receita e &eU&r para ver os usos.",
+    "",
+    "Busca: &e@mod&r, &e#tag&r, &e$tooltip&r.",
+    "",
+    "&e💡&r Pesquise &e#criativo&r para ver todos os itens criativos que dá para craftar com o Core."
+  ],
+  "quest.545ADC5B2B7033EA.title": "&bCasas",
+  "quest.545ADC5B2B7033EA.quest_desc": [
+    "&e/sethome&r - salva sua casa (máx. 1)",
+    "&e/home&r - teleporta até ela",
+    "&e/delhome&r - apaga a casa",
+    "&e/listhomes&r - lista a casa"
+  ],
+  "quest.0F1634E724015D29.title": "&bSpawn e Teleporte Aleatório",
+  "quest.0F1634E724015D29.quest_desc": [
+    "&e/spawn&r - volta ao spawn (espera de 10s)",
+    "&e/rtp&r - local aleatório, ótimo para terreno novo (espera de 10 min)"
+  ],
+  "quest.167A04E8FA4A6D01.title": "&bBack e TPA",
+  "quest.167A04E8FA4A6D01.quest_desc": [
+    "&e/back&r - volta à última posição (espera de 30s)",
+    "&e/tpa <player>&r - pede para ir até um jogador",
+    "&e/tpahere <player>&r - chama o jogador até você",
+    "&e/tpaccept&r / &e/tpdeny&r"
+  ],
+  "quest.74CFF9261C451D5A.title": "&bWarps",
+  "quest.74CFF9261C451D5A.quest_desc": [
+    "&e/listwarps&r - mostra os warps do servidor",
+    "&e/warp <name>&r - teleporta para um",
+    "",
+    "Só operadores podem criar warps."
+  ],
+  "quest.5178A20EA7DF5CAA.title": "&bUtilidades",
+  "quest.5178A20EA7DF5CAA.quest_desc": [
+    "&e/trashcan&r - destrói itens que você não quer",
+    "&e/hat&r - veste o item que está na mão",
+    "&e/leaderboard&r - estatísticas dos jogadores",
+    "&e/kickme&r - desconecta você"
+  ],
+  "quest.46F52B78105BB2EA.title": "&bTimes e Chunks",
+  "quest.46F52B78105BB2EA.quest_desc": [
+    "&e/ftbteams party create <name>&r - jogue com amigos e compartilhe o progresso das quests.",
+    "",
+    "Abra o mapa do FTB Chunks (&eM&r) para marcar chunks e proteger sua base."
+  ]
+}

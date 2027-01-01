@@ -6,10 +6,10 @@ debug = false
 # Default: 256
 # Range: 3 ~ 256
 maxRowsStretch = 256
-searchBoxAutoSelected = false
 autocraftingNotification = true
 #Allowed Values: LIST, TREE
 autocraftingPreviewStyle = "LIST"
+searchFieldAutoSelected = false
 
 [cable]
 	# Default: 0
@@ -17,7 +17,7 @@ autocraftingPreviewStyle = "LIST"
 	energyUsage = 0
 
 [controller]
-	# Default: 1000
+	# Default: 4000
 	# Range: 1 ~ 9223372036854775807
 	energyCapacity = 1000
 
@@ -51,8 +51,10 @@ autocraftingPreviewStyle = "LIST"
 	sortingDirection = "ASCENDING"
 	#Allowed Values: QUANTITY, NAME, ID, LAST_MODIFIED
 	sortingType = "QUANTITY"
-	#Allowed Values: ALL, AUTOCRAFTABLE, NON_AUTOCRAFTABLE
+	#Allowed Values: ALL, AUTOCRAFTABLE, NON_AUTOCRAFTABLE, STORED
 	viewType = "ALL"
+	manualPins = true
+	automaticAutocraftingPins = true
 
 [craftingGrid]
 	# Default: 14
@@ -279,3 +281,23 @@ autocraftingPreviewStyle = "LIST"
 	# Default: 5
 	# Range: 0 ~ 9223372036854775807
 	cancelAllEnergyUsage = 5
+
+[networkMonitor]
+	# Default: 10
+	# Range: 0 ~ 9223372036854775807
+	energyUsage = 10
+	#Allowed Values: DEVICE_TYPE, DEVICE_CATEGORY, NONE
+	groupType = "DEVICE_TYPE"
+	viewType = ""
+	#Allowed Values: NAME, ENERGY_USAGE, INSERT_PRIORITY, EXTRACT_PRIORITY
+	sortingType = "ENERGY_USAGE"
+	#Allowed Values: ASCENDING, DESCENDING
+	sortingDirection = "DESCENDING"
+
+[wirelessNetworkMonitor]
+	# Default: 1000
+	# Range: 1 ~ 9223372036854775807
+	energyCapacity = 1000
+	# Default: 5
+	# Range: 0 ~ 9223372036854775807
+	openEnergyUsage = 5

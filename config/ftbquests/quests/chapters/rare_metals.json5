@@ -1,0 +1,403 @@
+{
+  id: "0F34213BCEB1A455",
+  group: "1AAC1E0002F19CE6",
+  order_index: 0,
+  icon: {
+    id: "allthemodium:unobtainium_vibranium_alloy_ingot",
+    count: 1,
+  },
+  filename: "rare_metals",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "allthemodium:allthemodium_ingot",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "1944CE827F7BD358",
+      ],
+      size: 2.0,
+      id: "79745FF62C922221",
+      tasks: [
+        {
+          id: "23FC612B971D10B6",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "5A373AE79C4C3DB6",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: 2.5,
+      y: 0.0,
+      dependencies: [
+        "79745FF62C922221",
+      ],
+      size: 1.0,
+      id: "7E2D7C3AD9E34900",
+      tasks: [
+        {
+          id: "0C652B5555B7707D",
+          type: "item",
+          item: {
+            id: "minecraft:netherite_ingot",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "22F298349CE916A8",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "449B9EDC9B9AA525",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 0.0,
+      dependencies: [
+        "7E2D7C3AD9E34900",
+      ],
+      size: 1.0,
+      id: "6F5A4B3CF0E84449",
+      tasks: [
+        {
+          id: "34942D5A69AFCBCE",
+          type: "item",
+          item: {
+            id: "allthemodium:allthemodium_ingot",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "0A0B58D7273E7EC7",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "71651757CD768348",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 6.5,
+      y: 0.0,
+      dependencies: [
+        "6F5A4B3CF0E84449",
+      ],
+      size: 1.0,
+      id: "78CAE906CDED4607",
+      tasks: [
+        {
+          id: "06EEF4D2CEB0C8AC",
+          type: "item",
+          item: {
+            id: "allthemodium:allthemodium_upgrade_smithing_template",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0068510F0CAC6A7E",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "7F7FA51A5400DD29",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 8.5,
+      y: 0.0,
+      dependencies: [
+        "78CAE906CDED4607",
+      ],
+      size: 1.0,
+      id: "4485CFC98A20CFB8",
+      tasks: [
+        {
+          id: "130C06F4443D6E2A",
+          type: "item",
+          item: {
+            id: "allthemodium:allthemodium_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "27C0B995E4C42509",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "6FA7EF5B072CE748",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 0.0,
+      dependencies: [
+        "4485CFC98A20CFB8",
+      ],
+      size: 1.0,
+      id: "18DCCB35EDD067C1",
+      tasks: [
+        {
+          id: "52C5E4F6DB7187FA",
+          type: "item",
+          item: {
+            id: "allthemodium:teleport_pad",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "70204E6C12A15D09",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "010F7EAC6A86EBF0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 12.5,
+      y: 0.0,
+      dependencies: [
+        "18DCCB35EDD067C1",
+      ],
+      size: 1.0,
+      id: "62616D1127519314",
+      tasks: [
+        {
+          id: "41D920872341AF7C",
+          type: "item",
+          item: {
+            id: "allthemodium:piglich_heart",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4F2B9EFD39219039",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "62C4AB63EB93B4E5",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 2.5,
+      y: 2.2,
+      dependencies: [
+        "62616D1127519314",
+      ],
+      size: 1.0,
+      id: "393760EEA0B8EE44",
+      tasks: [
+        {
+          id: "5804024B85525C6A",
+          type: "item",
+          item: {
+            id: "allthemodium:vibranium_ingot",
+            count: 1,
+          },
+          count: 3,
+        },
+      ],
+      rewards: [
+        {
+          id: "790DF6923736C0EB",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "669ED5BC19926208",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 4.5,
+      y: 2.2,
+      dependencies: [
+        "393760EEA0B8EE44",
+      ],
+      size: 1.0,
+      id: "0577DF1DE0026917",
+      tasks: [
+        {
+          id: "7371A4214FA7AEFA",
+          type: "item",
+          item: {
+            id: "allthemodium:vibranium_upgrade_smithing_template",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2F36ACEBAEECA3C2",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "7BD305596219C9A9",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 6.5,
+      y: 2.2,
+      dependencies: [
+        "0577DF1DE0026917",
+      ],
+      size: 1.0,
+      id: "132A67963E5B6A20",
+      tasks: [
+        {
+          id: "0DA68B0C9195104E",
+          type: "item",
+          item: {
+            id: "allthemodium:vibranium_pickaxe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5FE86E46EB9555DE",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "434A7A24EF1FA74E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 8.5,
+      y: 2.2,
+      dependencies: [
+        "132A67963E5B6A20",
+      ],
+      size: 1.0,
+      id: "7B173171DF88822E",
+      tasks: [
+        {
+          id: "233C944A20A3F81E",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_ingot",
+            count: 1,
+          },
+          count: 3,
+        },
+      ],
+      rewards: [
+        {
+          id: "3FBA17C60115B6BD",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "76C1FA1516DB4E91",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 10.5,
+      y: 2.2,
+      dependencies: [
+        "7B173171DF88822E",
+        "527A0080EDC48B51",
+      ],
+      size: 1.0,
+      id: "6D6858AF2FA6E949",
+      tasks: [
+        {
+          id: "3FB086E20F3BE64C",
+          type: "item",
+          item: {
+            id: "allthemodium:unobtainium_vibranium_alloy_ingot",
+            count: 1,
+          },
+          count: 3,
+        },
+      ],
+      rewards: [
+        {
+          id: "052542997FEC6BFE",
+          type: "xp",
+          xp: 25,
+        },
+        {
+          id: "1FF7CAF0B4271804",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

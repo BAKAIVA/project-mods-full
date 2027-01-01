@@ -68,6 +68,18 @@ cartDispenserDelay = 0
 changeDungeonLoot = true
 #An ordered list of mod ids from which the items will be chosen, which Railcraft does not add, and which are necessary for recipes based on tags to work.
 preferredOres = ["railcraft", "minecraft"]
+#Number of seconds a locking track in a train mode ignores the train it just released
+# Default: 10
+# Range: 1 ~ 60
+lockingTrackTrainDelay = 10
+#Diesel locomotive fuel tank capacity in buckets, min=4, default=16, max=64
+# Default: 16
+# Range: 4 ~ 64
+dieselLocomotiveTankCapacity = 16
+#Adjust the multiplier used when calculating diesel locomotive fuel use.
+# Default: 1.0
+# Range: 0.1 ~ 10.0
+dieselLocomotiveFuelConsumption = 1.0
 
 #High Speed Track Configuration
 [highSpeedTrack]
@@ -77,6 +89,7 @@ preferredOres = ["railcraft", "minecraft"]
 	# Range: 0.6 ~ 1.2
 	highSpeedTrackMaxSpeed = 1.0
 	#Add entity names to exclude them from explosions caused by high speed collisions
+	#Entity type tags are also accepted, prefixed with '#' (e.g. '#minecraft:arthropod')
 	highSpeedTrackIgnoredEntities = ["minecraft:bat", "minecraft:blaze", "minecraft:cave_spider", "minecraft:chicken", "minecraft:parrot", "minecraft:rabbit", "minecraft:spider", "minecraft:vex", "minecraft:bee"]
 
 [charge]
@@ -84,14 +97,17 @@ preferredOres = ["railcraft", "minecraft"]
 	# Default: 1.0
 	# Range: 0.2 ~ 10.0
 	lossMultiplier = 1.0
-	#Adjust the amount of power produced in a Turbine
+	#Multiplier for the charge a Steam Turbine produces per tick.
+	#Steam consumption is not affected.
 	# Default: 1.0
-	# Range: 0.10000000149011612 ~ 100.0
+	# Range: 0.1 ~ 100.0
 	turbinePowerMultiplier = 1.0
-	#Adjust the amount of energy output rate in a Turbine
+	#Multiplier for the maximum energy (FE/t) a Steam Turbine pushes
+	#into adjacent blocks. Raise it together with turbinePowerMultiplier
+	#if the extra charge should also reach FE consumers.
 	# Default: 1.0
-	# Range: 0.10000000149011612 ~ 100.0
-	turbineEnergyPowerRateMultiplier = 1.0
+	# Range: 0.1 ~ 100.0
+	turbineEnergyOutputRateMultiplier = 1.0
 
 [steam]
 	#Adjust the heat value of Fuel in a Boiler
@@ -102,3 +118,23 @@ preferredOres = ["railcraft", "minecraft"]
 	# Default: 1.0
 	# Range: 0.20000000298023224 ~ 6.0
 	fuelPerSteamMultiplier = 1.0
+	#Change to 'false' to stop boilers, also the ones of steam locomotives, from exploding
+	#when water is added while they are superheated and empty
+	boilersExplode = true
+
+#Ore generation. Changes only affect chunks generated afterwards.
+[worldgen]
+	#Generate lead ore in new chunks
+	leadOre = true
+	#Generate tin ore in new chunks
+	tinOre = true
+	#Generate sulfur ore in new chunks
+	sulfurOre = true
+	#Generate zinc ore in new chunks
+	zincOre = true
+	#Generate nickel ore in new chunks
+	nickelOre = true
+	#Generate silver ore in new chunks
+	silverOre = true
+	#Generate saltpeter ore in new chunks
+	saltpeterOre = true

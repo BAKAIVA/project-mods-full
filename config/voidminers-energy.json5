@@ -1,0 +1,166 @@
+{
+  "structureCheckInterval": 20,
+  "tempestAttractNaturalLightning": true,
+  "tempestCapturedBoltsVisualOnly": true,
+  "tempestCollector": {
+    "rubetine": {
+      "capacity": 5000000,
+      "energyPerStrike": 250000,
+      "strikeChancePerTick": 0.0015,
+      "captureRadius": 48,
+      "rainfallCondenserFePerTick": 10,
+      "ionSiphonFePerTick": 2
+    },
+    "aurantium": {
+      "capacity": 10000000,
+      "energyPerStrike": 500000,
+      "strikeChancePerTick": 0.002,
+      "captureRadius": 56,
+      "rainfallCondenserFePerTick": 20,
+      "ionSiphonFePerTick": 4
+    },
+    "citrinetine": {
+      "capacity": 20000000,
+      "energyPerStrike": 1000000,
+      "strikeChancePerTick": 0.0025,
+      "captureRadius": 64,
+      "rainfallCondenserFePerTick": 40,
+      "ionSiphonFePerTick": 8
+    },
+    "verdium": {
+      "capacity": 40000000,
+      "energyPerStrike": 2000000,
+      "strikeChancePerTick": 0.003,
+      "captureRadius": 72,
+      "rainfallCondenserFePerTick": 80,
+      "ionSiphonFePerTick": 16
+    },
+    "azurine": {
+      "capacity": 80000000,
+      "energyPerStrike": 4000000,
+      "strikeChancePerTick": 0.0035,
+      "captureRadius": 80,
+      "rainfallCondenserFePerTick": 160,
+      "ionSiphonFePerTick": 32
+    },
+    "caerium": {
+      "capacity": 160000000,
+      "energyPerStrike": 8000000,
+      "strikeChancePerTick": 0.004,
+      "captureRadius": 88,
+      "rainfallCondenserFePerTick": 320,
+      "ionSiphonFePerTick": 64
+    },
+    "amethystine": {
+      "capacity": 320000000,
+      "energyPerStrike": 16000000,
+      "strikeChancePerTick": 0.0045000000000000005,
+      "captureRadius": 96,
+      "rainfallCondenserFePerTick": 640,
+      "ionSiphonFePerTick": 128
+    },
+    "rosarium": {
+      "capacity": 640000000,
+      "energyPerStrike": 32000000,
+      "strikeChancePerTick": 0.005,
+      "captureRadius": 104,
+      "rainfallCondenserFePerTick": 1280,
+      "ionSiphonFePerTick": 256
+    },
+    "ultimate": {
+      "capacity": 1280000000,
+      "energyPerStrike": 64000000,
+      "strikeChancePerTick": 0.0055,
+      "captureRadius": 112,
+      "rainfallCondenserFePerTick": 2560,
+      "ionSiphonFePerTick": 512
+    }
+  },
+  "tempestMastHeight": {
+    "rubetine": 8,
+    "aurantium": 10,
+    "citrinetine": 12,
+    "verdium": 14,
+    "azurine": 16,
+    "caerium": 18,
+    "amethystine": 20,
+    "rosarium": 22,
+    "ultimate": 24
+  },
+  "voidReservoir": {
+    "rubetine": {
+      "capacity": 50000000,
+      "maxTransferPerTick": 10000
+    },
+    "aurantium": {
+      "capacity": 400000000,
+      "maxTransferPerTick": 40000
+    },
+    "citrinetine": {
+      "capacity": 3200000000,
+      "maxTransferPerTick": 160000
+    },
+    "verdium": {
+      "capacity": 25600000000,
+      "maxTransferPerTick": 640000
+    },
+    "azurine": {
+      "capacity": 204800000000,
+      "maxTransferPerTick": 2560000
+    },
+    "caerium": {
+      "capacity": 1638400000000,
+      "maxTransferPerTick": 10240000
+    },
+    "amethystine": {
+      "capacity": 13107200000000,
+      "maxTransferPerTick": 40960000
+    },
+    "rosarium": {
+      "capacity": 104857600000000,
+      "maxTransferPerTick": 163840000
+    },
+    "ultimate": {
+      "capacity": 838860800000000,
+      "maxTransferPerTick": 655360000
+    }
+  },
+  "wirelessBaseRangeChunks": 50,
+  "cardsChunkLoad": true,
+  "cardsChunkLoadRadius": 0,
+  "chargeMain": true,
+  "chargeHotbar": true,
+  "chargeOffhand": true,
+  "chargeArmor": true,
+  "chargeCurios": true,
+  "wirelessMaxPerItemPerTick": 100000,
+  "wirelessMaxPerPlayerPerTick": 1000000,
+  "wirelessPriority": "LOWEST_PERCENT_FIRST",
+  "heatGainPerTick": {
+    "rubetine": 0.0,
+    "aurantium": 0.0,
+    "citrinetine": 0.0,
+    "verdium": 0.0,
+    "azurine": 0.005,
+    "caerium": 0.01,
+    "amethystine": 0.02,
+    "rosarium": 0.035,
+    "ultimate": 0.05
+  },
+  "machineHeatMultiplier": {
+    "tempest_collector": 0.5,
+    "solar_panel": 0.6,
+    "void_miner": 1.0
+  },
+  "passiveCoolingPerTick": 0.002,
+  "idleCoolingPerTick": 0.02,
+  "coolingPerPowerPerTick": 0.004,
+  "penaltyStartHeat": 50.0,
+  "minEfficiency": 0.25,
+  "coolingPower": {
+    "frost": 3,
+    "cryo": 6,
+    "stasis": 12,
+    "hydro": 1
+  }
+}

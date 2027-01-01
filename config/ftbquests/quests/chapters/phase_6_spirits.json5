@@ -1,0 +1,468 @@
+{
+  id: "2B9DD2A5B71C1052",
+  group: "710D85B1D573F7F3",
+  order_index: 5,
+  icon: {
+    id: "kubejs:runa_espiritual",
+    count: 1,
+  },
+  filename: "phase_6_spirits",
+  default_quest_shape: "",
+  default_hide_dependency_lines: true,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "kubejs:runa_espiritual",
+        count: 1,
+      },
+      x: -4.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "20557C5B590F8E8F",
+      ],
+      size: 2.0,
+      id: "3991CE3CE9A12327",
+      tasks: [
+        {
+          id: "5798F58BC2BB3929",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "3EDCD42E52109F6F",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: -1.4,
+      dependencies: [
+        "3991CE3CE9A12327",
+      ],
+      size: 1.0,
+      id: "5000EDF5FB942B6B",
+      tasks: [
+        {
+          id: "5A1AECB201234624",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:vinteum_dust",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "18CE71C7CAA8BAB5",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "116B060A074BB807",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 0.0,
+      dependencies: [
+        "3991CE3CE9A12327",
+      ],
+      size: 1.0,
+      id: "7EAE190C61C3E7D0",
+      tasks: [
+        {
+          id: "15CB72E08FD35D87",
+          type: "item",
+          item: {
+            id: "occultism:dictionary_of_spirits",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3DF80384C19625C5",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "11FE4B11BC774B45",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 1.4,
+      dependencies: [
+        "3991CE3CE9A12327",
+      ],
+      size: 1.0,
+      id: "16565E4D47754CEC",
+      tasks: [
+        {
+          id: "29DFADBBF5F1F2C0",
+          type: "item",
+          item: {
+            id: "occultism:otherstone",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "01A6AF3542CF09DB",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6ED745124324867A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 0.5,
+      y: 0.0,
+      shape: "pentagon",
+      dependencies: [
+        "5000EDF5FB942B6B",
+        "7EAE190C61C3E7D0",
+        "16565E4D47754CEC",
+      ],
+      size: 2.0,
+      id: "47B21FB72AC247A9",
+      tasks: [
+        {
+          id: "4EB176EE830E64CA",
+          type: "item",
+          item: {
+            id: "kubejs:runa_espiritual",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6C3B9620EC80E5BC",
+          type: "xp",
+          xp: 50,
+        },
+        {
+          id: "4B3B7EC4553ECE6C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -1.9500000000000002,
+      dependencies: [
+        "47B21FB72AC247A9",
+      ],
+      size: 1.0,
+      id: "21FF03F50635CCEA",
+      tasks: [
+        {
+          id: "67CBA661A80876DC",
+          type: "item",
+          item: {
+            id: "ae2:cell_component_16k",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "508749F3F72A5558",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "155B8EFD2862C05B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: -1.9500000000000002,
+      dependencies: [
+        "47B21FB72AC247A9",
+        "21FF03F50635CCEA",
+      ],
+      size: 1.0,
+      id: "79C99FCA5170333D",
+      tasks: [
+        {
+          id: "1A3058876A2D43E2",
+          type: "item",
+          item: {
+            id: "ae2:cell_component_64k",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4CEF6DD54E2A02E8",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6F6946D72110E5FD",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: -1.9500000000000002,
+      dependencies: [
+        "47B21FB72AC247A9",
+      ],
+      size: 1.0,
+      id: "538C063048527F56",
+      tasks: [
+        {
+          id: "2F3792A2E0278705",
+          type: "item",
+          item: {
+            id: "ae2:crafting_unit",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "62BF5C3F4A37BB7F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "32F248D0A09343B8",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: -1.9500000000000002,
+      dependencies: [
+        "47B21FB72AC247A9",
+      ],
+      size: 1.0,
+      id: "4E14D3D65E6E7E2F",
+      tasks: [
+        {
+          id: "181A05B1B807B49C",
+          type: "item",
+          item: {
+            id: "ae2:drive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "530D59A41544D3FC",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7043463C4826CCDE",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 8.2,
+      y: -1.9500000000000002,
+      dependencies: [
+        "47B21FB72AC247A9",
+      ],
+      size: 1.0,
+      id: "6491185363BF7832",
+      tasks: [
+        {
+          id: "4CA0440FAC66ED7D",
+          type: "item",
+          item: {
+            id: "ae2:pattern_provider",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3BF14042FC59B4FA",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7F2FEDA2740B0948",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 9.5,
+      y: -1.9500000000000002,
+      dependencies: [
+        "47B21FB72AC247A9",
+      ],
+      size: 1.0,
+      id: "15FA9C25A65001FE",
+      tasks: [
+        {
+          id: "0FC9978EE3CC1BD3",
+          type: "item",
+          item: {
+            id: "ae2:molecular_assembler",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "47A9EF35DFD22B7A",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "07AF7A5135118088",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -0.6500000000000001,
+      dependencies: [
+        "47B21FB72AC247A9",
+      ],
+      size: 1.0,
+      id: "122FEF903F3E5B9D",
+      tasks: [
+        {
+          id: "31A19B37B488D4EB",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:awakening_altar",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "725C3B95C4CF514C",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "3F7AFE48189E487F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.6499999999999999,
+      dependencies: [
+        "47B21FB72AC247A9",
+      ],
+      size: 1.0,
+      id: "1666224E6C0B20E5",
+      tasks: [
+        {
+          id: "52FEF697CC4E780F",
+          type: "item",
+          item: {
+            id: "occultism:golden_sacrificial_bowl",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "20AC1017F68D1107",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "79AA6BEE2A310349",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.9500000000000002,
+      dependencies: [
+        "47B21FB72AC247A9",
+      ],
+      size: 1.0,
+      id: "63B826B3EACC0CC9",
+      tasks: [
+        {
+          id: "378EA42E6481A7B7",
+          type: "item",
+          item: {
+            id: "theurgy:incubator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "23AC79FCFE3CB5BD",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7E3BDBD7555D19E3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

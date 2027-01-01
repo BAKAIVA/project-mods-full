@@ -1,0 +1,967 @@
+{
+  id: "7B6E70459BF9EE63",
+  group: "0EE7CECC811EDFB1",
+  order_index: 6,
+  icon: {
+    id: "mysticalagriculture:naga_trophy_seeds",
+    count: 1,
+  },
+  filename: "boss_seeds",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "mysticalagriculture:prosperity_seed_base",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      size: 2.0,
+      id: "30A66C9493AB08E2",
+      tasks: [
+        {
+          id: "111F62BE984E936D",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "6320D77B9DF81169",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: -6.4,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6FEAB2CAFF553696",
+      tasks: [
+        {
+          id: "4512D65DA73A0172",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:naga_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "67C77474D50B83AF",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "527D7F1BBFA4D4B0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -4.800000000000001,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7DF28295456CF476",
+      tasks: [
+        {
+          id: "4B988DAEEF32BA38",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:lich_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0D962C8D11A04C27",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2E8C46D082B2021E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -3.2,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "198E93C4CB8FCB53",
+      tasks: [
+        {
+          id: "596183471C6A352B",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:minoshroom_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0EFD70A95FD7D033",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "065F838F8691ADC3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -1.6,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "02EB60BD3D69EBD9",
+      tasks: [
+        {
+          id: "35B2CD9118B7DD60",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:hydra_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6CCAFD00ECA6DD7C",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "279D656558064C05",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "11E4993DA45E1F54",
+      tasks: [
+        {
+          id: "0403B4D5224E8E61",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:knight_phantom_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "74C761A7DD2118E1",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0169BB7D90386D6C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 1.6,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7A928BA836033B2E",
+      tasks: [
+        {
+          id: "29ED7278ADFEFE39",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:ur_ghast_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "522FEF2D9E5184D8",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "26180D58EF325335",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 3.2,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "1F108CBF25506AD0",
+      tasks: [
+        {
+          id: "560B1CA92673D714",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:alpha_yeti_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5954E29B75896196",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2997D72726F347B5",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 4.800000000000001,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "1EC0E13BF16DAA12",
+      tasks: [
+        {
+          id: "10B9CE60DD3E8FDC",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:snow_queen_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "73A564C74DE62902",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5E832AB60D05EBFB",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 6.4,
+      y: 2.2,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "4C54423FC072FA3B",
+      tasks: [
+        {
+          id: "793EFBDA581298BC",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:quest_ram_trophy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6325D7A96C400C17",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "68B511A270A78AB2",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -5.6000000000000005,
+      y: 3.8000000000000003,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "1CFD9FDAB7CB8E85",
+      tasks: [
+        {
+          id: "4B96DAB12F7147C7",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:fiery_blood_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "29B7AB5E8CC787BE",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "385FA443D0CC6F99",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -4.0,
+      y: 3.8000000000000003,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "46E55D4A7E3067F5",
+      tasks: [
+        {
+          id: "2DD84D152A75E3EF",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:fiery_tears_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17289967F7443B85",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "791F302E505C330B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -2.4000000000000004,
+      y: 3.8000000000000003,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "38692E88ABD08B81",
+      tasks: [
+        {
+          id: "6042664C4A17138E",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:fire_dragon_heart_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0086ABF5E9EE75BD",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2AD143478D11E88D",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -0.8,
+      y: 3.8000000000000003,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "4969212029DF4E0E",
+      tasks: [
+        {
+          id: "3A3A82F51CDD31A6",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:ice_dragon_heart_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3EA31F44F3DCDA46",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "22974083C10F2020",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 0.8,
+      y: 3.8000000000000003,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "54039DE853075A9D",
+      tasks: [
+        {
+          id: "1C8A80D126C2D72D",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:lightning_dragon_heart_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "10C9B73404444E5F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "62099AF796EFEE82",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 2.4000000000000004,
+      y: 3.8000000000000003,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "2108C0EA0CF46D8A",
+      tasks: [
+        {
+          id: "4AFB75C9871B86C7",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:hydra_heart_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4FA44DA90101D966",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5FB395B3D221A478",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 4.0,
+      y: 3.8000000000000003,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "3A0DA9E859635011",
+      tasks: [
+        {
+          id: "083C571B301B6C6D",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:godforged_pearl_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0D6AD721AB4B2455",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0971F4606047E214",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 5.6000000000000005,
+      y: 3.8000000000000003,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "4B8F2AA2324C315A",
+      tasks: [
+        {
+          id: "35BF7228F246DAB4",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:sigil_of_supremacy_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4BD9861C72616969",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "3563FC6D932862CC",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -4.0,
+      y: 5.4,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "1B1DEEFFBCA3AED0",
+      tasks: [
+        {
+          id: "758B74CF0F5874BB",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:air_sled_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "75BDB3122A92B87B",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "51554A0629778CDC",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -2.4000000000000004,
+      y: 5.4,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "67F59A553C7F22FE",
+      tasks: [
+        {
+          id: "3AAF81456B20F885",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:arcane_spell_book_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0C038342CA3DCC9E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6A6DCDE01D95CA07",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -0.8,
+      y: 5.4,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "47621BE68F6B56C6",
+      tasks: [
+        {
+          id: "4D4C77C7BF425953",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:earth_armor_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1FB638A50471F4F7",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7DAC4581A9873F7D",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 0.8,
+      y: 5.4,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "685526E182FBA338",
+      tasks: [
+        {
+          id: "3DF76499C07E276C",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:ender_boots_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "031430854F5D788E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7F87CA31BDB686C5",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 2.4000000000000004,
+      y: 5.4,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "4074CBD2280DED0C",
+      tasks: [
+        {
+          id: "13CB4892950D89FB",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:fire_antennae_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "51F9E0B4B7EF9F86",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "53D65E7580587285",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 4.0,
+      y: 5.4,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "5FC0C2B0C32630D1",
+      tasks: [
+        {
+          id: "386D4DE6C0A03CD9",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:life_ward_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "34C3424F405A8AB9",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "10D4BA5D8F33BE55",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -3.2,
+      y: 7.000000000000001,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "3F5F1B3733387C08",
+      tasks: [
+        {
+          id: "70EC79E2C35C64B3",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:lightning_charm_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "79DF299F349B8731",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7C46046DA197AA39",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: -1.6,
+      y: 7.000000000000001,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6F02CED6D6E49E9A",
+      tasks: [
+        {
+          id: "0203D8BADF237C6A",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:nature_scythe_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0E5FA176E8D78928",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1B35CB6034713698",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 7.000000000000001,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "4CED202F1899581A",
+      tasks: [
+        {
+          id: "156B5F1F3B6B7FAC",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:water_orbs_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2C2FC5676BFDE15D",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "407D605DCFEB428A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 1.6,
+      y: 7.000000000000001,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "1FCFCD7DC518674C",
+      tasks: [
+        {
+          id: "38F4C06EA0E47509",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:winters_grasp_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2ECC204EF1FFD2A6",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "3D27F568D7E1D186",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+    {
+      x: 3.2,
+      y: 7.000000000000001,
+      dependencies: [
+        "30A66C9493AB08E2",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "30969C0187456D31",
+      tasks: [
+        {
+          id: "25C5759ADDE14433",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:affinity_essence_seeds",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "38E532A2B990E6B3",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "049AFF2BCA5C4645",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 2394126588904765120,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

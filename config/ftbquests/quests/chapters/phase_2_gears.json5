@@ -1,0 +1,1567 @@
+{
+  id: "789AC26F7BE5E3DD",
+  group: "710D85B1D573F7F3",
+  order_index: 1,
+  icon: {
+    id: "kubejs:engrenagem_aprendiz",
+    count: 1,
+  },
+  filename: "phase_2_gears",
+  default_quest_shape: "",
+  default_hide_dependency_lines: true,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "kubejs:engrenagem_aprendiz",
+        count: 1,
+      },
+      x: -4.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "6F9DF27317489565",
+      ],
+      size: 2.0,
+      id: "48D31014C669B63A",
+      tasks: [
+        {
+          id: "457FA8B9B1689152",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "4261BA4E1BFE7B0F",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: -1.4,
+      dependencies: [
+        "48D31014C669B63A",
+      ],
+      size: 1.0,
+      id: "1F87194BEEB6E68F",
+      tasks: [
+        {
+          id: "646587F5B643A068",
+          type: "item",
+          item: {
+            id: "minecraft:iron_ingot",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "027453C906718967",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "60DCB4448C68D01B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 0.0,
+      dependencies: [
+        "48D31014C669B63A",
+      ],
+      size: 1.0,
+      id: "2F4269EB0DE997A9",
+      tasks: [
+        {
+          id: "26640C18AAE2E8E7",
+          type: "item",
+          item: {
+            id: "minecraft:copper_ingot",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "0A6B2E83A594BCB5",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "256AD2532D49608C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 1.4,
+      dependencies: [
+        "48D31014C669B63A",
+      ],
+      size: 1.0,
+      id: "5CFC73BBE1F6DA05",
+      tasks: [
+        {
+          id: "36A1E2363F13AA9A",
+          type: "item",
+          item: {
+            id: "minecraft:redstone_block",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "67B57F266B615741",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6ACF5DFA924A1CD2",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 0.5,
+      y: 0.0,
+      shape: "pentagon",
+      dependencies: [
+        "1F87194BEEB6E68F",
+        "2F4269EB0DE997A9",
+        "5CFC73BBE1F6DA05",
+      ],
+      size: 2.0,
+      id: "46B0870B41F20145",
+      tasks: [
+        {
+          id: "7E5A1CF55B9FB983",
+          type: "item",
+          item: {
+            id: "kubejs:engrenagem_aprendiz",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1586B3B4184AA33F",
+          type: "xp",
+          xp: 50,
+        },
+        {
+          id: "66E9089D866599F0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -6.5,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "2829697A9EC564C9",
+      tasks: [
+        {
+          id: "40D07B273558BCB6",
+          type: "item",
+          item: {
+            id: "energizedpower:basic_machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "52B10EDA9BD2F648",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0492C1FE5CFD8C4F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -5.2,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "76265BD29509CF15",
+      tasks: [
+        {
+          id: "4D438DEFF4F2C624",
+          type: "item",
+          item: {
+            id: "ironfurnaces:diamond_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7C0FA535A8D1E859",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "296D63A9485CAF83",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -3.9,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "27C88EA5E01E52B6",
+      tasks: [
+        {
+          id: "08F1EBD0AA43651F",
+          type: "item",
+          item: {
+            id: "justdirethings:generatort1",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "615C8FB66F9F5A54",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5C7933EB3E12D56C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "4885D19E4D867D28",
+      tasks: [
+        {
+          id: "3554152B8D6617C8",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:infusion_altar",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6CF1161EC083AD90",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1B9EAE59BEB655E7",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -1.2999999999999998,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "48CC5B71131C4326",
+      tasks: [
+        {
+          id: "5A809B39B1449FB8",
+          type: "item",
+          item: {
+            id: "oritech:assembler",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "54FF81B5536E949F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "241438C3EC62F603",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: -1.2999999999999998,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "66FE6F0509E17332",
+      tasks: [
+        {
+          id: "31A05E148F31C09A",
+          type: "item",
+          item: {
+            id: "oritech:basic_generator",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4B74B921E59480B4",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4D9F242108FA95EC",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: -1.2999999999999998,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "65CF1674C6C4CEEA",
+      tasks: [
+        {
+          id: "63D7C20B6934B074",
+          type: "item",
+          item: {
+            id: "oritech:foundry",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1E86AB422C118825",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1A2DEE8CD2630853",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: -1.2999999999999998,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "3E9ED28F1FC14149",
+      tasks: [
+        {
+          id: "340CDA2A1FE2E60E",
+          type: "item",
+          item: {
+            id: "oritech:pulverizer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "48C12DA1E2D7DA11",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "600E2A3837AEF1EE",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.0,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "59558C01BFFAAE1E",
+      tasks: [
+        {
+          id: "52F71A23F1194782",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_acacia_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3983C74C68DD90B6",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6835F1D1FE4DB3D3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 0.0,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "2C4BD4913763B53F",
+      tasks: [
+        {
+          id: "05A5F98BCA77BF55",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_bamboo_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6095216DCC38CED4",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0EBB3A9E45CC5A79",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 0.0,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "20C3341F319868D0",
+      tasks: [
+        {
+          id: "0316672BC758108C",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_birch_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "535EBC4CFE3A6F99",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "488A60B26BF0B3E3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: 0.0,
+      dependencies: [
+        "46B0870B41F20145",
+        "59558C01BFFAAE1E",
+      ],
+      size: 1.0,
+      id: "2947E0E9E961A504",
+      tasks: [
+        {
+          id: "4D06F12375F9EA4D",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_acacia_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0F7634F201D43E3F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7A8A8D8A3FDC8706",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 8.2,
+      y: 0.0,
+      dependencies: [
+        "46B0870B41F20145",
+        "2C4BD4913763B53F",
+      ],
+      size: 1.0,
+      id: "1277184B054266C3",
+      tasks: [
+        {
+          id: "1C1DE98DEE7B5208",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_bamboo_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6968579827DF6F12",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2117EECD11460115",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 9.5,
+      y: 0.0,
+      dependencies: [
+        "46B0870B41F20145",
+        "20C3341F319868D0",
+      ],
+      size: 1.0,
+      id: "62549A785E5A2E45",
+      tasks: [
+        {
+          id: "302256BD9984384F",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_birch_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "162850AE736AC648",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "215A49957C707A9A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 10.8,
+      y: 0.0,
+      dependencies: [
+        "46B0870B41F20145",
+        "158B69E4069C802C",
+      ],
+      size: 1.0,
+      id: "53ECD8727FA64BDB",
+      tasks: [
+        {
+          id: "65849381E8D7341B",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_cherry_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "50680143A7198BEC",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "374D72085E153874",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 12.1,
+      y: 0.0,
+      dependencies: [
+        "46B0870B41F20145",
+        "479E08F405D3296D",
+      ],
+      size: 1.0,
+      id: "2BB443A609D1B946",
+      tasks: [
+        {
+          id: "5F28901007731CCA",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_crimson_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "37EB2ACF98AF497D",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4255FDD7C6C71BD2",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.3000000000000007,
+      dependencies: [
+        "46B0870B41F20145",
+        "25C9281741E51ED0",
+      ],
+      size: 1.0,
+      id: "72D3CF4540DA48FE",
+      tasks: [
+        {
+          id: "682CFED8BEF90EA5",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_dark_oak_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "20FAFE2A664B92CC",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2541F7DEB28E8A22",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 1.3000000000000007,
+      dependencies: [
+        "46B0870B41F20145",
+        "3038B57F14A431B0",
+      ],
+      size: 1.0,
+      id: "333770681DC2EBE8",
+      tasks: [
+        {
+          id: "0CA34A7C65E3DD89",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_jungle_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "56F24BBA37FC9831",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6D94A9A8FEC842C4",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 1.3000000000000007,
+      dependencies: [
+        "46B0870B41F20145",
+        "7EB010E7561161AE",
+      ],
+      size: 1.0,
+      id: "1C998034D538D33F",
+      tasks: [
+        {
+          id: "6BFE736AA4179A0F",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_mangrove_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "53F334A32D84BDD1",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "24AA348DFA81F80F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: 1.3000000000000007,
+      dependencies: [
+        "46B0870B41F20145",
+        "16075841BBDA2D3C",
+      ],
+      size: 1.0,
+      id: "50A5C77BA2C15764",
+      tasks: [
+        {
+          id: "04766086ED3296DA",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_oak_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3C7CC3D42436C7A0",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "52D1E79CA98F7835",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 8.2,
+      y: 1.3000000000000007,
+      dependencies: [
+        "46B0870B41F20145",
+        "32A421DBCD8C2DB7",
+      ],
+      size: 1.0,
+      id: "0B99EDB7587477E7",
+      tasks: [
+        {
+          id: "058FEED954AC8891",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_snake_block_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7469BE20474536B1",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1DDD540ABBA97FC1",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 9.5,
+      y: 1.3000000000000007,
+      dependencies: [
+        "46B0870B41F20145",
+        "1BD57C43B7F4E3BF",
+      ],
+      size: 1.0,
+      id: "0A1876FBEC6B8A8D",
+      tasks: [
+        {
+          id: "58C88007820658B6",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_spruce_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4A02F82C1BE1A05E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "196C4D689ADA038D",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 10.8,
+      y: 1.3000000000000007,
+      dependencies: [
+        "46B0870B41F20145",
+        "21DE5D909D471CAC",
+      ],
+      size: 1.0,
+      id: "6F0F014C4F46063B",
+      tasks: [
+        {
+          id: "284A086BD9A70AEC",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_warped_canvas_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "13CAC2F1E6A9D77F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "3D7937C529E97870",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 12.1,
+      y: 1.3000000000000007,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "158B69E4069C802C",
+      tasks: [
+        {
+          id: "0A33D0AF096838EC",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_cherry_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6128E559004DD005",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "53B9490CCA7620C7",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "479E08F405D3296D",
+      tasks: [
+        {
+          id: "468410BD6AB0DC12",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_crimson_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7CEF99CF3712B2AF",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "23915E8D87EB3C52",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "25C9281741E51ED0",
+      tasks: [
+        {
+          id: "2B5B3FEC563A0791",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_dark_oak_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5B4D2351AE935F8B",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5BA71C6AF7C0CD4C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "1CDD5C8CC10D823D",
+      tasks: [
+        {
+          id: "0094297F6CF3CC12",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_dead_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4B2CF3F561408F2F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "393526CF896E06A7",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: 2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "2D2C74C4CFAE0D46",
+      tasks: [
+        {
+          id: "19DBBBEB39B20AA5",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_fir_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "02F8FD9E9815E2ED",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2E8AFE5C1A665719",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 8.2,
+      y: 2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "4A58082044747395",
+      tasks: [
+        {
+          id: "6C65E444F38FCEFB",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_hellbark_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "160EA6D6D1A68DC2",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "31B614ACAA3675DD",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 9.5,
+      y: 2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "70540128BBC5EBE0",
+      tasks: [
+        {
+          id: "4B3F97326B4EC6B3",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_jacaranda_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4632C371E1D0CEAD",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6391F4585C8F8F28",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 10.8,
+      y: 2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "3038B57F14A431B0",
+      tasks: [
+        {
+          id: "5F81AB810D075D9F",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_jungle_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "73D920C9BEF00DEE",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "74A4C3B01FABB080",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 12.1,
+      y: 2.5999999999999996,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "6D7A898C1024B05E",
+      tasks: [
+        {
+          id: "107921DE542228CF",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_magic_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7C5C13CA8352457C",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5D9145E727C22DA3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.9000000000000004,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "7DBE26F93C0BABAD",
+      tasks: [
+        {
+          id: "286C768BEB244214",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_mahogany_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3410B37948B03254",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7C8AE199BF4FDA3E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 3.9000000000000004,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "7EB010E7561161AE",
+      tasks: [
+        {
+          id: "136C028815591D92",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_mangrove_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5BB7EFDB1E9B4044",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "63A5A495A3DC6871",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 3.9000000000000004,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "16075841BBDA2D3C",
+      tasks: [
+        {
+          id: "0DCBB74E20D7F18E",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_oak_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "339FB3EFC97FD167",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6E0854247E0C8118",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: 3.9000000000000004,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "4269CBDB49A48FE8",
+      tasks: [
+        {
+          id: "52D1897889E20C86",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_palm_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4FC984F5D9176C49",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5E3BAC2804FF2EA8",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 8.2,
+      y: 3.9000000000000004,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "2BFA4738202542F8",
+      tasks: [
+        {
+          id: "47912F07C3259C2B",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_redwood_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2FDD8F89A20F630A",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2762CE97BEDF6576",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 9.5,
+      y: 3.9000000000000004,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "32A421DBCD8C2DB7",
+      tasks: [
+        {
+          id: "654B352AF3642F8E",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_snake_block_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "058A5E18E782978F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "54287A26DEC17F26",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 10.8,
+      y: 3.9000000000000004,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "1BD57C43B7F4E3BF",
+      tasks: [
+        {
+          id: "7A0905466340E707",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_spruce_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3E20200C71C6E8C0",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0766561E1936DD54",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 12.1,
+      y: 3.9000000000000004,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "33B3E7031F65F918",
+      tasks: [
+        {
+          id: "0B28BC2159E3129F",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_umbran_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0A8E1715F89D6079",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1418AAF9C7E9A89B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 5.200000000000001,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "21DE5D909D471CAC",
+      tasks: [
+        {
+          id: "0054D717BDFFC981",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_warped_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "02011106D90D7C55",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "098E8D7846D346E1",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 5.200000000000001,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "69096719E3C5616C",
+      tasks: [
+        {
+          id: "15F2B8E46A4EA775",
+          type: "item",
+          item: {
+            id: "productivebees:advanced_biomesoplenty_willow_beehive",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7399BE5133DEA850",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "662D15933C483949",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 6.5,
+      dependencies: [
+        "46B0870B41F20145",
+      ],
+      size: 1.0,
+      id: "262543345CFFE957",
+      tasks: [
+        {
+          id: "6A29C4541A30E589",
+          type: "item",
+          item: {
+            id: "solargeneration:solar_core_leadstone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "447CC13AA14F4019",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2A619AD7FEDABFB8",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5047288867684711210,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

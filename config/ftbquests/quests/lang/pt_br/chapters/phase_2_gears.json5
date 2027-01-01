@@ -1,0 +1,192 @@
+{
+  "quest.48D31014C669B63A.title": "&6Fase 2: Engrenagens",
+  "quest.48D31014C669B63A.quest_desc": [
+    "Objetivo: craftar &dApprentice Gear&r.",
+    "",
+    "Não precisa de componente anterior.",
+    "",
+    "Craftar ele libera a próxima fase. As máquinas à direita são o que ele abre."
+  ],
+  "quest.1F87194BEEB6E68F.title": "Iron Ingot",
+  "quest.1F87194BEEB6E68F.quest_desc": [],
+  "quest.2F4269EB0DE997A9.title": "Copper Ingot",
+  "quest.2F4269EB0DE997A9.quest_desc": [],
+  "quest.5CFC73BBE1F6DA05.title": "Redstone Block",
+  "quest.5CFC73BBE1F6DA05.quest_desc": [],
+  "quest.46B0870B41F20145.title": "Apprentice Gear",
+  "quest.46B0870B41F20145.quest_desc": [
+    "&e💡&r A receita faz 2. Guarde alguns: muitas máquinas precisam."
+  ],
+  "quest.2829697A9EC564C9.title": "Basic Machine Frame",
+  "quest.2829697A9EC564C9.quest_desc": [
+    "&e💡&r Energized Power - precisa de: Apprentice Gear."
+  ],
+  "quest.76265BD29509CF15.title": "Diamond Furnace",
+  "quest.76265BD29509CF15.quest_desc": [
+    "&e💡&r Iron Furnaces - precisa de: Apprentice Gear."
+  ],
+  "quest.27C88EA5E01E52B6.title": "Simple Coal Generator",
+  "quest.27C88EA5E01E52B6.quest_desc": [
+    "&e💡&r Just Dire Things - precisa de: Apprentice Gear."
+  ],
+  "quest.4885D19E4D867D28.title": "Infusion Altar",
+  "quest.4885D19E4D867D28.quest_desc": [
+    "&e💡&r Mystical Agriculture - precisa de: Apprentice Gear."
+  ],
+  "quest.48CC5B71131C4326.title": "Assembler",
+  "quest.48CC5B71131C4326.quest_desc": [
+    "&e💡&r Oritech - precisa de: Apprentice Gear."
+  ],
+  "quest.66FE6F0509E17332.title": "Basic Generator",
+  "quest.66FE6F0509E17332.quest_desc": [
+    "&e💡&r Oritech - precisa de: Apprentice Gear."
+  ],
+  "quest.65CF1674C6C4CEEA.title": "Foundry",
+  "quest.65CF1674C6C4CEEA.quest_desc": [
+    "&e💡&r Oritech - precisa de: Apprentice Gear."
+  ],
+  "quest.3E9ED28F1FC14149.title": "Pulverizer",
+  "quest.3E9ED28F1FC14149.quest_desc": [
+    "&e💡&r Oritech - precisa de: Apprentice Gear."
+  ],
+  "quest.59558C01BFFAAE1E.title": "Advanced Acacia Beehive",
+  "quest.59558C01BFFAAE1E.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.2C4BD4913763B53F.title": "Advanced Bamboo Beehive",
+  "quest.2C4BD4913763B53F.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.20C3341F319868D0.title": "Advanced Birch Beehive",
+  "quest.20C3341F319868D0.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.2947E0E9E961A504.title": "Advanced Canvas Beehive",
+  "quest.2947E0E9E961A504.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.1277184B054266C3.title": "Advanced Canvas Beehive",
+  "quest.1277184B054266C3.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.62549A785E5A2E45.title": "Advanced Canvas Beehive",
+  "quest.62549A785E5A2E45.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.53ECD8727FA64BDB.title": "Advanced Canvas Beehive",
+  "quest.53ECD8727FA64BDB.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.2BB443A609D1B946.title": "Advanced Canvas Beehive",
+  "quest.2BB443A609D1B946.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.72D3CF4540DA48FE.title": "Advanced Canvas Beehive",
+  "quest.72D3CF4540DA48FE.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.333770681DC2EBE8.title": "Advanced Canvas Beehive",
+  "quest.333770681DC2EBE8.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.1C998034D538D33F.title": "Advanced Canvas Beehive",
+  "quest.1C998034D538D33F.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.50A5C77BA2C15764.title": "Advanced Canvas Beehive",
+  "quest.50A5C77BA2C15764.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.0B99EDB7587477E7.title": "Advanced Canvas Beehive",
+  "quest.0B99EDB7587477E7.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.0A1876FBEC6B8A8D.title": "Advanced Canvas Beehive",
+  "quest.0A1876FBEC6B8A8D.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.6F0F014C4F46063B.title": "Advanced Canvas Beehive",
+  "quest.6F0F014C4F46063B.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.158B69E4069C802C.title": "Advanced Cherry Beehive",
+  "quest.158B69E4069C802C.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.479E08F405D3296D.title": "Advanced Crimson Beehive",
+  "quest.479E08F405D3296D.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.25C9281741E51ED0.title": "Advanced Dark Oak Beehive",
+  "quest.25C9281741E51ED0.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.1CDD5C8CC10D823D.title": "Advanced Dead Beehive",
+  "quest.1CDD5C8CC10D823D.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.2D2C74C4CFAE0D46.title": "Advanced Fir Beehive",
+  "quest.2D2C74C4CFAE0D46.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.4A58082044747395.title": "Advanced Hellbark Beehive",
+  "quest.4A58082044747395.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.70540128BBC5EBE0.title": "Advanced Jacaranda Beehive",
+  "quest.70540128BBC5EBE0.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.3038B57F14A431B0.title": "Advanced Jungle Beehive",
+  "quest.3038B57F14A431B0.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.6D7A898C1024B05E.title": "Advanced Magic Beehive",
+  "quest.6D7A898C1024B05E.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.7DBE26F93C0BABAD.title": "Advanced Mahogany Beehive",
+  "quest.7DBE26F93C0BABAD.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.7EB010E7561161AE.title": "Advanced Mangrove Beehive",
+  "quest.7EB010E7561161AE.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.16075841BBDA2D3C.title": "Advanced Oak Beehive",
+  "quest.16075841BBDA2D3C.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.4269CBDB49A48FE8.title": "Advanced Palm Beehive",
+  "quest.4269CBDB49A48FE8.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.2BFA4738202542F8.title": "Advanced Redwood Beehive",
+  "quest.2BFA4738202542F8.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.32A421DBCD8C2DB7.title": "Advanced Snake Block Beehive",
+  "quest.32A421DBCD8C2DB7.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.1BD57C43B7F4E3BF.title": "Advanced Spruce Beehive",
+  "quest.1BD57C43B7F4E3BF.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.33B3E7031F65F918.title": "Advanced Umbran Beehive",
+  "quest.33B3E7031F65F918.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.21DE5D909D471CAC.title": "Advanced Warped Beehive",
+  "quest.21DE5D909D471CAC.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.69096719E3C5616C.title": "Advanced Willow Beehive",
+  "quest.69096719E3C5616C.quest_desc": [
+    "&e💡&r Productive Bees - precisa de: Apprentice Gear."
+  ],
+  "quest.262543345CFFE957.title": "Leadstone Solar Core",
+  "quest.262543345CFFE957.quest_desc": [
+    "&e💡&r SolarGeneration - precisa de: Apprentice Gear."
+  ]
+}

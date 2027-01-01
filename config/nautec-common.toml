@@ -53,11 +53,11 @@ ultimateEnergyConversionUpgradeAp = 1500
 # Range: 0.0 ~ 1.0
 beamMergePurityDrop = 0.25
 #The capacity of the Mixers Input Tank
-# Default: 32000
+# Default: 64000
 # Range: > 0
 mixerInputCapacity = 32000
 #The capacity of the Mixers Output Tank
-# Default: 32000
+# Default: 64000
 # Range: > 0
 mixerOutputCapacity = 32000
 #The capacity in mB of each of the Laser Crafting Matrix's four tanks: two inputs and two outputs
@@ -489,19 +489,11 @@ ventTapSaltWaterPerTick = 10
 # Default: 1000
 # Range: > 1
 ventTapSaltWaterPerSalt = 1000
-#The FE per tick a Combustion Dynamo makes while it burns oil and water, before any additive
-# Default: 320
-# Range: 0 ~ 10000000
-combustionDynamoOutput = 320
-#How many ticks a Combustion Dynamo runs on each mB of oil, before any additive
-# Default: 10
-# Range: 1 ~ 100000
-combustionDynamoTicksPerOil = 10
 #The mB of water a Combustion Dynamo uses each tick it runs, before any additive
 # Default: 1
 # Range: 0 ~ 100000
 combustionDynamoWaterPerTick = 1
-#The mB each of a Combustion Dynamo's oil and water tanks holds
+#The mB each of a Combustion Dynamo's fuel and water tanks holds
 # Default: 8000
 # Range: 1000 ~ 1000000
 combustionDynamoTankCapacity = 8000
@@ -1147,3 +1139,199 @@ advancedCatalystFuelMultiplier = 8
 # Default: 1.1
 # Range: 0.0 ~ 10.0
 advancedCatalystPurityMultiplier = 1.1
+#The most crafts the Mixer runs at once. Each mixerPowerRequirement of AP in its beam adds one craft per cycle, up to this many, and only AP beyond that speeds it up
+# Default: 64
+# Range: > 1
+mixerMaxParallel = 64
+#The mB of water an Osmosis Filter makes each second with no laser beam at all
+# Default: 1000
+# Range: > 0
+osmosisFilterBaseRate = 1000
+#How many AP of laser beam double an Osmosis Filter's output: rate = osmosisFilterBaseRate x 2 ^ (beam / osmosisFilterApStep), up to osmosisFilterMaxRate
+# Default: 40
+# Range: > 1
+osmosisFilterApStep = 40
+#The most mB of water an Osmosis Filter makes each second, however strong its beam
+# Default: 1024000
+# Range: > 0
+osmosisFilterMaxRate = 1024000
+#The mB of water an Osmosis Filter fills up to before it stops. On a beam strong enough to make more than this each second, it fills up to one second of output instead
+# Default: 16000
+# Range: > 1
+osmosisFilterCapacity = 16000
+#The buckets a Deep Sea Reservoir holds at tier 1
+# Default: 500000000
+# Range: 1 ~ 9223372036854775
+deepSeaReservoirCapacityTier1 = 500000000
+#The buckets a Deep Sea Reservoir holds at tier 2
+# Default: 2000000000
+# Range: 1 ~ 9223372036854775
+deepSeaReservoirCapacityTier2 = 2000000000
+#The buckets a Deep Sea Reservoir holds at tier 3
+# Default: 10000000000
+# Range: 1 ~ 9223372036854775
+deepSeaReservoirCapacityTier3 = 10000000000
+#The buckets a Deep Sea Reservoir holds at tier 4
+# Default: 50000000000
+# Range: 1 ~ 9223372036854775
+deepSeaReservoirCapacityTier4 = 50000000000
+#The fewest ticks between two updates of a Deep Sea Reservoir's fill level sent to nearby players while fluid moves in or out
+# Default: 10
+# Range: 1 ~ 200
+deepSeaReservoirSyncTicks = 10
+#The mB of liquid experience an Abyssal Enchanter holds. Any fluid in the c:experience tag is accepted, and it can be piped back out
+# Default: 2147483647
+# Range: > 1000
+abyssalEnchanterXpCapacity = 2147483647
+#The mB of liquid experience the Abyssal Enchanter counts as one experience point
+# Default: 20
+# Range: 1 ~ 1000
+abyssalEnchanterMbPerPoint = 20
+#Multiplies an enchantment's own minimum enchanting cost to get the experience levels the Abyssal Enchanter charges, counted from level 0
+# Default: 0.6
+# Range: 0.0 ~ 100.0
+abyssalEnchanterXpScale = 0.6
+#The sustained AP an Abyssal Enchanter needs for a level I enchantment of rarity 1: sustained = base x rarity ^ rarityExponent x level ^ levelExponent. Rarity is the enchantment's anvil cost, doubled for treasure enchantments
+# Default: 10.0
+# Range: 0.0 ~ 1000000.0
+abyssalEnchanterBasePower = 10.0
+#How steeply the Abyssal Enchanter's sustained AP rises with the enchantment level
+# Default: 2.0
+# Range: 0.0 ~ 10.0
+abyssalEnchanterLevelExponent = 2.0
+#How steeply the Abyssal Enchanter's sustained AP rises with the enchantment rarity
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+abyssalEnchanterRarityExponent = 1.0
+#The total AP an Abyssal Enchanter takes in is its sustained AP times this many ticks per enchantment level, so a beam at exactly the sustained AP needs this many ticks per level
+# Default: 200
+# Range: 1 ~ 100000
+abyssalEnchanterTicksPerLevel = 200
+#The fewest ticks an Abyssal Enchanter takes for any enchantment, however strong its beam
+# Default: 40
+# Range: 1 ~ 100000
+abyssalEnchanterMinTicks = 40
+#The beam purity at and above which the Abyssal Enchanter always gives the enchantment asked for. Below it, the chance of a different result is 1 - purity / this
+# Default: 3.0
+# Range: 0.01 ~ 10.0
+abyssalEnchanterStablePurity = 3.0
+#Whether the Abyssal Enchanter can go past an enchantment's normal max level, up to abyssalEnchanterOverenchantLevels more
+abyssalEnchanterOverenchant = true
+#How many levels past an enchantment's normal max level the Abyssal Enchanter can reach. Levels never go above 255
+# Default: 5
+# Range: 1 ~ 254
+abyssalEnchanterOverenchantLevels = 5
+#Each level past the normal max multiplies the Abyssal Enchanter's total AP and liquid experience by this, so two levels past cost this squared
+# Default: 4.0
+# Range: 1.0 ~ 100.0
+abyssalEnchanterOverenchantFactor = 4.0
+#Whether the Abyssal Enchanter can add a curse when its beam purity is below abyssalEnchanterCursePurity
+abyssalEnchanterCurses = true
+#Below this beam purity the Abyssal Enchanter can add a curse, with a chance of (this - purity) x abyssalEnchanterCurseChance
+# Default: 0.5
+# Range: 0.0 ~ 10.0
+abyssalEnchanterCursePurity = 0.5
+#Scales the Abyssal Enchanter's curse chance; the default gives 15% at purity 0
+# Default: 0.3
+# Range: 0.0 ~ 10.0
+abyssalEnchanterCurseChance = 0.3
+#Enchantments the Abyssal Enchanter never gives, as ids such as "minecraft:mending", or "modid:*" for every enchantment of a mod.
+#Blocked enchantments can't be made, are never rolled as a low purity result or curse, and are hidden from JEI.
+#Datapacks can also add enchantments to the nautec:abyssal_enchanter_blacklist enchantment tag
+abyssalEnchanterBlacklist = []
+#How many blocks around the player the Eye of the Sea searches when it seeks a NauTec biome. /locate biome uses 6400
+# Default: 3200
+# Range: 64 ~ 12800
+eyeOfTheSeaBiomeSearchRadius = 3200
+#Percent chance per declining stat to keep the parent's value on a successful serum-boosted mutation or refinement. 0 disables protection; 100 prevents all stat losses. Improvements are unchanged
+# Default: 50.0
+# Range: 0.0 ~ 100.0
+mutatorBoostedStatProtectionChance = 50.0
+#The beam power a Bacterial Enrichment Catalyst needs from its source crystal before it works
+# Default: 500
+# Range: > 0
+enrichmentMinPower = 500
+#The lowest purity a cultivated crystal must have before a Bacterial Enrichment Catalyst will work on it. Regression never drops a crystal below this
+# Default: 4.0
+# Range: 3.0 ~ 12.0
+enrichmentMinCrystalPurity = 4.0
+#The highest purity a Bacterial Enrichment Catalyst can raise a crystal to
+# Default: 12.0
+# Range: 6.0 ~ 12.0
+enrichmentMaxPurity = 12.0
+#The AP one enrichment cycle costs for a crystal at purity 6
+# Default: 1000000
+# Range: > 1
+enrichmentBaseAp = 1000000
+#How much the AP cost of an enrichment cycle multiplies for each whole point of crystal purity
+# Default: 2.0
+# Range: 1.0 ~ 16.0
+enrichmentApGrowth = 2.0
+#The purity a successful enrichment cycle adds
+# Default: 0.1
+# Range: 0.01 ~ 1.0
+enrichmentStep = 0.1
+#The purity a failed enrichment cycle removes
+# Default: 0.2
+# Range: 0.0 ~ 3.0
+enrichmentRegression = 0.2
+#How far above the source beam's purity a Bacterial Enrichment Catalyst can push a crystal
+# Default: 1.5
+# Range: 0.1 ~ 9.0
+enrichmentMaxOverreach = 1.5
+#How far below the source beam's purity a crystal must be for the regression chance to reach its minimum
+# Default: 1.0
+# Range: 0.01 ~ 9.0
+enrichmentSafeMargin = 1.0
+#The regression chance of an enrichment cycle when the source beam is purer than the crystal by the safe margin or more
+# Default: 0.02
+# Range: 0.0 ~ 1.0
+enrichmentMinChance = 0.02
+#The regression chance of an enrichment cycle when the crystal and the source beam have the same purity
+# Default: 0.1
+# Range: 0.0 ~ 1.0
+enrichmentParityChance = 0.1
+#The regression chance of an enrichment cycle when the crystal is at the overreach limit above the source beam
+# Default: 0.3
+# Range: 0.0 ~ 1.0
+enrichmentMaxChance = 0.3
+#The colony one enrichment cycle uses for a crystal at purity 6
+# Default: 100
+# Range: > 0
+enrichmentColonyBase = 100
+#How much the colony cost of an enrichment cycle multiplies for each whole point of crystal purity
+# Default: 1.4142
+# Range: 1.0 ~ 16.0
+enrichmentColonyGrowth = 1.4142
+#The extra share of colony an enrichment cycle uses for each point the crystal is above the source beam's purity
+# Default: 1.0
+# Range: 0.0 ~ 100.0
+enrichmentOverreachColony = 1.0
+#The share of colony cost saved when the colony is at the mutation resistance cap
+# Default: 0.5
+# Range: 0.0 ~ 1.0
+enrichmentResistanceSaving = 0.5
+#How strongly injector beam purity above 3.0 raises the FE a Fusion Plant makes for each AP. The bonus grows with the logarithm of the purity
+# Default: 0.5
+# Range: 0.0 ~ 10.0
+fusionPurityBonus = 0.5
+#The share added to a Fusion Plant's output ceiling and maximum output for each point of its heart crystal's purity above 3.0
+# Default: 0.1
+# Range: 0.0 ~ 10.0
+fusionHeartCeilingBonus = 0.1
+#The highest speed multiplier a stronger beam can give a Confined Spawner. Speed is the square root of (beam / confinedSpawnerPowerPerTick), so the default of 10 is reached at 100 times that power. 0 means no limit. beamOverclock and beamOverclockMaxSpeed apply as well, and a spawner never finishes more than one cycle per tick
+# Default: 10.0
+# Range: 0.0 ~ 1000000.0
+confinedSpawnerMaxSpeed = 10.0
+#How far in blocks an Experience Distributor can link to a tank
+# Default: 64
+# Range: 1 ~ 4096
+experienceDistributorRange = 64
+#The most tanks one Experience Distributor can link to
+# Default: 8
+# Range: 1 ~ 64
+experienceDistributorMaxLinks = 8
+#How many mb of liquid experience an Experience Distributor trades for one experience point. 20 matches most mods
+# Default: 20
+# Range: 1 ~ 1000
+experienceDistributorMbPerPoint = 20

@@ -48,6 +48,12 @@
 	showCamoCraftingInJei = true
 	#If true, double blocks will show an outline indicating which part is being targeted when looking at them
 	doubleBlockPartIndicatorEnabled = false
+	#Controls whether JEI recipe transfers in the Framing Saw can use alternative ingredients for the material input if the input shown in the JEI recipe display is unavailable
+	useAlternativesInFramingSawJeiTransfer = true
+	#Controls whether JEI recipe transfers in the Powered Framing Saw recipes can use alternative ingredients for the material input if the input shown in the JEI recipe display is unavailable
+	useAlternativesInPoweredFramingSawJeiTransfer = false
+	#Controls whether JEI recipe transfers in the Powered Framing Saw transfer items or only configure the recipe
+	transferItemsInPoweredFramingSawJeiTransfer = true
 
 [overlay]
 	#Controls the maximum visibility of all overlays

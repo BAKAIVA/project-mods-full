@@ -1,0 +1,452 @@
+{
+  id: "23BE897A9ED4061F",
+  group: "0EE7CECC811EDFB1",
+  order_index: 1,
+  icon: {
+    id: "kubejs:fragmento_natureza",
+    count: 1,
+  },
+  filename: "fragment_nature",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "kubejs:fragmento_natureza",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "20557C5B590F8E8F",
+        "5DD2EB709A0996F4",
+      ],
+      size: 2.0,
+      id: "5323A82449615EB1",
+      tasks: [
+        {
+          id: "4272E6A2AE6AC6E8",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "4892117844F6B8A1",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 2.0,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "7F7026911C4EC21E",
+      tasks: [
+        {
+          id: "523EAD6DE35BAEE8",
+          type: "item",
+          item: {
+            id: "growable_ores:maa_dragon_egg_essence_cane",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "54ED47999446883A",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "747ED5AA5FB489C4",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 2.0,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "0CB862C09E7F9413",
+      tasks: [
+        {
+          id: "4961E2F13467D7A1",
+          type: "item",
+          item: {
+            id: "growable_ores:nether_star_cane",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "508788154BD1B08B",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "53ED56C80D35EED7",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 2.0,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "09399F7FA03FD4EF",
+      tasks: [
+        {
+          id: "244C8A92DD7F2CA6",
+          type: "item",
+          item: {
+            id: "growable_ores:netherite_ingot_cane",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "2F786E5CA1B4CAF7",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0114E9F487D46436",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 2.0,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "46F3CA6D6FDD2546",
+      tasks: [
+        {
+          id: "4725761A1D45433E",
+          type: "item",
+          item: {
+            id: "mysticalagradditions:dragon_egg_chunk",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "66840FB68317FF5A",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7F0779E36294DF33",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 2.0,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "1884A4D6E52C0829",
+      tasks: [
+        {
+          id: "028DCB1AEE660AD7",
+          type: "item",
+          item: {
+            id: "mysticalagradditions:insanium_block",
+            count: 1,
+          },
+          count: 12,
+        },
+      ],
+      rewards: [
+        {
+          id: "19203C502D850760",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "129C1DF25D671579",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 3.75,
+      y: 2.0,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "04F334C6088D3285",
+      tasks: [
+        {
+          id: "3AF5A8C591D74DF6",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:awakened_supremium_block",
+            count: 1,
+          },
+          count: 12,
+        },
+      ],
+      rewards: [
+        {
+          id: "580EBE06C5F28796",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "599F4733AC2FC86B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 3.5,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "18D074CDE3089AC8",
+      tasks: [
+        {
+          id: "11ADAF7EBE58245B",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:master_infusion_crystal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4F83BA4DDC1328FC",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "3C27AE5E63950477",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 3.5,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "4525F44C9CAF58C9",
+      tasks: [
+        {
+          id: "138429CC677F5EFC",
+          type: "item",
+          item: {
+            id: "productivebees:gene_indexer",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "09109C43F22ADDB2",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0BA521129A1206AA",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 3.5,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "640323B31ADF2F65",
+      tasks: [
+        {
+          id: "5E5CB743F5A915EE",
+          type: "item",
+          item: {
+            id: "productivebees:honey_generator",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "7D7E11103D27FF97",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "279C17515CDDECFA",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 3.5,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "5E1623C640403252",
+      tasks: [
+        {
+          id: "03810E9A0B193491",
+          type: "item",
+          item: {
+            id: "productivebees:wax_block",
+            count: 1,
+          },
+          count: 12,
+        },
+      ],
+      rewards: [
+        {
+          id: "68D74BB7CAC6467E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2FCA7D096F810067",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 3.5,
+      dependencies: [
+        "5323A82449615EB1",
+      ],
+      size: 1.0,
+      id: "608583F4BB44CB4F",
+      tasks: [
+        {
+          id: "49C3B326C2846AFA",
+          type: "item",
+          item: {
+            id: "productivelib:upgrade_productivity_4",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "163DFAE01B61CFDC",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "076E443DCF0A9A6B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 5.8,
+      shape: "pentagon",
+      dependencies: [
+        "7F7026911C4EC21E",
+        "0CB862C09E7F9413",
+        "09399F7FA03FD4EF",
+        "46F3CA6D6FDD2546",
+        "1884A4D6E52C0829",
+        "04F334C6088D3285",
+        "18D074CDE3089AC8",
+        "4525F44C9CAF58C9",
+        "640323B31ADF2F65",
+        "5E1623C640403252",
+        "608583F4BB44CB4F",
+      ],
+      size: 2.0,
+      id: "636794ED5CA7E21D",
+      tasks: [
+        {
+          id: "1852466B8DB94C35",
+          type: "item",
+          item: {
+            id: "kubejs:fragmento_natureza",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2983C2797D053807",
+          type: "xp",
+          xp: 200,
+        },
+        {
+          id: "06F5C0EC9D554336",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

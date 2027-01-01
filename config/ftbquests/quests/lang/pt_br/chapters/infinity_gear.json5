@@ -1,0 +1,98 @@
+{
+  "quest.0DE0187710E3CC0A.title": "&bEquipamento Infinity",
+  "quest.0DE0187710E3CC0A.quest_desc": [
+    "Toda peça de armadura e ferramenta Infinity agora precisa de um &6No Limits Core&r no meio da receita.",
+    "",
+    "Cada peça consome um Core."
+  ],
+  "quest.558E3F03E1062090.title": "Neutronium Collector",
+  "quest.558E3F03E1062090.quest_desc": [
+    "&e💡&r Produz Neutron Piles devagar."
+  ],
+  "quest.0F7B4637B5CBAB06.title": "Neutronium Ingot",
+  "quest.0F7B4637B5CBAB06.quest_desc": [
+    "&e💡&r 9 piles fazem um nugget, 9 nuggets fazem uma barra."
+  ],
+  "quest.0D5ED9DF40CAEE34.title": "Neutronium Crux",
+  "quest.0D5ED9DF40CAEE34.quest_desc": [
+    "&e💡&r Vai embaixo da terra arada. A plantação de Neutronium só cresce nele."
+  ],
+  "quest.17DE27F4B9D5FF2D.title": "Neutronium Seeds",
+  "quest.17DE27F4B9D5FF2D.quest_desc": [
+    "&e💡&r Feita no Infusion Altar com Neutron Ingots e essência. Veja no JEI."
+  ],
+  "quest.3FC35D64ED4859FA.title": "Neutronium Essence",
+  "quest.3FC35D64ED4859FA.quest_desc": [
+    "&e💡&r 9 essências fazem 3 Neutron Nuggets."
+  ],
+  "quest.30EA33BA4E5E5B6F.title": "Neutronium Compressor",
+  "quest.30EA33BA4E5E5B6F.quest_desc": [
+    "&e💡&r Craftado na Extreme Crafting Table. Produz Bedrock e Singularities."
+  ],
+  "quest.487D70AD62C6DB0E.title": "Bedrock",
+  "quest.487D70AD62C6DB0E.quest_desc": [
+    "&e💡&r Neutron Compressor: 10.000 Deepslate fazem 1 Bedrock."
+  ],
+  "quest.71BD77B698159C0E.title": "Cosmic Meatballs",
+  "quest.71BD77B698159C0E.quest_desc": [],
+  "quest.2F2A13815E59E526.title": "Ultimate Stew",
+  "quest.2F2A13815E59E526.quest_desc": [],
+  "quest.44330AEE92F881E1.title": "Endest Pearl",
+  "quest.44330AEE92F881E1.quest_desc": [],
+  "quest.3AFDFD4CCEA28EC7.title": "Record Fragment",
+  "quest.3AFDFD4CCEA28EC7.quest_desc": [],
+  "quest.4241CA2A05A77D50.title": "Infinity Catalyst",
+  "quest.4241CA2A05A77D50.quest_desc": [
+    "&e💡&r Receita sem formato: também precisa de Crystal Matrix e Neutron ingots."
+  ],
+  "quest.1CC4CD17BBA439E3.title": "Infinity Ingot",
+  "quest.1CC4CD17BBA439E3.quest_desc": [],
+  "quest.4F711442E654DFC0.title": "Infinity Helmet",
+  "quest.4F711442E654DFC0.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.3E9771B8D50E5FF8.title": "Infinity Chestplate",
+  "quest.3E9771B8D50E5FF8.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.2996E9C049091AAE.title": "Infinity Pants",
+  "quest.2996E9C049091AAE.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.405ACEABA0A5C8C3.title": "Infinity Boots",
+  "quest.405ACEABA0A5C8C3.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.050F86CF285B5AA5.title": "Sword of the Cosmos",
+  "quest.050F86CF285B5AA5.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.2BA6B808A4230708.title": "World Breaker",
+  "quest.2BA6B808A4230708.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.506881F92E9770BA.title": "Nature's Ruin",
+  "quest.506881F92E9770BA.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.51D9222DEDB2A583.title": "Planet Eater",
+  "quest.51D9222DEDB2A583.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.65D24763F5772166.title": "Eternal Fertility",
+  "quest.65D24763F5772166.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.014A6959C28C465B.title": "Longbow of the Heavens",
+  "quest.014A6959C28C465B.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.5BDCD5BC4447B810.title": "Crossbow of the Inferno",
+  "quest.5BDCD5BC4447B810.quest_desc": [
+    "Precisa do No Limits Core."
+  ],
+  "quest.6271BC0C9E691C65.title": "Trident of the Sea Abyss",
+  "quest.6271BC0C9E691C65.quest_desc": [
+    "Precisa do No Limits Core."
+  ]
+}

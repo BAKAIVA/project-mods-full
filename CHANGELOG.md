@@ -1,9 +1,46 @@
-# Changelog — Project Mods Full
+# Changelog — No Limits Project
+
+## 3.7
+
+Minecraft 26.1.2 · NeoForge 26.1.2.130 · Discord: https://discord.gg/TgPugQhS77
+
+### Progression
+- New "almost expert" progression: recipes across the main tech and magic mods now require components from other mods.
+- New end-game item, the **No Limits Core**, built from 5 fragments on the Forbidden & Arcanus Hephaestus Forge (tier 5).
+- Creative items are now craftable, with the No Limits Core in the middle.
+- Avaritia infinity tools and armor are part of the final chapter.
+- Mystical Agriculture seeds for boss drops and other items that could not be farmed.
+
+### Quests
+- Brand new FTB Quests book, ordered by phase, from the first log to the No Limits Core.
+- Full Portuguese (Brazil) translation: Player Preferences > Translations > Locale Override > pt_br.
+- Random rewards in 4 tiers.
+
+### Fixes
+- The 14 Tinkers bees that had no working recipe are now crafted with the base bee spawn egg plus a fluid bucket.
+- Refined Storage creative controller recipe.
+- Removed or replaced recipes that pointed to missing items.
+
+### Other
+- New title screen and loading screen.
+
+### Mods added
+Absolute AFK Cinema, Absolute Core, Advanced Rocketry, AE2 Crafting Core, Amalgam Lib, Animus, Applied Agristics, ATM x Mystical Agriculture Support, Building Gadgets Extra, CrestofKnowledge, crlib, Cyclic, DespawnTweaks, Distraction Free Recipes, Drippy Loading Screen, Ender IO Conduit Optimization, FancyMenu, Flux Networks, Hostile Neural Networks, HPS Lib, Illager Structures, Jungle Treehouse Village, Just Enough Oritech, LimaCore, LTXI, McJtyLib, OpenBlocks, OpenUI, PacketWeave, Papyrus, Rampart, Rats, Re:Avaritia, Redirected, Replication, Resourceful Lib, RFTools (Base, Builder, Power, Utility), RS Gauges, Sophisticated Backpacks Digital Storages Expansion, Stellara, TorchMaster, Twilight Forest, TxniLib, XNet
+
+### Mods removed
+Better FPS Distance, Colossal Reactors, Dark Loading Screen, FerriteCore, Hats, Iska Lib, Mob Flow Utilities, Stellaris, Storage Organizer, SuperMartijn642 Config Lib, TT20
+
+Many other mods were updated. The full list is in [MODS.txt](MODS.txt).
+
+---
+
+## Previous version
+
 
 **Versão do pack:** `vX.Y.Z` _(preencha)_  
 **Comparação:** `No Limits Project` (log antigo) → `Project mods full` (log novo)
 
-## Plataforma
+### Plataforma
 
 | Componente | Antes | Depois |
 |---|---|---|
@@ -11,7 +48,7 @@
 | NeoForge | 26.1.2.109 | **26.1.2.122** |
 | FancyModLoader | 11.0.15 | 11.0.15 |
 
-## Resumo
+### Resumo
 
 | | Quantidade |
 |---|---:|
@@ -23,7 +60,7 @@
 | ⏸️ Sem mudança | 264 |
 | Configs carregadas | 178 → 188 (de 141 → 147 mods) |
 
-## ➕ Mods adicionados
+### ➕ Mods adicionados
 
 | Mod | Versão |
 |---|---|
@@ -64,7 +101,7 @@
 
 **Destaques:** Thaumaturge, Applied Thaumaturge e Thaumic Decoration; Ars Magica: Legacy; Stellaris; Immersive Aircraft e Man of Many Planes; Colossal Reactors; AE2 Lightning Tech e AE2 Crafting Time; Really Fast Load, TT20 e Chunky.
 
-## ➖ Mods removidos
+### ➖ Mods removidos
 
 | Mod | Última versão |
 |---|---|
@@ -100,7 +137,7 @@
 
 **Dependências embutidas removidas** (vinham dentro de outros mods): Cumulus 2.0.15, Nitrogen 1.3.5, Placeholder API Neoforge 3.0.0-beta.2+26.1.
 
-## 🔄 Mods atualizados
+### 🔄 Mods atualizados
 
 | Mod | Antes | Depois |
 |---|---|---|
@@ -194,7 +231,7 @@
 
 **Bibliotecas embutidas atualizadas:** AE2WTLib API 26.1.1-beta → 26.1.2-beta; Apollib 1.1.6 → 1.2.0; EmLib 1.0.2 → 1.0.5; Kotlin For Forge 6.3.0 → 6.4.0; MezzConfig 0.6.5 → 0.6.8; wd's Utils 1.9-NEOFORGE-26.1.2 → 2.0-NEOFORGE-26.1.2.
 
-## Observações
+### Observações
 
 - Gerado a partir da lista de mods dos arquivos `latestantiga.log` e `latestnova.log`.
 - O _Lightload_ aparece na lista do log novo como um pacote em `cache/` e não foi contado como mod adicionado.

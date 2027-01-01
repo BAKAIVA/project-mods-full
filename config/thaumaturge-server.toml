@@ -20,6 +20,10 @@
 	# Range: 16 ~ 4096
 	maxDelayedPerLevel = 256
 
+[labyrinth]
+	#Allow entry to and generation of new labyrinths. Existing occupants can still leave.
+	enabled = true
+
 	[labyrinth.generation]
 		#Multiplier on the maze size rolled from the labyrinth definition. The result is clamped to 9..41 cells and kept odd.
 		# Default: 1.0
@@ -49,7 +53,7 @@
 		# Default: 128
 		# Range: 1 ~ 4096
 		maxActiveMazes = 128
-		#In-game days after which a conquered maze with nobody inside is dropped. -1 keeps them.
+		#In-game days after which a conquered maze that has not been regenerated, with nobody inside, is dropped. -1 keeps them.
 		# Default: 3
 		# Range: -1 ~ 3650
 		retireConqueredAfterDays = 3
@@ -73,6 +77,10 @@
 		# Default: 8.0
 		# Range: 0.0 ~ 100.0
 		voidContactDamage = 8.0
+		#Ticks a conquered maze must stand empty before it is rebuilt in place with a new layout and a fresh boss, so the same portal can be run again. -1 disables regeneration.
+		# Default: 6000
+		# Range: -1 ~ 1728000
+		regenerateConqueredAfterTicks = 6000
 
 	[labyrinth.entry]
 		#Vis drained from the aura over the course of the portal ritual.
@@ -235,3 +243,20 @@
 		# Default: 16
 		# Range: 4 ~ 64
 		crabVentActivationRange = 16
+
+[seasonal]
+	#Whether idle cultists occasionally relieve themselves of a harmless illusory mind spider on April 1st.
+	aprilFools = true
+
+[cultists]
+	#Whether cultist fireballs set blocks on fire. Disabling this still allows them to damage and ignite living targets.
+	fireballsIgniteBlocks = true
+
+[scanning]
+	#Whether the Thaumometer scans at once, in the world and in inventories, instead of after a short delay.
+	instantScanning = false
+
+[aspects]
+	#Recipe types that are never used to work out the aspects of an item, for example "minecraft:stonecutting". Recipe serializers such as "minecraft:crafting_shaped" work too.
+	#Takes effect after /reload or a restart.
+	ignoredRecipeTypes = []

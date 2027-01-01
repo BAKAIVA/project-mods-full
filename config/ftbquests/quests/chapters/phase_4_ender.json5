@@ -1,0 +1,1214 @@
+{
+  id: "1A6124E283D4E4B6",
+  group: "710D85B1D573F7F3",
+  order_index: 3,
+  icon: {
+    id: "kubejs:matriz_ender",
+    count: 1,
+  },
+  filename: "phase_4_ender",
+  default_quest_shape: "",
+  default_hide_dependency_lines: true,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "kubejs:matriz_ender",
+        count: 1,
+      },
+      x: -4.5,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "7F2ADE858390E336",
+        "6F9DF27317489565",
+      ],
+      size: 2.0,
+      id: "5CA6BF9272840FA5",
+      tasks: [
+        {
+          id: "72A9BAAFA8817C65",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "5F5C910DBD548BB9",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: -2.8,
+      dependencies: [
+        "5CA6BF9272840FA5",
+      ],
+      size: 1.0,
+      id: "536C1BDEEFB601B7",
+      tasks: [
+        {
+          id: "5E1A27CF3060028B",
+          type: "item",
+          item: {
+            id: "enderio:grains_of_infinity",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "0D66F5508B1B150F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2DF240EA7DECDA88",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: -1.4,
+      dependencies: [
+        "5CA6BF9272840FA5",
+      ],
+      size: 1.0,
+      id: "02F142FE4D0BE16E",
+      tasks: [
+        {
+          id: "4B66989921FBD6F6",
+          type: "item",
+          item: {
+            id: "enderio:void_chassis",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "73D64444DCD58147",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "23E02FF3CD562297",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 0.0,
+      dependencies: [
+        "5CA6BF9272840FA5",
+      ],
+      size: 1.0,
+      id: "261BC9D715386D2B",
+      tasks: [
+        {
+          id: "46D0C878A180ED18",
+          type: "item",
+          item: {
+            id: "enderio:alloy_smelter",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "21B6D0493C451F49",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "35ADBC8FC206772F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 1.4,
+      dependencies: [
+        "5CA6BF9272840FA5",
+      ],
+      size: 1.0,
+      id: "701FB117EB5163DC",
+      tasks: [
+        {
+          id: "182E80BAE8A6097C",
+          type: "item",
+          item: {
+            id: "enderio:conductive_alloy_ingot",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "0FDBDA5980D7585E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4632DD553409F454",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 2.8,
+      dependencies: [
+        "5CA6BF9272840FA5",
+      ],
+      size: 1.0,
+      id: "6C9A9754D2DD3B00",
+      tasks: [
+        {
+          id: "48A011826701DE77",
+          type: "item",
+          item: {
+            id: "enderio:energetic_alloy_ingot",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "09687EEFA0037213",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6F98C2119ACB24A9",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 0.5,
+      y: 0.0,
+      shape: "pentagon",
+      dependencies: [
+        "536C1BDEEFB601B7",
+        "02F142FE4D0BE16E",
+        "261BC9D715386D2B",
+        "701FB117EB5163DC",
+        "6C9A9754D2DD3B00",
+      ],
+      size: 2.0,
+      id: "27BC39CCF447BEE1",
+      tasks: [
+        {
+          id: "77C817B22A44B1FE",
+          type: "item",
+          item: {
+            id: "kubejs:matriz_ender",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "386637D3F24217B9",
+          type: "xp",
+          xp: 50,
+        },
+        {
+          id: "55FCFB4CC4060C27",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "78CFC1CDEB65B04B",
+      tasks: [
+        {
+          id: "410BF01E20E82F1D",
+          type: "item",
+          item: {
+            id: "energizedpower:advanced_machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "431E33FA6E946064",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1EC8F22F5B728487",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -5.8500000000000005,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "43637200921B6D8D",
+      tasks: [
+        {
+          id: "14E733C5724709EA",
+          type: "item",
+          item: {
+            id: "ftbic:advanced_canning_machine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "255E9363D7A96702",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "22EBC149E056BAE5",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: -5.8500000000000005,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "6AA439C3A4FF2442",
+      tasks: [
+        {
+          id: "4C01918D618D99FC",
+          type: "item",
+          item: {
+            id: "ftbic:advanced_centrifuge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6551E6EAA541E88D",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1951EA41E7F9DE09",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: -5.8500000000000005,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "0B2E219EA0ED3F4F",
+      tasks: [
+        {
+          id: "1F8383D4C2B3EDFF",
+          type: "item",
+          item: {
+            id: "ftbic:advanced_compressor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "12E6357EA2796671",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "44F39E754C49E868",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: -5.8500000000000005,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "5E98DB0A59C7EB39",
+      tasks: [
+        {
+          id: "5347B08A4DD999C3",
+          type: "item",
+          item: {
+            id: "ftbic:advanced_powered_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "660F4DDDBB54EDCE",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7815C41939E89208",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -4.550000000000001,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "0DB521B2A8204987",
+      tasks: [
+        {
+          id: "460017EAB1E4CC05",
+          type: "item",
+          item: {
+            id: "hostilenetworks:sim_chamber",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "71F876C781092434",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "71AFBABA79D1D0B3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -3.25,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "6BF4FCB34ABB49D5",
+      tasks: [
+        {
+          id: "2F402E5693C07387",
+          type: "item",
+          item: {
+            id: "ironfurnaces:netherite_furnace",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "77F93A52B9EB5A7F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "782536DDEA745C48",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -1.9500000000000002,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "7AF3CD64655D1D0B",
+      tasks: [
+        {
+          id: "6DEB4BBD7543364C",
+          type: "item",
+          item: {
+            id: "laserio:laser_node",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "500DB7CCD2B65ECE",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "07226B8D1F28A149",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: -0.6500000000000004,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "4C35550482170014",
+      tasks: [
+        {
+          id: "7D2F6CB72E96FF98",
+          type: "item",
+          item: {
+            id: "ltxi:machine_housing",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "52B60419F57C83DF",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5DCC8E694FF21AC4",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 0.6500000000000004,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "373A89A70B6E7293",
+      tasks: [
+        {
+          id: "44235EA1F158CE73",
+          type: "item",
+          item: {
+            id: "mininggadgets:mininggadget_simple",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1E75AD3390CFAC2B",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "47775C710DCE9E3E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 0.6500000000000004,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "25C375FA73DCC3A9",
+      tasks: [
+        {
+          id: "2C9BD6B79AC5ECBB",
+          type: "item",
+          item: {
+            id: "mininggadgets:mininggadget_fancy",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4EC6C4A3AF28D51D",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "63E802FF0492E0C4",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 0.6500000000000004,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "4F95C263CF5D4978",
+      tasks: [
+        {
+          id: "62C9AD5339D09344",
+          type: "item",
+          item: {
+            id: "mininggadgets:mininggadget",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5BE914720A2F73C3",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "142981BE4F0BCCFD",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 1.9499999999999993,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "091B205AF6AD6544",
+      tasks: [
+        {
+          id: "281CADF6620C56CF",
+          type: "item",
+          item: {
+            id: "modularrouters:modular_router",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "36AB9A3C92A4B305",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "204B58776986E5D3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 3.25,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "13F1D7103D0ECD47",
+      tasks: [
+        {
+          id: "548A19C6DCEE02D3",
+          type: "item",
+          item: {
+            id: "oritech:machine_core_4",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5C7486067C98BBFA",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7BBE8036A5A7DECF",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 3.25,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "36C7EE272514EF27",
+      tasks: [
+        {
+          id: "30EA345969AF83C7",
+          type: "item",
+          item: {
+            id: "oritech:atomic_forge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "48ABE6E2C8F5EFAE",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6D8D6D1ED015B66F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 3.25,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "07350BC323D27405",
+      tasks: [
+        {
+          id: "351D5600C0ACFE75",
+          type: "item",
+          item: {
+            id: "oritech:enderic_laser",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "22B566321FD8B571",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "593A73C64756E974",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: 3.25,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "7BC9B50715E6B40A",
+      tasks: [
+        {
+          id: "410BDBF1BBD9760E",
+          type: "item",
+          item: {
+            id: "oritech:fragment_forge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "175D621EF64CA9B3",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "062C16640AFDD526",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 8.2,
+      y: 3.25,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "57BBC62DE961D4E3",
+      tasks: [
+        {
+          id: "0061F6963699B376",
+          type: "item",
+          item: {
+            id: "oritech:industrial_chiller",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "69E8258F4573AB02",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5540C8AD8961C2FF",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 9.5,
+      y: 3.25,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "3696FA3C05008AE8",
+      tasks: [
+        {
+          id: "13EB1A95FF193211",
+          type: "item",
+          item: {
+            id: "oritech:refinery",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4C2DE002B2148368",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "60729F45ED04C1BB",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 4.550000000000001,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "67CC1FCDFEE234EF",
+      tasks: [
+        {
+          id: "4C25EBA8705E2689",
+          type: "item",
+          item: {
+            id: "powah:dielectric_casing",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7E0D39E0C1CF2FC0",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "62CE193BF3D4A4F6",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 5.85,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "0C7943463BB53F21",
+      tasks: [
+        {
+          id: "7255A8B52785E53B",
+          type: "item",
+          item: {
+            id: "rftoolsbase:machine_base",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "479C85F506A5E5D7",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0D1C54B4D2708183",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 5.85,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "25C00C44E460491C",
+      tasks: [
+        {
+          id: "58DFE49D53C0872F",
+          type: "item",
+          item: {
+            id: "rftoolsbase:machine_frame",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "643F1E6A926259C8",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1D798A1B40A156B6",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+        "10418AF98A350939",
+      ],
+      size: 1.0,
+      id: "0146262EAD534FEA",
+      tasks: [
+        {
+          id: "1C1CED4505140611",
+          type: "item",
+          item: {
+            id: "voidminersremastered:solar_amethystine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2207F18D46D5F4E8",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6E9AC5CDC505A8B1",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 4.3,
+      y: 7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+        "70DEF7F19B24B941",
+      ],
+      size: 1.0,
+      id: "2231F645C681300B",
+      tasks: [
+        {
+          id: "62A9B7C94CDE8CAD",
+          type: "item",
+          item: {
+            id: "voidminersremastered:solar_aurantium",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4CEA8BB3668768EE",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "045D6EF1E36EA583",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+        "38DFBBC38B9857BC",
+      ],
+      size: 1.0,
+      id: "734CE1966F5AB040",
+      tasks: [
+        {
+          id: "17905F032E8F3912",
+          type: "item",
+          item: {
+            id: "voidminersremastered:solar_azurine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4033762EDDF07DE2",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "55817709417959F6",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 6.9,
+      y: 7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+        "734CE1966F5AB040",
+      ],
+      size: 1.0,
+      id: "10418AF98A350939",
+      tasks: [
+        {
+          id: "0E2277972ED39485",
+          type: "item",
+          item: {
+            id: "voidminersremastered:solar_caerium",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "13DD7F29808592ED",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "06018FC121EB6CE0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 8.2,
+      y: 7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+        "2231F645C681300B",
+      ],
+      size: 1.0,
+      id: "5AFD3EC37D495FB4",
+      tasks: [
+        {
+          id: "446E13664F05D3F3",
+          type: "item",
+          item: {
+            id: "voidminersremastered:solar_citrinetine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "243F7CE064361FC7",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1FEC0CADB9EA9A2D",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 9.5,
+      y: 7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+        "0146262EAD534FEA",
+      ],
+      size: 1.0,
+      id: "14371DF1B86C224B",
+      tasks: [
+        {
+          id: "51F2FFA00811ED15",
+          type: "item",
+          item: {
+            id: "voidminersremastered:solar_rosarium",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "32FD09682B612D0E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4D9C3D80F60C04BB",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 10.8,
+      y: 7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+      ],
+      size: 1.0,
+      id: "70DEF7F19B24B941",
+      tasks: [
+        {
+          id: "139319CAB749ABD0",
+          type: "item",
+          item: {
+            id: "voidminersremastered:solar_rubetine",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3E719D4220D0112F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5C78035B75D9D174",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+    {
+      x: 12.1,
+      y: 7.15,
+      dependencies: [
+        "27BC39CCF447BEE1",
+        "5AFD3EC37D495FB4",
+      ],
+      size: 1.0,
+      id: "38DFBBC38B9857BC",
+      tasks: [
+        {
+          id: "211C273F7EDB0A61",
+          type: "item",
+          item: {
+            id: "voidminersremastered:solar_verdium",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "672318713AF3210E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "091A86071A33731A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 3832865211760838160,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

@@ -28,3 +28,7 @@ foundryRenderInventory = true
 # Default: 4.0
 # Range: 1.0 ~ 2.147483647E9
 foundryCoolingModifier = 4.0
+#How much FE each foundry capacitor can store
+# Default: 40000
+# Range: > 1
+foundryCapacitorCapacity = 40000

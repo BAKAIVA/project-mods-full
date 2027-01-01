@@ -1,0 +1,14 @@
+{
+  "name": "Quest Ram Trophy",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "twilightforest:quest_ram_trophy"
+  },
+  "color": "3a7d44",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

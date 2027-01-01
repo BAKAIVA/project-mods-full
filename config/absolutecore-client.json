@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  // Ask delinkedde.de once per game start whether the installed mods have newer versions.
+  "checkForUpdates": true,
+  // The small notice that pops up once when something newer turned up.
+  "showToast": true,
+  // Where the update button sits in the main menu: top_left, top_right, bottom_left, bottom_right or off.
+  "buttonPosition": "top_left",
+  // The pause menu button that opens the settings of all Absolute mods: menu (a row of the menu, where AFK Cinema had its button), top_left or off.
+  "pauseButton": "menu",
+  // Show the other Absolute mods (not installed) in the settings window. Fetches their names from delinkedde.de.
+  "catalog": false,
+  // The catalog question (asked the first time the settings window opens) was answered. A modpack sets this to true to never ask.
+  "catalogAsked": false,
+  "ignored": {}
+}

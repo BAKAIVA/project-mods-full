@@ -1,0 +1,144 @@
+#Enable/disable the rune system. When disabled, socketed runes stop working but are kept on the items
+enableRunes = true
+#Allow socketing runes into vanilla armor, weapons and tools (minecraft:*). Runes already socketed stop working when disabled, but are kept and can still be removed
+allowVanillaGear = true
+#Allow socketing runes into armor, weapons and tools from other mods (anything but minecraft:* and armorplus:*). Runes already socketed stop working when disabled, but are kept and can still be removed
+allowModdedGear = true
+#Mod ids whose equipment can't hold runes while "allowModdedGear" is enabled, e.g. "examplemod". Empty means all mods. Vanilla and ArmorPlus equipment aren't affected
+excludedRuneMods = []
+#Return the runes when removing them in a Grindstone (otherwise they are destroyed)
+returnRunesOnRemoval = false
+#Rules for runes of specific buffs, one entry per buff, formatted as "id|key=value|key=value..." with the keys:
+#  socket=levels       experience levels to socket the rune instead of "socketXpCost" (1 - 39)
+#  extract=levels      fixed experience levels to extract it instead of the base and per level cost
+#  catalyst=item*count item the Rune Altar consumes in addition to extract it ("*count" is optional)
+#  extractable=false   the buff can't be extracted
+#  disabled=true       runes of the buff are inactive (existing runes are kept but do nothing)
+#  max=level           highest level the rune can be upgraded to instead of "maxRuneLevel" (1 - 256, 1 means no upgrading)
+#  upgrade_catalyst=item*count item the ritual consumes from the pedestals to upgrade with it instead of "ritualCatalysts" ("none" for no item, count 1 - 4)
+#  upgrade_catalyst@level=item*count the same for upgrades that reach that level, which also counts for higher levels until the next such entry, e.g. "upgrade_catalyst@5=armorplus:astral_sigil"
+#  socket_catalyst=item*count item the ritual consumes from the pedestals to socket it instead of "ritualCatalysts" ("none" for no item, count 1 - 4)
+#e.g. "armorplus:flight|socket=25|extract=30|catalyst=minecraft:nether_star*1"
+runeOverrides = ["armorplus:flight|socket=25|extract=30|catalyst=minecraft:nether_star|socket_catalyst=armorplus:astral_sigil", "armorplus:warden_pacify|socket=15|extract=20|catalyst=minecraft:nether_star|socket_catalyst=armorplus:equinox_sigil", "armorplus:natural_immunity|socket=10|extract=15|socket_catalyst=armorplus:rime_sigil", "armorplus:wither_immunity|catalyst=minecraft:nether_star|socket_catalyst=armorplus:equinox_sigil", "armorplus:ender_shot|catalyst=minecraft:nether_star|socket_catalyst=armorplus:equinox_sigil", "armorplus:seeker|socket_catalyst=armorplus:equinox_sigil", "armorplus:volley|max=3", "armorplus:quick_draw|max=4", "armorplus:ammo_saver|max=4", "minecraft:conduit_power|catalyst=minecraft:nether_star|socket_catalyst=armorplus:equinox_sigil"]
+#What the ritual of a Rune Altar uses up from its pedestals, formatted as "step|item" or "step|item|count" (count 1 - 4, each pedestal holds one item)
+#The step is "socket" for socketing or the level an upgrade reaches, which also counts for all higher levels until the next entry. Without an entry the step needs no catalyst
+#The step can also be a rune type, for what every upgrade of that type uses on top, e.g. "bow". The types are modded (buffs of other mods), instant and effect (mob effects), and armor, weapon, tool and bow (abilities of that gear)
+ritualCatalysts = ["socket|armorplus:lava_crystal", "2|armorplus:ember_sigil", "3|armorplus:rime_sigil", "4|armorplus:equinox_sigil", "5|armorplus:astral_sigil", "armor|armorplus:armor_sigil", "weapon|armorplus:weapon_sigil", "tool|armorplus:tool_sigil", "bow|armorplus:bow_sigil", "effect|armorplus:effect_sigil", "instant|armorplus:instant_sigil", "modded|armorplus:modded_sigil"]
+
+#Socketing runes in the ritual of a Rune Altar, removing them in a Grindstone
+[sockets]
+	#Roll a random number of sockets for each piece of equipment when it's crafted (or first picked up), using the weights of each kind. When disabled every piece has the maximum number of sockets
+	randomSockets = true
+	#Experience levels it costs to socket a rune (see "runeOverrides" for specific buffs)
+	# Default: 3
+	# Range: 1 ~ 39
+	socketXpCost = 3
+	#Enable the Socket Punch, which adds one socket (up to the maximum) to equipment in an Anvil. Needs "randomSockets" (without it every piece already has the maximum)
+	enableSocketPunch = true
+	#Experience levels it costs to add a socket with a Socket Punch
+	# Default: 10
+	# Range: 1 ~ 39
+	socketPunchXpCost = 10
+	#Experience levels it costs to take a single socketed rune out in a Rune Altar, which returns the rune
+	# Default: 5
+	# Range: 0 ~ 1000
+	runeRemovalXpCost = 5
+
+	#Armor sockets
+	[sockets.armorSockets]
+		#Maximum number of rune sockets on an armor piece (0 disables armor runes)
+		# Default: 2
+		# Range: 0 ~ 8
+		maxSockets = 2
+		#Weight of each socket count, starting at 0 sockets (e.g. [50, 40, 10] = 50% none, 40% one, 10% two). Counts above maxSockets are capped
+		weights = [50, 40, 10]
+
+	#Weapon sockets
+	[sockets.weaponSockets]
+		#Maximum number of rune sockets on a weapon (0 disables weapon runes)
+		# Default: 2
+		# Range: 0 ~ 8
+		maxSockets = 2
+		#Weight of each socket count, starting at 0 sockets. Counts above maxSockets are capped
+		weights = [50, 40, 10]
+
+	#Tool sockets: pickaxes, shovels, hoes, ... (#minecraft:enchantable/mining, except axes, which count as weapons). Tool runes work while the tool is held
+	[sockets.toolSockets]
+		#Maximum number of rune sockets on a tool (0 disables tool runes)
+		# Default: 2
+		# Range: 0 ~ 8
+		maxSockets = 2
+		#Weight of each socket count, starting at 0 sockets. Counts above maxSockets are capped
+		weights = [50, 40, 10]
+
+	#Ranged sockets: bows and crossbows. Ranged runes work on the arrows they fire
+	[sockets.rangedSockets]
+		#Maximum number of rune sockets on a bow or crossbow (0 disables ranged runes)
+		# Default: 2
+		# Range: 0 ~ 8
+		maxSockets = 2
+		#Weight of each socket count, starting at 0 sockets. Counts above maxSockets are capped
+		weights = [50, 40, 10]
+		#Seconds before a player can fire another Ender Shot
+		# Default: 30
+		# Range: 0 ~ 3600
+		enderShotCooldown = 30
+		#Extra durability a bow or crossbow loses per Ender Shot
+		# Default: 10
+		# Range: 0 ~ 1000
+		enderShotDurability = 10
+
+#Extracting runes in the Rune Altar
+[extraction]
+	#Base experience level cost to extract a rune (see "runeOverrides" for specific buffs)
+	# Default: 5
+	# Range: 0 ~ 1000
+	extractionBaseCost = 5
+	#Additional experience levels per level of the extracted buff (abilities count as level 1)
+	# Default: 3
+	# Range: 0 ~ 1000
+	extractionCostPerLevel = 3
+	#Levels lost when extracting a buff (e.g. Haste II becomes a Haste I rune). The level never goes below I
+	# Default: 1
+	# Range: 0 ~ 255
+	extractionLevelReduction = 1
+	#Destroy the equipment the rune is extracted from. When disabled it loses the extracted effect and some durability instead (see extractionDurabilityCost)
+	destroySourceOnExtract = false
+	#Fraction (0.0 - 1.0) of the max durability lost when the equipment is not destroyed
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	extractionDurabilityCost = 0.25
+	#Like extractionDurabilityCost, for equipment with at most extractionFewEffects extractable effects
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	extractionDurabilityCostFewEffects = 0.5
+	#Equipment with at most this many extractable effects uses extractionDurabilityCostFewEffects
+	# Default: 2
+	# Range: 0 ~ 64
+	extractionFewEffects = 2
+	#Additional experience levels to extract an effect, for every level it was upgraded on the equipment
+	# Default: 5
+	# Range: 0 ~ 1000
+	extractionUpgradeCostPerLevel = 5
+
+#Upgrading runes by combining two identical ones in the ritual of a Rune Altar
+[upgrading]
+	#Highest level a rune or an equipment's own effect can be upgraded to (1 disables upgrading), see "runeOverrides" max=... for specific buffs. Runes above it keep their level
+	# Default: 5
+	# Range: 1 ~ 256
+	maxRuneLevel = 5
+	#Base experience level cost to upgrade a rune. The total is capped at 39
+	# Default: 5
+	# Range: 1 ~ 39
+	upgradeBaseCost = 5
+	#Additional experience levels per level of the rune being upgraded
+	# Default: 3
+	# Range: 0 ~ 39
+	upgradeCostPerLevel = 3
+
+#Runes found in the world
+[world]
+	#Extra runes that can be found in loot, formatted as "armor|modid:effect|level", "weapon|modid:effect|level|seconds", "tool|modid:effect|level" (while held) or "ranged|modid:effect|level|seconds". These are added to the datapack runes (data/<namespace>/armorplus/rune/*.json), which include the built-in ones
+	worldRunes = []
+	#Loot tables that can contain a world rune, formatted as "loot_table|chance" (chance 0.0 - 1.0)
+	runeLootSources = ["minecraft:chests/ancient_city|0.15", "minecraft:chests/end_city_treasure|0.10", "minecraft:chests/bastion_treasure|0.10", "minecraft:chests/woodland_mansion|0.10", "minecraft:chests/stronghold_library|0.08", "minecraft:chests/buried_treasure|0.05", "minecraft:chests/desert_pyramid|0.10", "minecraft:chests/jungle_temple|0.10", "minecraft:chests/nether_bridge|0.10", "minecraft:chests/simple_dungeon|0.08", "minecraft:chests/abandoned_mineshaft|0.08", "minecraft:chests/pillager_outpost|0.08", "minecraft:chests/trial_chambers/reward|0.08", "minecraft:chests/stronghold_corridor|0.06", "minecraft:chests/stronghold_crossing|0.06", "minecraft:chests/shipwreck_treasure|0.06", "minecraft:chests/underwater_ruin_big|0.06", "minecraft:chests/igloo_chest|0.06", "minecraft:chests/ruined_portal|0.05", "minecraft:chests/bastion_other|0.05", "minecraft:chests/village/village_armorer|0.04", "minecraft:chests/village/village_weaponsmith|0.04", "minecraft:chests/village/village_toolsmith|0.04"]

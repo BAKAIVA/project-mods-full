@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "cyclic",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "cyclic:crusher"
+    }
+  ],
+  "type": "cyclic:crusher",
+  "ingredient": "minecraft:prismarine",
+  "energy": {
+    "ticks": 160,
+    "rfpertick": 20
+  },
+  "result": {
+    "count": 4,
+    "id": "minecraft:prismarine_shard"
+  },
+  "bonus": {
+    "percent": 0,
+    "bonus": {
+      "id": "minecraft:prismarine_shard",
+      "count": 1
+    }
+  }
+}

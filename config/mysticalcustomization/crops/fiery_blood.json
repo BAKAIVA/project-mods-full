@@ -1,0 +1,14 @@
+{
+  "name": "Fiery Blood",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "twilightforest:fiery_blood"
+  },
+  "color": "b22222",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

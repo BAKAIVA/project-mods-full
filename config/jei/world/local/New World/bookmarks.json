@@ -16,5 +16,6 @@
   {"recipe":"mysticalagriculture:prosperity_seed_base","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
   {"recipe":"refinedstorage:processor_binding","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
   {"ingredient":{"id":"refinedstorage:machine_casing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"refinedstorage:controller"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"refinedstorage:controller"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"kubejs:semente/naga_trophy","recipeType":"mysticalagriculture:infusion","bookmarkType":"RECIPE"}
 ]

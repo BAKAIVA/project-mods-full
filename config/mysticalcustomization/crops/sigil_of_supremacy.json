@@ -1,0 +1,14 @@
+{
+  "name": "Sigil Of Supremacy",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "apotheosis:sigil_of_supremacy"
+  },
+  "color": "e056fd",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

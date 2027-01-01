@@ -1,9 +1,3 @@
-#Controls whether the weapon crosshair/reticle is a custom color. Otherwise, uses the minecraft style background aware transparent color. Defaults to false
-solid_color_weapon_crosshair = false
-#The color of the weapon crosshair if the solid color crosshair option is enabled. Use a hexadecimal color format prefixed with #.
-weapon_crosshair_color = "#ffffff"
-#Whether upgrade module icons are always shown instead of needing to hold down SHIFT. (Defaults to false)
-always_show_upgrade_icons = false
 #Inverts the scroll direction for switching between equipment modes. By default, scroll down cycles forward.
 invert_mode_switch_scroll = false
 

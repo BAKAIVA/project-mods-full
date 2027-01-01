@@ -1,0 +1,62 @@
+{
+  "quest.3991CE3CE9A12327.title": "&6Phase 6: Spirits",
+  "quest.3991CE3CE9A12327.quest_desc": [
+    "Goal: craft the &dSpirit Rune&r.",
+    "",
+    "It needs: &dArcane Crystal&r (Phase 5).",
+    "",
+    "Crafting it unlocks the next phase. The machines on the right are what it opens up."
+  ],
+  "quest.5000EDF5FB942B6B.title": "Vinteum Dust",
+  "quest.5000EDF5FB942B6B.quest_desc": [
+    "&e💡&r Mine vinteum ore."
+  ],
+  "quest.7EAE190C61C3E7D0.title": "Dictionary Of Spirits",
+  "quest.7EAE190C61C3E7D0.quest_desc": [
+    "&e💡&r Your Occultism guide book."
+  ],
+  "quest.16565E4D47754CEC.title": "Otherstone",
+  "quest.16565E4D47754CEC.quest_desc": [
+    "&e💡&r Check the Dictionary of Spirits: you need Spirit Fire."
+  ],
+  "quest.47B21FB72AC247A9.title": "Spirit Rune",
+  "quest.47B21FB72AC247A9.quest_desc": [
+    "&e💡&r The recipe makes 2. Keep some: many machines need it."
+  ],
+  "quest.21FF03F50635CCEA.title": "16k ME Storage Component",
+  "quest.21FF03F50635CCEA.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Spirit Rune."
+  ],
+  "quest.79C99FCA5170333D.title": "64k ME Storage Component",
+  "quest.79C99FCA5170333D.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Spirit Rune."
+  ],
+  "quest.538C063048527F56.title": "Crafting Unit",
+  "quest.538C063048527F56.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Spirit Rune."
+  ],
+  "quest.4E14D3D65E6E7E2F.title": "ME Drive",
+  "quest.4E14D3D65E6E7E2F.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Spirit Rune."
+  ],
+  "quest.6491185363BF7832.title": "ME Pattern Provider",
+  "quest.6491185363BF7832.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Spirit Rune."
+  ],
+  "quest.15FA9C25A65001FE.title": "Molecular Assembler",
+  "quest.15FA9C25A65001FE.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Spirit Rune."
+  ],
+  "quest.122FEF903F3E5B9D.title": "Awakening Altar",
+  "quest.122FEF903F3E5B9D.quest_desc": [
+    "&e💡&r Mystical Agriculture - needs the Spirit Rune."
+  ],
+  "quest.1666224E6C0B20E5.title": "Golden Ritual Bowl",
+  "quest.1666224E6C0B20E5.quest_desc": [
+    "&e💡&r Occultism - needs the Spirit Rune."
+  ],
+  "quest.63B826B3EACC0CC9.title": "Incubator",
+  "quest.63B826B3EACC0CC9.quest_desc": [
+    "&e💡&r Theurgy - needs the Spirit Rune."
+  ]
+}

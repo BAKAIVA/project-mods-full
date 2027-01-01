@@ -1,0 +1,124 @@
+{
+  id: "2139A572AEFC76C0",
+  order_index: 2,
+  icon: {
+    id: "ftbquests:custom_icon",
+    count: 1,
+    components: {
+      "ftbquests:icon": "nlp:textures/questpics/dice_tier3.png",
+    },
+  },
+  loot_size: 1,
+  hide_tooltip: true,
+  use_title: true,
+  rewards: [
+    {
+      id: "59C59036EB5DB412",
+      item: {
+        id: "minecraft:diamond",
+        count: 1,
+      },
+      count: 8,
+      weight: 10.0,
+    },
+    {
+      id: "759A4A24DE4AE297",
+      item: {
+        id: "minecraft:emerald",
+        count: 1,
+      },
+      count: 12,
+      weight: 8.0,
+    },
+    {
+      id: "4286012A26BE4D76",
+      item: {
+        id: "minecraft:golden_carrot",
+        count: 1,
+      },
+      count: 32,
+      weight: 8.0,
+    },
+    {
+      id: "141C902655553557",
+      item: {
+        id: "minecraft:obsidian",
+        count: 1,
+      },
+      count: 16,
+      weight: 8.0,
+    },
+    {
+      id: "35B5E3923EEF2143",
+      item: {
+        id: "minecraft:blaze_rod",
+        count: 1,
+      },
+      count: 8,
+      weight: 8.0,
+    },
+    {
+      id: "0F03B0ADA4F46495",
+      item: {
+        id: "minecraft:ender_pearl",
+        count: 1,
+      },
+      count: 8,
+      weight: 8.0,
+    },
+    {
+      id: "669FEE6FEB319D51",
+      item: {
+        id: "minecraft:gunpowder",
+        count: 1,
+      },
+      count: 24,
+      weight: 8.0,
+    },
+    {
+      id: "194E6D60496C789F",
+      item: {
+        id: "minecraft:experience_bottle",
+        count: 1,
+      },
+      count: 32,
+      weight: 8.0,
+    },
+    {
+      id: "05A1DFB07FAF11CD",
+      item: {
+        id: "mysticalagriculture:imperium_essence",
+        count: 1,
+      },
+      count: 8,
+      weight: 6.0,
+    },
+    {
+      id: "415ADC4613EF119E",
+      item: {
+        id: "minecraft:ghast_tear",
+        count: 1,
+      },
+      count: 4,
+      weight: 5.0,
+    },
+    {
+      id: "04F04F7A6382F64B",
+      item: {
+        id: "minecraft:netherite_scrap",
+        count: 1,
+      },
+      count: 2,
+      weight: 4.0,
+    },
+    {
+      id: "0AC3CD5FE383278D",
+      item: {
+        id: "minecraft:shulker_shell",
+        count: 1,
+      },
+      count: 2,
+      weight: 3.0,
+    },
+  ],
+}

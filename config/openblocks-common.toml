@@ -1,0 +1,264 @@
+[scaffolding]
+	#Chance denominator for a scaffolding block to break on a random tick. 0 breaks on every random tick.
+	# Default: 4
+	# Range: > 0
+	despawnRate = 4
+
+[sponge]
+	#Sponge block range (distance from center).
+	# Default: 3
+	# Range: 0 ~ 32
+	spongeRange = 3
+	#Sponge-on-a-stick range (distance from center).
+	# Default: 3
+	# Range: 0 ~ 32
+	spongeStickRange = 3
+	#Sponge-on-a-stick durability. Applied at registration; restart required after change.
+	# Default: 256
+	# Range: > 1
+	spongeStickUseCount = 256
+	#Should sponge block update neighbours after liquid removal?
+	blockUpdate = false
+	#Should sponge-on-a-stick update neighbours after liquid removal?
+	stickBlockUpdate = false
+
+[ladder]
+	#If true, a single rope ladder item places all the way down and drops nothing when broken.
+	infiniteMode = false
+
+[dropblock]
+	#The range of the elevator.
+	# Default: 20
+	# Range: 1 ~ 256
+	searchDistance = 20
+	#Disable limit of blocks between elevators.
+	ignoreAllBlocks = false
+	#Ignore non-full blocks when counting pass-through limit.
+	ignoreHalfBlocks = false
+	#Maximum blocks the elevator can pass through before failing.
+	# Default: 4
+	# Range: 0 ~ 256
+	maxPassThrough = 4
+	#Move player to center of block after teleporting.
+	centerOnBlock = false
+	#Allow teleport into spaces with small/custom collision boxes.
+	irregularBlocksArePassable = true
+	#XP consumed by elevator (total = ratio * distance). 0 disables.
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	elevatorXpDrainRatio = 0.0
+	#Special pass rules: modId:blockName:action. Actions: abort, increment, ignore.
+	specialBlockRules = []
+	#Treat blocks as elevators. Examples: 'minecraft:white_wool' or 'minecraft:white_wool;yellow' (color after ';'). Optional '#property=value' filters.
+	overrides = []
+
+[guide]
+	#0 = always show guide, 1 = need redstone power, -1 = inverted.
+	# Default: 1
+	# Range: -1 ~ 1
+	redstoneSensitivity = 1
+	#Maximum squared distance (blocks) at which guide markers render.
+	# Default: 65536.0
+	# Range: 1.0 ~ 1.0E9
+	renderDistanceSq = 65536.0
+
+[fan]
+	#Maximum force applied every tick to entities nearby (linear decay).
+	# Default: 0.05
+	# Range: 0.0 ~ 10.0
+	fanForce = 0.05
+	#Range of fan in blocks.
+	# Default: 10.0
+	# Range: 1.0 ~ 64.0
+	fanRange = 10.0
+	#If true, fan force scales with redstone power; if false, always full power.
+	redstoneActivated = true
+
+[itemdropper]
+	#Maximum speed that can be set in item dropper GUI.
+	# Default: 4.0
+	# Range: 0.1 ~ 64.0
+	maxItemDropSpeed = 4.0
+
+[features]
+	#Millibuckets of xpjuice per experience point.
+	# Default: 20
+	# Range: 1 ~ 10000
+	xpToLiquidRatio = 20
+	#Enable the Unstable (explosive) armor enchantment.
+	explosiveEnchantment = true
+	#Enable the Last Stand armor enchantment.
+	lastStandEnchantment = true
+	#Unstable level 3 explosions can break blocks.
+	explosiveEnchantGrief = true
+
+[breaker]
+	#Max block-break actions per neighbor-update burst.
+	# Default: 16
+	# Range: 1 ~ 256
+	actionLimit = 16
+
+[placer]
+	#Max block-place actions per neighbor-update burst.
+	# Default: 16
+	# Range: 1 ~ 256
+	actionLimit = 16
+
+[sprinkler]
+	#1/chance that crops will be fertilized without bonemeal.
+	# Default: 500
+	# Range: > 1
+	fertilizeChance = 500
+	#1/chance that crops will be fertilized with bonemeal.
+	# Default: 200
+	# Range: > 1
+	bonemealFertilizeChance = 200
+	#Range in each cardinal direction that crops will be affected.
+	# Default: 4
+	# Range: 1 ~ 32
+	effectiveRange = 4
+	#Capacity (mB) of internal water tank.
+	# Default: 50
+	# Range: 1 ~ 16000
+	internalTankCapacity = 50
+	#Consume rate of bonemeal (ticks per item).
+	# Default: 600
+	# Range: > 1
+	bonemealConsumeRate = 600
+	#Consume rate of water (ticks per mB).
+	# Default: 20
+	# Range: > 1
+	waterConsumeRate = 20
+
+[xpBucket]
+	#If true, right-clicking a fluid handler with an XP bucket fills/empties it.
+	directFill = true
+
+[graves]
+	#Try to overwrite blocks with graves if no suitable place is found on first try.
+	destructiveGraves = false
+	#Size of cube searched for spaces suitable for grave spawning.
+	# Default: 10
+	# Range: 1 ~ 64
+	spawnRange = 10
+	#Store contents of spawned graves into separate NBT files (restorable with /ob_inventory).
+	storeContents = true
+	#Should graves randomly spawn skeletons/bats?
+	spawnSkeletons = true
+	#Skeleton/bat spawn chance per tick (0..1).
+	# Default: 0.002
+	# Range: 0.0 ~ 1.0
+	skeletonSpawnRate = 0.002
+	#Require a gravestone item in the player's drops (consumed).
+	requiresGraveInInv = false
+	#Chance of thunderstorm when digging a grave with a shovel (0..1).
+	# Default: 0.03
+	# Range: 0.0 ~ 1.0
+	specialActionFrequency = 0.03
+	#Can a grave spawn a dirt block under itself when needed?
+	canSpawnBase = true
+	#Minimal height where a grave may spawn.
+	# Default: 6
+	# Range: -64 ~ 512
+	minimalPosY = 6
+	#Maximal height where a grave may spawn.
+	# Default: 249
+	# Range: -64 ~ 512
+	maximalPosY = 249
+	#Extra logging when graves are created.
+	debugGraves = false
+
+[trophy]
+	#Base chance factor for trophy drops. Formula: (looting + rand/4) * chance - rand > 0.
+	# Default: 0.001
+	# Range: 0.0 ~ 1.0
+	trophyDropChance = 0.001
+	#If true, any living mob (including from other mods) can drop a trophy when killed.
+	allowModMobs = true
+	#Entity ids that never drop trophies. Use full ids (mod:entity), path-only names,
+	#or namespace:* to blacklist a whole mod.
+	entityBlacklist = ["minecraft:armor_stand", "openblocks:mini_me", "openblocks:luggage", "openblocks:magnet", "openblocks:cartographer", "openblocks:golden_eye", "openblocks:glyph"]
+
+[devnull]
+	#If true, sneak+right-click is required to open /dev/null GUI.
+	sneakClickToGui = true
+
+[imaginary]
+	#Speed of imaginary blocks fading/appearing.
+	# Default: 0.0075
+	# Range: 0.0 ~ 1.0
+	fadingSpeed = 0.0075
+	#Number of newly created crayon/pencil uses.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	numberOfUses = 10.0
+
+[hangglider]
+	#Enable thermal lift and client variometer for hang gliders.
+	enableThermal = true
+
+[crane]
+	#Enable collision checking of crane arm (can feel sticky; off by default in port).
+	doCraneCollisionCheck = false
+	#If true, sneak while holding right-click extends; otherwise each use toggles direction.
+	boringMode = true
+
+[magnet]
+	#Can crane magnet pick entities?
+	pickEntities = true
+	#Can crane magnet pick blocks?
+	pickBlocks = true
+
+[cartographer]
+	#Blocks invisible to cartographer (resource locations, case sensitive).
+	blockBlacklist = []
+	#Always report invalid height map requests in the log.
+	reportInvalidRequest = false
+
+[projector]
+	#Light level emitted by an active projector (0-15).
+	# Default: 10
+	# Range: 0 ~ 15
+	lightLevel = 10
+
+[goldenEye]
+	#Log / chat debug messages when learning structures with the golden eye.
+	eyeDebug = false
+
+[sonicGlasses]
+	#World dimming opacity while wearing sonic glasses (0-1).
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	opacity = 0.8
+
+[tomfoolery]
+	#Enable the Flim Flam enchantment (armor and swords).
+	flimFlamEnchantment = true
+	#Allow random self flim-flam when fighting mobs with the enchantment.
+	flimFlamPvETriggers = true
+	#Cooldown between flim-flam effects per player (ticks).
+	# Default: 300
+	# Range: 0 ~ 72000
+	flimFlamCooldownTicks = 300
+	#Disable silly features (brick keybind / whoops).
+	soSerious = false
+	#Allow brick key while a GUI is open.
+	fartTyping = false
+	#Flim Flam effect ids that will never be selected.
+	flimFlamBlacklist = []
+	#If true, only select effects marked safe (no destructive world edits).
+	flimFlamSafeOnly = false
+
+[canvas]
+	#If true, paintbrush converts suitable blocks into canvas then paints. Otherwise only paints existing paintables / recolors dyes.
+	paintbrushReplacesBlocks = true
+
+[skyblock]
+	#Capture sky framebuffer for sky blocks. Disable if shaders crash.
+	renderingEnabled = true
+	#Force sky capture even with Iris/Oculus loaded (may glitch with shader packs).
+	shaderPackOverride = false
+
+[radio]
+	#Enable the audiophile (radio) villager profession and radio job-site block.
+	radioVillagerEnabled = true

@@ -1,0 +1,1867 @@
+{
+  id: "55101AEEFF5B1529",
+  group: "1AAC1E0002F19CE6",
+  order_index: 3,
+  icon: {
+    id: "ae2:creative_storage_cell",
+    count: 1,
+  },
+  filename: "creative_items",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      x: 0.0,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "44933B84EF16BABF",
+      tasks: [
+        {
+          id: "3866715CADBE8DF8",
+          type: "item",
+          item: {
+            id: "adv_rocketry:creative_energy_input",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4383119A750DBE07",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 1.4,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7A6A82C3C3E45428",
+      tasks: [
+        {
+          id: "7047A5AFB2F07C34",
+          type: "item",
+          item: {
+            id: "ae2:creative_storage_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "10AA66FC141A453A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.8,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "41642B5960DA4F2B",
+      tasks: [
+        {
+          id: "28F37CF87EA25AE5",
+          type: "item",
+          item: {
+            id: "ae2lt:infinite_storage_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0EE53904EFB6C4E9",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 4.199999999999999,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "41BDEB07D647C909",
+      tasks: [
+        {
+          id: "74776543D95118B0",
+          type: "item",
+          item: {
+            id: "ae2omnicells:creative_ae_cell_biginteger",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6F56741A7F968AE2",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "44A206373DF66D02",
+      tasks: [
+        {
+          id: "58D007DEE96192C2",
+          type: "item",
+          item: {
+            id: "ae2omnicells:creative_ae_cell_long",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6A28D6CC707744A3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "39B5A1CBFEEF62F3",
+      tasks: [
+        {
+          id: "7E8C5D9B00E64E68",
+          type: "item",
+          item: {
+            id: "appliedthaumaturge:essentia_cell_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1AFBCAC3073CB288",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 8.399999999999999,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "5356F853D6D422B4",
+      tasks: [
+        {
+          id: "036C081942456420",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:infinity_orb",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "32F69018CA267A24",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 9.799999999999999,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "3E60ADBBA0ABCD6E",
+      tasks: [
+        {
+          id: "7625A4EECDC47766",
+          type: "item",
+          item: {
+            id: "cyclic:battery_infinite",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "23547611A6CE1963",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 11.2,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "16BC053DCF859ED4",
+      tasks: [
+        {
+          id: "37AEEA7DA9F019FD",
+          type: "item",
+          item: {
+            id: "cyclic:item_infinite",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3DE85297E5836AA3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 12.6,
+      y: 0.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "0D91CC87FFBAED8F",
+      tasks: [
+        {
+          id: "42E48BABED60E9C0",
+          type: "item",
+          item: {
+            id: "enderio_evolution:creative_batch_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "46444A3C0448F839",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "2B3A3E6BBF1D802E",
+      tasks: [
+        {
+          id: "3137EE36C31CC620",
+          type: "item",
+          item: {
+            id: "enderio_evolution:creative_stack_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "207B7D33E1315F79",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 1.4,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "15953E1F1A46B6AB",
+      tasks: [
+        {
+          id: "755B948A0246F2B6",
+          type: "item",
+          item: {
+            id: "energizedpower:creative_battery",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "67B8E3925F6F6C24",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.8,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "0F96243B2828F3B7",
+      tasks: [
+        {
+          id: "6059ABFDF7D61344",
+          type: "item",
+          item: {
+            id: "energizedpower:creative_battery_box",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6A7E65A94983103E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 4.199999999999999,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "1AB34D746A65E931",
+      tasks: [
+        {
+          id: "04A2D2140002269A",
+          type: "item",
+          item: {
+            id: "energizedpower:creative_fluid_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2FCF353A03398CB0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "24D30826599922BA",
+      tasks: [
+        {
+          id: "69D50358448E6C32",
+          type: "item",
+          item: {
+            id: "energizedpower:creative_item_silo",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "62D777E45465D0F7",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "40993EF22843FA0E",
+      tasks: [
+        {
+          id: "5AC8DC5343BC43DE",
+          type: "item",
+          item: {
+            id: "evilcraft:creative_blood_drop",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "240FD1A80445FB6F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 8.399999999999999,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6CD325D18CFC569A",
+      tasks: [
+        {
+          id: "5DF9BC154521CF68",
+          type: "item",
+          item: {
+            id: "extrautilitiesreborn:creative_chest",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2EC9CCC88D08B74A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 9.799999999999999,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "57988BF81FEFFDE2",
+      tasks: [
+        {
+          id: "6514CA9FB4F2DE71",
+          type: "item",
+          item: {
+            id: "extrautilitiesreborn:creative_drum",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "67B0C1C042B5C405",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 11.2,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "05020AE1858CCA2E",
+      tasks: [
+        {
+          id: "3E4863A41F923B38",
+          type: "item",
+          item: {
+            id: "extrautilitiesreborn:creative_energy_source",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "08F8013A7297F569",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 12.6,
+      y: 1.4,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "2F7C677C0BDA9497",
+      tasks: [
+        {
+          id: "6D1C1035F16DCA8A",
+          type: "item",
+          item: {
+            id: "extrautilitiesreborn:creative_harvest",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5D008819CA1C52DA",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7C0BE6BBA6C79F7A",
+      tasks: [
+        {
+          id: "41139989E1647FC7",
+          type: "item",
+          item: {
+            id: "extrautilitiesreborn:creative_spikes",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1E6F571396DE2467",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 1.4,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "0464E30F7C1A3F2A",
+      tasks: [
+        {
+          id: "17C1AB90D5E0D756",
+          type: "item",
+          item: {
+            id: "fluidtank:creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "79ECA5BF5666CE0A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.8,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "771BB07D6D21AF32",
+      tasks: [
+        {
+          id: "323008CA27BC975F",
+          type: "item",
+          item: {
+            id: "ftbic:creative_battery",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "66F5101E60F96956",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 4.199999999999999,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "0FAD9D7F0E6495F3",
+      tasks: [
+        {
+          id: "4789E14D5ECF43DE",
+          type: "item",
+          item: {
+            id: "functionalstorage:creative_vending_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6B44BE92A7644A59",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "5FDFAA802090C99A",
+      tasks: [
+        {
+          id: "2FDD084FC9F208F9",
+          type: "item",
+          item: {
+            id: "functionalstorage:max_storage_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "03C7E49368ADF09A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "2D21C7E36D8D28BB",
+      tasks: [
+        {
+          id: "51DADD1E73096994",
+          type: "item",
+          item: {
+            id: "iceandfire:creative_dragon_meal",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1064756180B9CF4E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 8.399999999999999,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "008C932D4C1D6C68",
+      tasks: [
+        {
+          id: "01C6EF42B62CB0EC",
+          type: "item",
+          item: {
+            id: "integrateddynamics:energy_battery_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2B1D2C068A7124B0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 9.799999999999999,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "53E943CAB8C06863",
+      tasks: [
+        {
+          id: "0E3B9A3232B98C17",
+          type: "item",
+          item: {
+            id: "irontanks:creative_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2FD52BABCEC409F4",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 11.2,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "3470A2DB15CC6C0D",
+      tasks: [
+        {
+          id: "67F4AD815556E8ED",
+          type: "item",
+          item: {
+            id: "ltxi:infinite_energy_cell_array",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "65996F97BCAF6D83",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 12.6,
+      y: 2.8,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "2FB94F82117DC747",
+      tasks: [
+        {
+          id: "56BC86C204115CC6",
+          type: "item",
+          item: {
+            id: "ltxi:infinite_lava_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "73C7E209E7E8285B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "242C596F3EF3A687",
+      tasks: [
+        {
+          id: "77C5E20CEC1B1A8F",
+          type: "item",
+          item: {
+            id: "ltxi:infinite_water_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "734E5948EC3B7B90",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 1.4,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "497CDAC3CA674EB6",
+      tasks: [
+        {
+          id: "587D11DDD059A4BC",
+          type: "item",
+          item: {
+            id: "mffs:infinite_power_card",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "240BBD3DA8449164",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.8,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "4547A61561583786",
+      tasks: [
+        {
+          id: "0A050F243F046349",
+          type: "item",
+          item: {
+            id: "mininggadgets:upgrade_battery_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5F63FF9F214986AA",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 4.199999999999999,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "54FE149D8F0DA357",
+      tasks: [
+        {
+          id: "7AF7FE91EFB2B787",
+          type: "item",
+          item: {
+            id: "modularrouters:creative_module",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5C22823B1D6C96B7",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "224358B80A104442",
+      tasks: [
+        {
+          id: "5DF889C7FA8BA08C",
+          type: "item",
+          item: {
+            id: "mysticalagradditions:creative_essence",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "269A88E889659477",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "35AEE3EBBF548A98",
+      tasks: [
+        {
+          id: "41FC05B3D165F4B9",
+          type: "item",
+          item: {
+            id: "mysticalagriculture:creative_soulium_dagger",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1A11502F80AC638E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 8.399999999999999,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "13F60BC588F4FE2A",
+      tasks: [
+        {
+          id: "20D8B599BA0A8A0D",
+          type: "item",
+          item: {
+            id: "nautec:creative_energy_source",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "770A3220C58A3176",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 9.799999999999999,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "65C7FCA6019ED213",
+      tasks: [
+        {
+          id: "14FAA81FCDC467F4",
+          type: "item",
+          item: {
+            id: "nautec:creative_power_source",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6A17A3AB6B572DD3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 11.2,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "4815EAF65895EC0E",
+      tasks: [
+        {
+          id: "1DAE74C344C4E4D4",
+          type: "item",
+          item: {
+            id: "neovitae:activation_crystal_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7150C8B2BF2C6401",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 12.6,
+      y: 4.199999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6147D7ED39576B50",
+      tasks: [
+        {
+          id: "3EE2D142B9BA33FE",
+          type: "item",
+          item: {
+            id: "omni_pipes:creative_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0E5BC69E2DBA1EFC",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "008373904D8868EC",
+      tasks: [
+        {
+          id: "395DCEC9E06A6B94",
+          type: "item",
+          item: {
+            id: "oritech:creative_storage",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2D786B4A73907626",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 1.4,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "0FC4AFD8DF65819E",
+      tasks: [
+        {
+          id: "093E601E450AD6A1",
+          type: "item",
+          item: {
+            id: "oritech:creative_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5950D0AE0CB5CB29",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.8,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "25EDD012D3A4A730",
+      tasks: [
+        {
+          id: "5A33BCFCE571A8DB",
+          type: "item",
+          item: {
+            id: "pipez:infinity_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "508884B8C925AED9",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 4.199999999999999,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "2C4079E89B64D5DD",
+      tasks: [
+        {
+          id: "4CD9C88C9C2D3D1D",
+          type: "item",
+          item: {
+            id: "powah:energy_cell_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "28680C4DA9B6FC17",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7C74C813857654B3",
+      tasks: [
+        {
+          id: "5FBE3A12D15AA79F",
+          type: "item",
+          item: {
+            id: "rats:creative_cheese",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "24595DAFEAC209D0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "758827FE2DA9DAB8",
+      tasks: [
+        {
+          id: "736C643A9EE8BC41",
+          type: "item",
+          item: {
+            id: "rats:rat_upgrade_combined_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "35B2E793CD793CCC",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 8.399999999999999,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6ABE877CA4F992DE",
+      tasks: [
+        {
+          id: "4FA66A7164EA556E",
+          type: "item",
+          item: {
+            id: "rats:rat_upgrade_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6D9743FC358A645D",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 9.799999999999999,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "75DDEFDA9B9D80AC",
+      tasks: [
+        {
+          id: "6A473B439E8E1CD4",
+          type: "item",
+          item: {
+            id: "refinedstorage:creative_fluid_storage_block",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1D1D2A5A87CFE1C9",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 11.2,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "5460904C5CE179F8",
+      tasks: [
+        {
+          id: "58E48EBE4488CB37",
+          type: "item",
+          item: {
+            id: "refinedstorage:creative_portable_grid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "19667C6E61783E77",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 12.6,
+      y: 5.6,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "67F86DD344548B3C",
+      tasks: [
+        {
+          id: "5396BEFD874D4A4F",
+          type: "item",
+          item: {
+            id: "refinedstorage:creative_range_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1C592749B3DDB9C3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "08ECF148FAD0C3B4",
+      tasks: [
+        {
+          id: "03D26AA6A67F7D0A",
+          type: "item",
+          item: {
+            id: "refinedstorage:creative_storage_block",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "096DE50D7CBC2416",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 1.4,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "38D6ED51C36E17F6",
+      tasks: [
+        {
+          id: "4DF4D9F7E3155174",
+          type: "item",
+          item: {
+            id: "refinedstorage:creative_wireless_autocrafting_monitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4ABA3F114425312B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.8,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "38B32E8F3DDDDC2E",
+      tasks: [
+        {
+          id: "3FA85C7AAD482D1D",
+          type: "item",
+          item: {
+            id: "refinedstorage:creative_wireless_network_monitor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2741291F9428EF55",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 4.199999999999999,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "5A1BC5E9972E495E",
+      tasks: [
+        {
+          id: "34A4013197B4DE8E",
+          type: "item",
+          item: {
+            id: "refinedstorage_quartz_arsenal:creative_wireless_crafting_grid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "17CF482BCF712E9B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "12062430F500F2EE",
+      tasks: [
+        {
+          id: "5B0C7855D1EB569E",
+          type: "item",
+          item: {
+            id: "refinedstorage_quartz_arsenal:creative_wireless_pattern_grid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "410FF8CCAC8A4642",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7B1E24960CF0DA8D",
+      tasks: [
+        {
+          id: "180A349BF3028A15",
+          type: "item",
+          item: {
+            id: "replication:creative_matter_tank",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3CB639D5C4CE316D",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 8.399999999999999,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6E156FE84CAA02E1",
+      tasks: [
+        {
+          id: "010DCD1EDFDF696C",
+          type: "item",
+          item: {
+            id: "replication:creative_memory_chip",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6D4EE95AF84AD5A5",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 9.799999999999999,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7E30B4BD176359D3",
+      tasks: [
+        {
+          id: "0F7851F2659EBC0B",
+          type: "item",
+          item: {
+            id: "rftoolspower:dimensionalcell_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "024C3FC754469147",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 11.2,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "3C7D6A9B0F72ADA5",
+      tasks: [
+        {
+          id: "6DADFC1A437FAA55",
+          type: "item",
+          item: {
+            id: "rftoolsutility:creative_screen",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1B3B9DBD8C91B17E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 12.6,
+      y: 7.0,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "27C6F6A8AEB3D63A",
+      tasks: [
+        {
+          id: "4D8CDB03EA94E54F",
+          type: "item",
+          item: {
+            id: "sophisticatedbackpacks:survival_infinity_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "085EA5D09BE7F223",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 8.399999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "55CD8AC816A75A79",
+      tasks: [
+        {
+          id: "1F47C9EB545DB5FD",
+          type: "item",
+          item: {
+            id: "sophisticatedstorage:survival_infinity_upgrade",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0D04A111B6B80BBA",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 1.4,
+      y: 8.399999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "47B9D2DC745FFA11",
+      tasks: [
+        {
+          id: "3B42B5806D2542F9",
+          type: "item",
+          item: {
+            id: "thaumaturge:creative_flux_sponge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "52E6BFFEB8FAF260",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.8,
+      y: 8.399999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "5F7BDBC796A6ACBC",
+      tasks: [
+        {
+          id: "24FD07B8FA3311E2",
+          type: "item",
+          item: {
+            id: "thaumaturge:creative_node_placer",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2F803BEEE9D19CC6",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 4.199999999999999,
+      y: 8.399999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "5640B85BD2BF73B8",
+      tasks: [
+        {
+          id: "2961F04662E576C3",
+          type: "item",
+          item: {
+            id: "thaumaturge:jar_creative",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "049C2ED929C1C87E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.6,
+      y: 8.399999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "0A06398AE2A5AA7E",
+      tasks: [
+        {
+          id: "1736E311A3ED7A1B",
+          type: "item",
+          item: {
+            id: "universalgrid:creative_wireless_universal_grid",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4A8F6157C5021390",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 8.399999999999999,
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7A8D91334DCB40FE",
+      tasks: [
+        {
+          id: "0A525F67C32A13FD",
+          type: "item",
+          item: {
+            id: "xycraft_machines:creative_cell",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6ED0EFC7B2E802AE",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

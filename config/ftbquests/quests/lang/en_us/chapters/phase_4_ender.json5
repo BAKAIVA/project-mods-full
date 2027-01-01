@@ -1,0 +1,150 @@
+{
+  "quest.5CA6BF9272840FA5.title": "&6Phase 4: Ender",
+  "quest.5CA6BF9272840FA5.quest_desc": [
+    "Goal: craft the &dEnder Matrix&r.",
+    "",
+    "It needs: &dApprentice Seal&r (Phase 1), &dMechanical Core&r (Phase 3).",
+    "",
+    "Crafting it unlocks the next phase. The machines on the right are what it opens up."
+  ],
+  "quest.536C1BDEEFB601B7.title": "Grains of Infinity",
+  "quest.536C1BDEEFB601B7.quest_desc": [
+    "&e💡&r Start a fire on bedrock, or grow them later."
+  ],
+  "quest.02F142FE4D0BE16E.title": "Void Chassis",
+  "quest.02F142FE4D0BE16E.quest_desc": [
+    "&e💡&r Unlocked by the Mechanical Core."
+  ],
+  "quest.261BC9D715386D2B.title": "Alloy Smelter",
+  "quest.261BC9D715386D2B.quest_desc": [
+    "&e💡&r Needed for the Ender IO alloys."
+  ],
+  "quest.701FB117EB5163DC.title": "Conductive Alloy Ingot",
+  "quest.701FB117EB5163DC.quest_desc": [],
+  "quest.6C9A9754D2DD3B00.title": "Energetic Alloy Ingot",
+  "quest.6C9A9754D2DD3B00.quest_desc": [],
+  "quest.27BC39CCF447BEE1.title": "Ender Matrix",
+  "quest.27BC39CCF447BEE1.quest_desc": [
+    "&e💡&r The recipe makes 2. Keep some: many machines need it."
+  ],
+  "quest.78CFC1CDEB65B04B.title": "Advanced Machine Frame",
+  "quest.78CFC1CDEB65B04B.quest_desc": [
+    "&e💡&r Energized Power - needs the Ender Matrix."
+  ],
+  "quest.43637200921B6D8D.title": "Advanced Canning Machine",
+  "quest.43637200921B6D8D.quest_desc": [
+    "&e💡&r FTB Industrial Contraptions - needs the Ender Matrix."
+  ],
+  "quest.6AA439C3A4FF2442.title": "Advanced Centrifuge",
+  "quest.6AA439C3A4FF2442.quest_desc": [
+    "&e💡&r FTB Industrial Contraptions - needs the Ender Matrix."
+  ],
+  "quest.0B2E219EA0ED3F4F.title": "Advanced Compressor",
+  "quest.0B2E219EA0ED3F4F.quest_desc": [
+    "&e💡&r FTB Industrial Contraptions - needs the Ender Matrix."
+  ],
+  "quest.5E98DB0A59C7EB39.title": "Advanced Powered Furnace",
+  "quest.5E98DB0A59C7EB39.quest_desc": [
+    "&e💡&r FTB Industrial Contraptions - needs the Ender Matrix."
+  ],
+  "quest.0DB521B2A8204987.title": "Simulation Chamber",
+  "quest.0DB521B2A8204987.quest_desc": [
+    "&e💡&r Hostile Neural Networks - needs the Ender Matrix."
+  ],
+  "quest.6BF4FCB34ABB49D5.title": "Netherite Furnace",
+  "quest.6BF4FCB34ABB49D5.quest_desc": [
+    "&e💡&r Iron Furnaces - needs the Ender Matrix."
+  ],
+  "quest.7AF3CD64655D1D0B.title": "Laser Node",
+  "quest.7AF3CD64655D1D0B.quest_desc": [
+    "&e💡&r LaserIO - needs the Ender Matrix."
+  ],
+  "quest.4C35550482170014.title": "Machine Housing",
+  "quest.4C35550482170014.quest_desc": [
+    "&e💡&r LTX Industries - needs the Ender Matrix."
+  ],
+  "quest.373A89A70B6E7293.title": "Mining Gadget MK1",
+  "quest.373A89A70B6E7293.quest_desc": [
+    "&e💡&r Mining Gadgets - needs the Ender Matrix."
+  ],
+  "quest.25C375FA73DCC3A9.title": "Mining Gadget MK2",
+  "quest.25C375FA73DCC3A9.quest_desc": [
+    "&e💡&r Mining Gadgets - needs the Ender Matrix."
+  ],
+  "quest.4F95C263CF5D4978.title": "Mining Gadget MK3",
+  "quest.4F95C263CF5D4978.quest_desc": [
+    "&e💡&r Mining Gadgets - needs the Ender Matrix."
+  ],
+  "quest.091B205AF6AD6544.title": "Modular Router",
+  "quest.091B205AF6AD6544.quest_desc": [
+    "&e💡&r Modular Routers - needs the Ender Matrix."
+  ],
+  "quest.13F1D7103D0ECD47.title": "Advanced Machine Core",
+  "quest.13F1D7103D0ECD47.quest_desc": [
+    "&e💡&r Oritech - needs the Ender Matrix."
+  ],
+  "quest.36C7EE272514EF27.title": "Atomic Forge",
+  "quest.36C7EE272514EF27.quest_desc": [
+    "&e💡&r Oritech - needs the Ender Matrix."
+  ],
+  "quest.07350BC323D27405.title": "Enderic Laser",
+  "quest.07350BC323D27405.quest_desc": [
+    "&e💡&r Oritech - needs the Ender Matrix."
+  ],
+  "quest.7BC9B50715E6B40A.title": "Fragment Forge",
+  "quest.7BC9B50715E6B40A.quest_desc": [
+    "&e💡&r Oritech - needs the Ender Matrix."
+  ],
+  "quest.57BBC62DE961D4E3.title": "Industrial Chiller",
+  "quest.57BBC62DE961D4E3.quest_desc": [
+    "&e💡&r Oritech - needs the Ender Matrix."
+  ],
+  "quest.3696FA3C05008AE8.title": "Refinery",
+  "quest.3696FA3C05008AE8.quest_desc": [
+    "&e💡&r Oritech - needs the Ender Matrix."
+  ],
+  "quest.67CC1FCDFEE234EF.title": "Dielectric Casing",
+  "quest.67CC1FCDFEE234EF.quest_desc": [
+    "&e💡&r Powah - needs the Ender Matrix."
+  ],
+  "quest.0C7943463BB53F21.title": "Machine Base",
+  "quest.0C7943463BB53F21.quest_desc": [
+    "&e💡&r RFToolsBase - needs the Ender Matrix."
+  ],
+  "quest.25C00C44E460491C.title": "Machine Frame",
+  "quest.25C00C44E460491C.quest_desc": [
+    "&e💡&r RFToolsBase - needs the Ender Matrix."
+  ],
+  "quest.0146262EAD534FEA.title": "Solar Amethystine",
+  "quest.0146262EAD534FEA.quest_desc": [
+    "&e💡&r Void Miners Remastered - needs the Ender Matrix."
+  ],
+  "quest.2231F645C681300B.title": "Solar Aurantium",
+  "quest.2231F645C681300B.quest_desc": [
+    "&e💡&r Void Miners Remastered - needs the Ender Matrix."
+  ],
+  "quest.734CE1966F5AB040.title": "Solar Azurine",
+  "quest.734CE1966F5AB040.quest_desc": [
+    "&e💡&r Void Miners Remastered - needs the Ender Matrix."
+  ],
+  "quest.10418AF98A350939.title": "Solar Caerium",
+  "quest.10418AF98A350939.quest_desc": [
+    "&e💡&r Void Miners Remastered - needs the Ender Matrix."
+  ],
+  "quest.5AFD3EC37D495FB4.title": "Solar Citrinetine",
+  "quest.5AFD3EC37D495FB4.quest_desc": [
+    "&e💡&r Void Miners Remastered - needs the Ender Matrix."
+  ],
+  "quest.14371DF1B86C224B.title": "Solar Rosarium",
+  "quest.14371DF1B86C224B.quest_desc": [
+    "&e💡&r Void Miners Remastered - needs the Ender Matrix."
+  ],
+  "quest.70DEF7F19B24B941.title": "Solar Rubetine",
+  "quest.70DEF7F19B24B941.quest_desc": [
+    "&e💡&r Void Miners Remastered - needs the Ender Matrix."
+  ],
+  "quest.38DFBBC38B9857BC.title": "Solar Verdium",
+  "quest.38DFBBC38B9857BC.quest_desc": [
+    "&e💡&r Void Miners Remastered - needs the Ender Matrix."
+  ]
+}

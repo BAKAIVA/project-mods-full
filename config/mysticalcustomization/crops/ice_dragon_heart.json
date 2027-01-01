@@ -1,0 +1,14 @@
+{
+  "name": "Ice Dragon Heart",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "iceandfire:ice_dragon_heart"
+  },
+  "color": "7fd4ff",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

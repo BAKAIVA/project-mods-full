@@ -285,7 +285,7 @@ mana_to_burnout_ratio = 0.5
 	# Range: 1.0 ~ 16.0
 	explosion_range = 2.0
 	#The damage of the Falling Star component. May be amplified by spell modifiers.
-	# Default: 6.0
+	# Default: 18.0
 	# Range: 1.0 ~ 100.0
 	falling_star_damage = 6.0
 	#The range of the Falling Star component. May be amplified by spell modifiers.

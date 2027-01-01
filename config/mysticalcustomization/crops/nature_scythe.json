@@ -1,0 +1,14 @@
+{
+  "name": "Nature Scythe",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "arsmagicalegacy:nature_scythe"
+  },
+  "color": "4aa3df",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

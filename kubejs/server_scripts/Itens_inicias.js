@@ -11,7 +11,7 @@ PlayerEvents.loggedIn(event => {
         // Entrega o SEU Kit Inicial Oficial
         player.give('ftbquests:book')
         player.give('minecraft:wooden_pickaxe')
-        player.give('croptopia:cooked_bacon', 8)
+        player.give(Item.of('croptopia:cooked_bacon', 8))
         player.give('minecraft:copper_chestplate')
         
         // Mensagem de boas-vindas no chat (Português e Inglês)

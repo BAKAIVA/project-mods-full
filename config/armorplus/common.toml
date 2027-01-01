@@ -1,0 +1,23 @@
+#Infused Lava tool auto-smelting
+[autoSmelting]
+	#Enable automatic smelting of configured mined blocks
+	enabled = true
+	#Infused Lava Tools: Smelting Recipes, formatted as "block|result" (e.g. "minecraft:sand|minecraft:glass")
+	smeltingRecipes = ["minecraft:iron_ore|minecraft:iron_ingot", "minecraft:gold_ore|minecraft:gold_ingot", "minecraft:sand|minecraft:glass", "minecraft:sandstone|minecraft:smooth_sandstone", "minecraft:wet_sponge|minecraft:sponge", "minecraft:clay|minecraft:terracotta", "minecraft:stone_bricks|minecraft:cracked_stone_bricks", "minecraft:cobblestone|minecraft:stone", "minecraft:stone|minecraft:stone", "minecraft:acacia_log|minecraft:charcoal", "minecraft:birch_log|minecraft:charcoal", "minecraft:dark_oak_log|minecraft:charcoal", "minecraft:jungle_log|minecraft:charcoal", "minecraft:oak_log|minecraft:charcoal", "minecraft:spruce_log|minecraft:charcoal", "minecraft:netherrack|minecraft:nether_brick", "minecraft:ancient_debris|minecraft:netherite_scrap", "armorplus:ore_lava_crystal|armorplus:infused_lava_crystal", "armorplus:ore_frost_crystal|armorplus:infused_frost_crystal"]
+
+#Feature-flag-independent availability (requires restart)
+[availability]
+	#Item IDs disabled in commands, recipes' feature checks and creative visibility. Block items follow hiddenBlocks too.
+	hiddenItems = []
+	#Block IDs disabled in /setblock and item visibility where applicable.
+	hiddenBlocks = []
+
+#Enchantment Configuration
+[enchantments]
+	#is a list of registry names that will not work with the enchantment "Soul Harden"
+	disallowWithSoulHardenList = ["minecraft:mending", "minecraft:unbreaking", "minecraft:vanishing_curse"]
+
+#Configure advancements
+[advancements]
+	#Enable/Disable the Thank You 6M advancement
+	enableThankYou6M = true

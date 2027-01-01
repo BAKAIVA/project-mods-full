@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:diamond",
+    "A": "allthemodium:allthemodium_ingot",
+    "G": "enderio:grains_of_infinity"
+  },
+  "pattern": [
+    " AG",
+    "ADA",
+    "GA "
+  ],
+  "result": {
+    "count": 1,
+    "id": "capacitoradditions:allthemodium_capacitor"
+  }
+}

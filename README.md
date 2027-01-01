@@ -1,10 +1,12 @@
-# Project Mods Full
+# No Limits Project
 
-Modpack para **Minecraft 26.1.2** com **NeoForge 26.1.2.122**.
+**Versão 3.7** · [Discord](https://discord.gg/TgPugQhS77)
+
+Modpack para **Minecraft 26.1.2** com **NeoForge 26.1.2.130**.
 
 ## Instalação
 
-1. Instale o launcher (CurseForge) e crie uma instância de **Minecraft 26.1.2 com NeoForge 26.1.2.122**.
+1. Instale o launcher (CurseForge) e crie uma instância de **Minecraft 26.1.2 com NeoForge 26.1.2.130**.
 2. Baixe o modpack na aba **Releases** deste repositório (arquivo `.zip`) e importe no launcher.
 3. Se preferir montar manualmente, use a lista de mods em [`MODS.txt`](MODS.txt) e copie as pastas `config` e `kubejs` deste repositório para a sua instância.
 

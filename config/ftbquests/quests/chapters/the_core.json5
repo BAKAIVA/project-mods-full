@@ -1,0 +1,780 @@
+{
+  id: "7EAC3E1FDD03ABEC",
+  group: "1AAC1E0002F19CE6",
+  order_index: 1,
+  icon: {
+    id: "kubejs:nucleo_sem_limites",
+    count: 1,
+  },
+  filename: "the_core",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "forbidden_arcanus:hephaestus_forge",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "1944CE827F7BD358",
+      ],
+      size: 2.0,
+      id: "75750720A280116B",
+      tasks: [
+        {
+          id: "4FA3EDBCAD0E4559",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "57661CF9C212EFEF",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: 2.0,
+      y: 0.0,
+      dependencies: [
+        "75750720A280116B",
+      ],
+      size: 1.0,
+      id: "4CA96435879E0CDB",
+      tasks: [
+        {
+          id: "015DFA28B9193086",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:mundabitur_dust",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "623DC490D676893B",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "125F12EED555DD93",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 4.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "4CA96435879E0CDB",
+      ],
+      size: 2.0,
+      id: "7E4D4F7A3D5A4D23",
+      tasks: [
+        {
+          id: "24FE48AB984BF3AE",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:hephaestus_forge",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "030710F7A6BD6EB1",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7CB20E6C82A48C8B",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 2.2,
+      dependencies: [
+        "7E4D4F7A3D5A4D23",
+      ],
+      size: 1.0,
+      id: "04D2B394FBAECCB0",
+      tasks: [
+        {
+          id: "4B8C70E88720F206",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:edelwood_planks",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1743140FFF889883",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "080A836AF149368C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 1.2,
+      y: 2.2,
+      dependencies: [
+        "7E4D4F7A3D5A4D23",
+      ],
+      size: 1.0,
+      id: "37606EFAB0491620",
+      tasks: [
+        {
+          id: "688AAA96A42BC891",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:arcane_crystal",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "52D91F16D6B45B69",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4DC76FC561B024A4",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.4,
+      y: 2.2,
+      dependencies: [
+        "7E4D4F7A3D5A4D23",
+      ],
+      size: 1.0,
+      id: "2A203B51C56BA0B7",
+      tasks: [
+        {
+          id: "1EFA462E11BA4975",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:spawner_scrap",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "5EEA9C4F73228698",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "68413EABB9C32C76",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "forbidden_arcanus:hephaestus_forge",
+        count: 1,
+      },
+      x: 1.2,
+      y: 4.2,
+      dependencies: [
+        "04D2B394FBAECCB0",
+        "37606EFAB0491620",
+        "2A203B51C56BA0B7",
+      ],
+      size: 1.0,
+      id: "37991B7E44B88A65",
+      tasks: [
+        {
+          id: "0F8438EC1C3C727B",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "111305B98F6FE45B",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 4.0,
+      y: 2.2,
+      dependencies: [
+        "37991B7E44B88A65",
+      ],
+      size: 1.0,
+      id: "1F72B1D7516930F9",
+      tasks: [
+        {
+          id: "25106DBC111F60AD",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:chiseled_polished_darkstone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7D4ADE4EC038B7F5",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "745D1473F54672DA",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.2,
+      y: 2.2,
+      dependencies: [
+        "37991B7E44B88A65",
+      ],
+      size: 1.0,
+      id: "2F2550DA8E9F6B2A",
+      tasks: [
+        {
+          id: "4182C23FDA62C39A",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:arcane_crystal",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "645673193BC54416",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7D83BF47FFE5AE4A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 6.4,
+      y: 2.2,
+      dependencies: [
+        "37991B7E44B88A65",
+      ],
+      size: 1.0,
+      id: "7CE2FE2F68E958CA",
+      tasks: [
+        {
+          id: "1F8A2FBBEA13280C",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:deorum_ingot",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "4E09A51735900262",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2E2D9A46F3DF75B7",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "forbidden_arcanus:hephaestus_forge",
+        count: 1,
+      },
+      x: 5.2,
+      y: 4.2,
+      dependencies: [
+        "1F72B1D7516930F9",
+        "2F2550DA8E9F6B2A",
+        "7CE2FE2F68E958CA",
+      ],
+      size: 1.0,
+      id: "10A1D0B96AE85CC3",
+      tasks: [
+        {
+          id: "404AB5931EE3832B",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "703C9ECAFD80A15B",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 8.0,
+      y: 2.2,
+      dependencies: [
+        "10A1D0B96AE85CC3",
+      ],
+      size: 1.0,
+      id: "12587C7992246466",
+      tasks: [
+        {
+          id: "3C18CF3AD00C4646",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:chiseled_polished_darkstone",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "7645AF4C7C534FAD",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "47E83377043158EE",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 9.2,
+      y: 2.2,
+      dependencies: [
+        "10A1D0B96AE85CC3",
+      ],
+      size: 1.0,
+      id: "7ECA6A58DD2434EC",
+      tasks: [
+        {
+          id: "3AB37EEDAE275315",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:stellarite_piece",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "6CBEF1B4BF3C6EB6",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6BDE9F87935E2376",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 10.4,
+      y: 2.2,
+      dependencies: [
+        "10A1D0B96AE85CC3",
+      ],
+      size: 1.0,
+      id: "5CF7EFB1DFE1557E",
+      tasks: [
+        {
+          id: "4C326C896CA98C33",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:rune",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "5674407702D5C312",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2B69B7B6341D15E2",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "forbidden_arcanus:hephaestus_forge",
+        count: 1,
+      },
+      x: 9.2,
+      y: 4.2,
+      dependencies: [
+        "12587C7992246466",
+        "7ECA6A58DD2434EC",
+        "5CF7EFB1DFE1557E",
+      ],
+      size: 1.0,
+      id: "70DD033369E3E417",
+      tasks: [
+        {
+          id: "66ACF26927A62388",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "3BF22151361AC8EB",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 2.2,
+      dependencies: [
+        "70DD033369E3E417",
+      ],
+      size: 1.0,
+      id: "1361D9E5D92593B5",
+      tasks: [
+        {
+          id: "4770CF8D9CEED73A",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:stellarite_block",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "26F0F739890983C5",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "204C2A06D3F5BE2F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 13.2,
+      y: 2.2,
+      dependencies: [
+        "70DD033369E3E417",
+      ],
+      size: 1.0,
+      id: "00C2A23220F0B3AA",
+      tasks: [
+        {
+          id: "44455F2FAF65BDFA",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:dark_nether_star",
+            count: 1,
+          },
+          count: 2,
+        },
+      ],
+      rewards: [
+        {
+          id: "254886D6A92BB7F2",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5FF8BF40CE2B9D39",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 14.4,
+      y: 2.2,
+      dependencies: [
+        "70DD033369E3E417",
+      ],
+      size: 1.0,
+      id: "2E84DCB3DDF680A2",
+      tasks: [
+        {
+          id: "6606A2E563E0BF9B",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:dragon_scale",
+            count: 1,
+          },
+          count: 2,
+        },
+      ],
+      rewards: [
+        {
+          id: "75B9384BFA3CF543",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4E045E0FF143A312",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "forbidden_arcanus:hephaestus_forge",
+        count: 1,
+      },
+      x: 13.2,
+      y: 4.2,
+      dependencies: [
+        "1361D9E5D92593B5",
+        "00C2A23220F0B3AA",
+        "2E84DCB3DDF680A2",
+      ],
+      size: 1.0,
+      id: "6FE0816BB49A4ED8",
+      tasks: [
+        {
+          id: "7A4B0FA3247DB229",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "61F3D74148FC45D1",
+          type: "xp",
+          xp: 50,
+        },
+      ],
+    },
+    {
+      x: 3.0,
+      y: 6.5,
+      dependencies: [
+        "6FE0816BB49A4ED8",
+      ],
+      size: 1.0,
+      id: "72371043F2CD0B19",
+      tasks: [
+        {
+          id: "5C9762FC774BE3A6",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:elementarium",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5A95ECDA87FE8C0B",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4978C504FBF9DC49",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.0,
+      y: 6.5,
+      dependencies: [
+        "6FE0816BB49A4ED8",
+      ],
+      size: 1.0,
+      id: "30EED7741B61C21A",
+      tasks: [
+        {
+          id: "2444F21B8558E4BA",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:divine_pact",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3BD3EF1805C3BFDD",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7C373FDEAC5EF094",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 7.0,
+      y: 6.5,
+      dependencies: [
+        "6FE0816BB49A4ED8",
+      ],
+      size: 1.0,
+      id: "186BBFA5D3C2FBD0",
+      tasks: [
+        {
+          id: "58AE661B6949954B",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:maledictus_pact",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "6E2B43546633FA3E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "3743D53D45562531",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 5.0,
+      y: 9.5,
+      shape: "pentagon",
+      dependencies: [
+        "72371043F2CD0B19",
+        "30EED7741B61C21A",
+        "186BBFA5D3C2FBD0",
+        "6D6858AF2FA6E949",
+        "62616D1127519314",
+        "636794ED5CA7E21D",
+        "35478CCCE41F29C4",
+        "3DBBE9CD6C7A279E",
+        "55B5A25CEED3DD84",
+        "2E0192C3B7EAD07A",
+      ],
+      size: 2.0,
+      id: "274AD8DFACD4F985",
+      tasks: [
+        {
+          id: "333BAC97D2E1231F",
+          type: "item",
+          item: {
+            id: "kubejs:nucleo_sem_limites",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "56EF97A2230A3A99",
+          type: "xp",
+          xp: 1000,
+        },
+        {
+          id: "5EF7D97DCBC0F97E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "kubejs:nucleo_sem_limites",
+        count: 1,
+      },
+      x: 5.0,
+      y: 12.0,
+      shape: "hexagon",
+      dependencies: [
+        "274AD8DFACD4F985",
+      ],
+      size: 2.0,
+      id: "57F9952AE84BA4B9",
+      tasks: [
+        {
+          id: "6F229FE625FD5A84",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "24B44B529CA2064D",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

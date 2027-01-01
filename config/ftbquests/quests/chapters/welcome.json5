@@ -1,0 +1,296 @@
+{
+  id: "3D630FDD0C601085",
+  group: "082231A50834BC63",
+  order_index: 0,
+  icon: {
+    id: "kubejs:nucleo_sem_limites",
+    count: 1,
+  },
+  filename: "welcome",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "kubejs:nucleo_sem_limites",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      size: 2.0,
+      id: "254EFAAABF3EE029",
+      tasks: [
+        {
+          id: "23EF4175817DA603",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "7823CF874AE43F35",
+          type: "xp",
+          xp: 5,
+        },
+        {
+          id: "38708AED519B46EF",
+          type: "item",
+          item: {
+            id: "minecraft:bread",
+            count: 1,
+          },
+          count: 16,
+        },
+        {
+          id: "61B3E9E009955A1B",
+          type: "item",
+          item: {
+            id: "minecraft:torch",
+            count: 1,
+          },
+          count: 32,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "kubejs:fragmento_arcano",
+        count: 1,
+      },
+      x: 3.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "254EFAAABF3EE029",
+      ],
+      size: 2.0,
+      id: "69E0717BF478D485",
+      tasks: [
+        {
+          id: "6523810D89F14B90",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "62C21AA7F2D1975E",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "minecraft:book",
+        count: 1,
+      },
+      x: 6.0,
+      y: 0.0,
+      dependencies: [
+        "69E0717BF478D485",
+      ],
+      size: 1.0,
+      id: "4C8EEFE104C07FBE",
+      tasks: [
+        {
+          id: "185D2029FE2407FA",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "73EE91EDF16E0DE6",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "minecraft:spyglass",
+        count: 1,
+      },
+      x: 9.0,
+      y: 0.0,
+      dependencies: [
+        "4C8EEFE104C07FBE",
+      ],
+      size: 1.0,
+      id: "1BEF1C0A169CB4BC",
+      tasks: [
+        {
+          id: "76639DAFF0A85B88",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "34A4E3866AA5425F",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "minecraft:red_bed",
+        count: 1,
+      },
+      x: 0.0,
+      y: 2.5,
+      dependencies: [
+        "4C8EEFE104C07FBE",
+      ],
+      size: 1.0,
+      id: "545ADC5B2B7033EA",
+      tasks: [
+        {
+          id: "196BE0310654539B",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "1D7C56638F77C5EC",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "minecraft:compass",
+        count: 1,
+      },
+      x: 2.2,
+      y: 2.5,
+      dependencies: [
+        "4C8EEFE104C07FBE",
+      ],
+      size: 1.0,
+      id: "0F1634E724015D29",
+      tasks: [
+        {
+          id: "1979E9F1DD6DBF24",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "1A828913EB1F1B7D",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "minecraft:ender_pearl",
+        count: 1,
+      },
+      x: 4.4,
+      y: 2.5,
+      dependencies: [
+        "4C8EEFE104C07FBE",
+      ],
+      size: 1.0,
+      id: "167A04E8FA4A6D01",
+      tasks: [
+        {
+          id: "24D05B1263E63A27",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "7A3765142B0626F7",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "minecraft:lodestone",
+        count: 1,
+      },
+      x: 6.6000000000000005,
+      y: 2.5,
+      dependencies: [
+        "4C8EEFE104C07FBE",
+      ],
+      size: 1.0,
+      id: "74CFF9261C451D5A",
+      tasks: [
+        {
+          id: "08FE2EF883C0442C",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "21593B7FD3035033",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "minecraft:cauldron",
+        count: 1,
+      },
+      x: 8.8,
+      y: 2.5,
+      dependencies: [
+        "4C8EEFE104C07FBE",
+      ],
+      size: 1.0,
+      id: "5178A20EA7DF5CAA",
+      tasks: [
+        {
+          id: "03D4078800254104",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "6E3E9A16482E4E3E",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "minecraft:filled_map",
+        count: 1,
+      },
+      x: 11.0,
+      y: 2.5,
+      dependencies: [
+        "4C8EEFE104C07FBE",
+      ],
+      size: 1.0,
+      id: "46F52B78105BB2EA",
+      tasks: [
+        {
+          id: "61DFBA3C2F3ED3B0",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "29775A9E112450D2",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

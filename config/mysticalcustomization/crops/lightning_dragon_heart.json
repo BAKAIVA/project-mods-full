@@ -1,0 +1,14 @@
+{
+  "name": "Lightning Dragon Heart",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "iceandfire:lightning_dragon_heart"
+  },
+  "color": "8a5cf6",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

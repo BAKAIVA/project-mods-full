@@ -1,0 +1,14 @@
+{
+  "name": "Fiery Tears",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "twilightforest:fiery_tears"
+  },
+  "color": "ff8c1a",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

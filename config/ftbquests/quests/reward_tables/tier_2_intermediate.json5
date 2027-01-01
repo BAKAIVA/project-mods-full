@@ -1,0 +1,133 @@
+{
+  id: "3531129A4AF50610",
+  order_index: 1,
+  icon: {
+    id: "ftbquests:custom_icon",
+    count: 1,
+    components: {
+      "ftbquests:icon": "nlp:textures/questpics/dice_tier2.png",
+    },
+  },
+  loot_size: 1,
+  hide_tooltip: true,
+  use_title: true,
+  rewards: [
+    {
+      id: "43C7DE8F4935BC4A",
+      item: {
+        id: "minecraft:iron_ingot",
+        count: 1,
+      },
+      count: 16,
+      weight: 10.0,
+    },
+    {
+      id: "1DC0B337C7D3575D",
+      item: {
+        id: "minecraft:gold_ingot",
+        count: 1,
+      },
+      count: 12,
+      weight: 10.0,
+    },
+    {
+      id: "2879EF1388D9ADD7",
+      item: {
+        id: "minecraft:redstone",
+        count: 1,
+      },
+      count: 32,
+      weight: 10.0,
+    },
+    {
+      id: "7A140042F5E131C6",
+      item: {
+        id: "minecraft:lapis_lazuli",
+        count: 1,
+      },
+      count: 24,
+      weight: 8.0,
+    },
+    {
+      id: "711934FF56695B6D",
+      item: {
+        id: "minecraft:glowstone_dust",
+        count: 1,
+      },
+      count: 16,
+      weight: 8.0,
+    },
+    {
+      id: "0EA130E0B69E1A7B",
+      item: {
+        id: "minecraft:quartz",
+        count: 1,
+      },
+      count: 24,
+      weight: 8.0,
+    },
+    {
+      id: "27F9FF86E81E7E5A",
+      item: {
+        id: "minecraft:obsidian",
+        count: 1,
+      },
+      count: 8,
+      weight: 6.0,
+    },
+    {
+      id: "3F404CC665426FB6",
+      item: {
+        id: "minecraft:slime_ball",
+        count: 1,
+      },
+      count: 8,
+      weight: 6.0,
+    },
+    {
+      id: "357E6B99E2A5ACBC",
+      item: {
+        id: "minecraft:ender_pearl",
+        count: 1,
+      },
+      count: 4,
+      weight: 6.0,
+    },
+    {
+      id: "4DD36FB3FD238EA2",
+      item: {
+        id: "minecraft:diamond",
+        count: 1,
+      },
+      count: 3,
+      weight: 6.0,
+    },
+    {
+      id: "180ACD963F5863FC",
+      item: {
+        id: "minecraft:experience_bottle",
+        count: 1,
+      },
+      count: 16,
+      weight: 6.0,
+    },
+    {
+      id: "5649ED91E5606108",
+      item: {
+        id: "mysticalagriculture:prudentium_essence",
+        count: 1,
+      },
+      count: 8,
+      weight: 6.0,
+    },
+    {
+      id: "22AC3496F10DF74B",
+      item: {
+        id: "minecraft:golden_apple",
+        count: 1,
+      },
+      count: 2,
+      weight: 3.0,
+    },
+  ],
+}

@@ -1,0 +1,158 @@
+{
+  "quest.07B053C1803436FD.title": "&6Phase 5: Arcana",
+  "quest.07B053C1803436FD.quest_desc": [
+    "Goal: craft the &dArcane Crystal&r.",
+    "",
+    "It needs: &dApprentice Seal&r (Phase 1).",
+    "",
+    "Crafting it unlocks the next phase. The machines on the right are what it opens up."
+  ],
+  "quest.3713B2F546A8956B.title": "Thaumonomicon",
+  "quest.3713B2F546A8956B.quest_desc": [
+    "&e💡&r Create a Salis Mundus and use it on a bookshelf."
+  ],
+  "quest.4E40D947EB7786AD.title": "Amber",
+  "quest.4E40D947EB7786AD.quest_desc": [
+    "&e💡&r Mine amber ore."
+  ],
+  "quest.4ADD24136D4ED89F.title": "Thaumium Ingot",
+  "quest.4ADD24136D4ED89F.quest_desc": [
+    "&e💡&r Made in the Crucible."
+  ],
+  "quest.20557C5B590F8E8F.title": "Arcane Crystal",
+  "quest.20557C5B590F8E8F.quest_desc": [
+    "&e💡&r The recipe makes 2. Keep some: many machines need it."
+  ],
+  "quest.7949E078FE315225.title": "Reforging Table",
+  "quest.7949E078FE315225.quest_desc": [
+    "&e💡&r Apotheosis - needs the Arcane Crystal."
+  ],
+  "quest.1895A26E399E5C44.title": "Salvaging Table",
+  "quest.1895A26E399E5C44.quest_desc": [
+    "&e💡&r Apotheosis - needs the Arcane Crystal."
+  ],
+  "quest.4A71C401B79C9773.title": "Altar Core",
+  "quest.4A71C401B79C9773.quest_desc": [
+    "&e💡&r Ars Magica: Legacy - needs the Arcane Crystal."
+  ],
+  "quest.51C4D381CEA40C6B.title": "Inscription Table",
+  "quest.51C4D381CEA40C6B.quest_desc": [
+    "&e💡&r Ars Magica: Legacy - needs the Arcane Crystal."
+  ],
+  "quest.20A68AE202A21AEF.title": "Obelisk",
+  "quest.20A68AE202A21AEF.quest_desc": [
+    "&e💡&r Ars Magica: Legacy - needs the Arcane Crystal."
+  ],
+  "quest.401D2D32407426B2.title": "Occulus",
+  "quest.401D2D32407426B2.quest_desc": [
+    "&e💡&r Ars Magica: Legacy - needs the Arcane Crystal."
+  ],
+  "quest.24D6C645755AAF88.title": "Disenchanter",
+  "quest.24D6C645755AAF88.quest_desc": [
+    "&e💡&r Cyclic - needs the Arcane Crystal."
+  ],
+  "quest.30E8990BF6BA61F6.title": "Attractor Obelisk",
+  "quest.30E8990BF6BA61F6.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.7A287B711B66FEA8.title": "Aversion Obelisk",
+  "quest.7A287B711B66FEA8.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.0944E0E9442156AA.title": "Enchanter",
+  "quest.0944E0E9442156AA.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.6A1EE552BE0D8997.title": "Ensouled Chassis",
+  "quest.6A1EE552BE0D8997.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.638425B2FF031BBD.title": "Farming Station",
+  "quest.638425B2FF031BBD.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.693B18A5DE88B640.title": "Inhibitor Obelisk",
+  "quest.693B18A5DE88B640.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.2E90D6CD3A61CB35.title": "Relocator Obelisk",
+  "quest.2E90D6CD3A61CB35.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.7EAFCCC4E3C8D232.title": "Weather Obelisk",
+  "quest.7EAFCCC4E3C8D232.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.796A6AE3EF54028E.title": "XP Obelisk",
+  "quest.796A6AE3EF54028E.quest_desc": [
+    "&e💡&r Ender IO - needs the Arcane Crystal."
+  ],
+  "quest.620FC9887B5C41F5.title": "Advanced Block Breaker",
+  "quest.620FC9887B5C41F5.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Arcane Crystal."
+  ],
+  "quest.25AFBD3271843489.title": "Advanced Block Placer",
+  "quest.25AFBD3271843489.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Arcane Crystal."
+  ],
+  "quest.708C9039567451EE.title": "Advanced Clicker",
+  "quest.708C9039567451EE.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Arcane Crystal."
+  ],
+  "quest.535BD79B0EA72023.title": "Advanced Dropper",
+  "quest.535BD79B0EA72023.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Arcane Crystal."
+  ],
+  "quest.18DB8B72E95D946A.title": "Advanced Fluid Collector",
+  "quest.18DB8B72E95D946A.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Arcane Crystal."
+  ],
+  "quest.1F4E69507236FB80.title": "Advanced Fluid Placer",
+  "quest.1F4E69507236FB80.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Arcane Crystal."
+  ],
+  "quest.74E69F4CA7EA9986.title": "Advanced Sensor",
+  "quest.74E69F4CA7EA9986.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Arcane Crystal."
+  ],
+  "quest.3847B810AB36258F.title": "Advanced Swapper",
+  "quest.3847B810AB36258F.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Arcane Crystal."
+  ],
+  "quest.7113EFA75CED7098.title": "Enchanter",
+  "quest.7113EFA75CED7098.quest_desc": [
+    "&e💡&r Mystical Agriculture - needs the Arcane Crystal."
+  ],
+  "quest.31362692E1A313DB.title": "Blazing Capacitor",
+  "quest.31362692E1A313DB.quest_desc": [
+    "&e💡&r Powah - needs the Arcane Crystal."
+  ],
+  "quest.5988975D4C3061C5.title": "BaBee Incubator",
+  "quest.5988975D4C3061C5.quest_desc": [
+    "&e💡&r Productive Bees - needs the Arcane Crystal."
+  ],
+  "quest.486BCAFA15232495.title": "Breeding Chamber",
+  "quest.486BCAFA15232495.quest_desc": [
+    "&e💡&r Productive Bees - needs the Arcane Crystal."
+  ],
+  "quest.0818C13133987706.title": "Gene Indexer",
+  "quest.0818C13133987706.quest_desc": [
+    "&e💡&r Productive Bees - needs the Arcane Crystal."
+  ],
+  "quest.5B4245C4AE6770CD.title": "Heated Centrifuge",
+  "quest.5B4245C4AE6770CD.quest_desc": [
+    "&e💡&r Productive Bees - needs the Arcane Crystal."
+  ],
+  "quest.4755332D7886F264.title": "Powered Centrifuge",
+  "quest.4755332D7886F264.quest_desc": [
+    "&e💡&r Productive Bees - needs the Arcane Crystal."
+  ],
+  "quest.77DF6D1453E39CFB.title": "Resonant Solar Core",
+  "quest.77DF6D1453E39CFB.quest_desc": [
+    "&e💡&r SolarGeneration - needs the Arcane Crystal."
+  ],
+  "quest.77037FD73267F12C.title": "Mercury Distiller",
+  "quest.77037FD73267F12C.quest_desc": [
+    "&e💡&r Theurgy - needs the Arcane Crystal."
+  ]
+}

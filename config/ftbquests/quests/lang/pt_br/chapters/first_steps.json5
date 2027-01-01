@@ -1,0 +1,408 @@
+{
+  "quest.31F4711EA8193763.title": "&6Primeiros Passos",
+  "quest.31F4711EA8193763.quest_desc": [
+    "Um guia completo para os seus primeiros dias.",
+    "",
+    "Você começa com este livro, uma picareta de madeira, um peitoral de cobre e um pouco de bacon.",
+    "",
+    "&e💡&r Nada aqui é obrigatório: as fases não dependem deste capítulo. Siga a linha que quiser."
+  ],
+  "quest.7B8A551B7F79D41A.title": "&eMadeira e Ferramentas",
+  "quest.7B8A551B7F79D41A.quest_desc": [
+    "Tudo começa com uma árvore.",
+    "",
+    "&e💡&r Segure a tecla do FTB Ultimine para derrubar a árvore inteira."
+  ],
+  "quest.58A436476A16FC43.title": "Pegue Madeira",
+  "quest.58A436476A16FC43.quest_desc": [
+    "Bata numa árvore e pegue troncos. Qualquer madeira serve.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.0AA0E6AC058C610E.title": "Crafting Table",
+  "quest.0AA0E6AC058C610E.quest_desc": [
+    "&e💡&r 4 tábuas."
+  ],
+  "quest.2DEFADFE2C9FD07E.title": "Wooden Pickaxe",
+  "quest.2DEFADFE2C9FD07E.quest_desc": [
+    "&e💡&r Você já começa com uma. Use para pegar pedregulho."
+  ],
+  "quest.4A9303E4D99ECFD3.title": "Stone Pickaxe",
+  "quest.4A9303E4D99ECFD3.quest_desc": [
+    "&e💡&r Pedregulho e gravetos. Ela minera ferro."
+  ],
+  "quest.18082FDB978AD8A6.title": "Stone Axe",
+  "quest.18082FDB978AD8A6.quest_desc": [
+    "&e💡&r Corta madeira mais rápido."
+  ],
+  "quest.2395AEF2398595B4.title": "Stone Shovel",
+  "quest.2395AEF2398595B4.quest_desc": [
+    "&e💡&r Para terra, areia e cascalho."
+  ],
+  "quest.737C1ECB5ECAE1D2.title": "Furnace",
+  "quest.737C1ECB5ECAE1D2.quest_desc": [
+    "&e💡&r Mudou neste pack: 8 pedregulhos em volta de qualquer tronco."
+  ],
+  "quest.4A9B5E75700D79E2.title": "&7Mineração",
+  "quest.4A9B5E75700D79E2.quest_desc": [
+    "Primeiro ferro, depois diamantes.",
+    "",
+    "&e💡&r Leve tochas, comida e um balde de água."
+  ],
+  "quest.41E895CC70847DE9.title": "Coal",
+  "quest.41E895CC70847DE9.quest_desc": [
+    "&e💡&r Minério de carvão, ou carvão vegetal assando troncos na fornalha."
+  ],
+  "quest.12BBEE4574C687FD.title": "Torch",
+  "quest.12BBEE4574C687FD.quest_desc": [
+    "&e💡&r A luz afasta os monstros."
+  ],
+  "quest.12EAA55B5BD36CCE.title": "Iron Ingot",
+  "quest.12EAA55B5BD36CCE.quest_desc": [
+    "&e💡&r Asse ferro bruto."
+  ],
+  "quest.1983C79C8EDD1D98.title": "Iron Pickaxe",
+  "quest.1983C79C8EDD1D98.quest_desc": [
+    "&e💡&r Necessária para ouro, redstone e diamantes."
+  ],
+  "quest.0C99F342C7C2028B.title": "Bucket",
+  "quest.0C99F342C7C2028B.quest_desc": [
+    "&e💡&r 3 barras de ferro. Água salva você da lava."
+  ],
+  "quest.5E963F353E18D5D4.title": "Diamond",
+  "quest.5E963F353E18D5D4.quest_desc": [
+    "&e💡&r Cave fundo, perto do fim do mundo."
+  ],
+  "quest.7467DD269B9BEEDF.title": "Diamond Pickaxe",
+  "quest.7467DD269B9BEEDF.quest_desc": [
+    "&e💡&r Ela minera obsidiana."
+  ],
+  "quest.6DA4658EA40BEBA8.title": "&cEquipamento e Combate",
+  "quest.6DA4658EA40BEBA8.quest_desc": [
+    "Não lute de mãos vazias."
+  ],
+  "quest.3278C1818BF3F894.title": "Stone Sword",
+  "quest.3278C1818BF3F894.quest_desc": [
+    "&e💡&r Sua primeira arma."
+  ],
+  "quest.6595401D98F38B2E.title": "Shield",
+  "quest.6595401D98F38B2E.quest_desc": [
+    "&e💡&r Tábuas e uma barra de ferro. Bloqueia flechas."
+  ],
+  "quest.2032E836B20AB84E.title": "Iron Helmet",
+  "quest.2032E836B20AB84E.quest_desc": [
+    "&e💡&r Vista a armadura."
+  ],
+  "quest.600B09B026EBB7F0.title": "Iron Chestplate",
+  "quest.600B09B026EBB7F0.quest_desc": [
+    "&e💡&r Melhor que o de cobre."
+  ],
+  "quest.6C6BCDE0B85E42B7.title": "Iron Leggings",
+  "quest.6C6BCDE0B85E42B7.quest_desc": [],
+  "quest.3EFBAF35B3E4957F.title": "Iron Boots",
+  "quest.3EFBAF35B3E4957F.quest_desc": [],
+  "quest.3601AEF4B379B3FD.title": "Bow",
+  "quest.3601AEF4B379B3FD.quest_desc": [
+    "&e💡&r Gravetos e linha de aranha."
+  ],
+  "quest.2CD7F9EA4E810E50.title": "&aComida e Plantação",
+  "quest.2CD7F9EA4E810E50.quest_desc": [
+    "Seu bacon inicial não vai durar para sempre."
+  ],
+  "quest.652931F1BF005A85.title": "Stone Hoe",
+  "quest.652931F1BF005A85.quest_desc": [
+    "&e💡&r Are a terra perto da água."
+  ],
+  "quest.69F976E109727C41.title": "Wheat",
+  "quest.69F976E109727C41.quest_desc": [
+    "&e💡&r Quebre grama para achar sementes."
+  ],
+  "quest.6816C068A2472A68.title": "Bread",
+  "quest.6816C068A2472A68.quest_desc": [
+    "&e💡&r 3 trigos."
+  ],
+  "quest.4F40BDB35B8F373E.title": "Comida Quente",
+  "quest.4F40BDB35B8F373E.quest_desc": [
+    "Asse carne ou peixe na fornalha.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.36EE651DAFA2E406.title": "Comece uma Horta",
+  "quest.36EE651DAFA2E406.quest_desc": [
+    "Coloque dois animais num cercado e alimente para procriarem.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.3A02F9B449F7DAB3.title": "Sink",
+  "quest.3A02F9B449F7DAB3.quest_desc": [
+    "&e💡&r Água infinita para a sua cozinha."
+  ],
+  "quest.47DDA943BB871ECE.title": "Cooking Table",
+  "quest.47DDA943BB871ECE.quest_desc": [
+    "&e💡&r Precisa de um Crafting Book. Mostra todas as comidas que dá para fazer por perto."
+  ],
+  "quest.42853B619EAB1B18.title": "&dSua Base",
+  "quest.42853B619EAB1B18.quest_desc": [
+    "Construa um lugar seguro para onde voltar."
+  ],
+  "quest.32571AF45CA7E594.title": "Abrigo",
+  "quest.32571AF45CA7E594.quest_desc": [
+    "Levante paredes, telhado e uma porta.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.163282F46B9D818E.title": "Uma Cama",
+  "quest.163282F46B9D818E.quest_desc": [
+    "Durma numa cama para marcar o ponto de renascimento. Depois use /sethome.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.5DEB7C8498BC9416.title": "White Sleeping Bag",
+  "quest.5DEB7C8498BC9416.quest_desc": [
+    "&e💡&r Lã branca. Durma em qualquer lugar sem mudar seu ponto de renascimento."
+  ],
+  "quest.3C41495AFEEF959E.title": "Proteja seu Terreno",
+  "quest.3C41495AFEEF959E.quest_desc": [
+    "Abra o mapa do FTB Chunks (M) e proteja sua base.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.77ABA94575601202.title": "Sobre a Morte",
+  "quest.77ABA94575601202.quest_desc": [
+    "Se você morrer, seus itens ficam num túmulo. Volte ao lugar da morte.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.0C3DA296EEF4309A.title": "Mega Torch",
+  "quest.0C3DA296EEF4309A.quest_desc": [
+    "&e💡&r Tochas, diamantes, blocos de ouro e troncos. Impede monstros de nascer num raio grande."
+  ],
+  "quest.272FA2E9D22131CC.title": "&6Armazenamento",
+  "quest.272FA2E9D22131CC.quest_desc": [
+    "Seus baús vão encher rápido."
+  ],
+  "quest.578FC8C91590DB80.title": "Chest",
+  "quest.578FC8C91590DB80.quest_desc": [
+    "&e💡&r 8 tábuas."
+  ],
+  "quest.457CBC0442FF2C33.title": "%s%sChest",
+  "quest.457CBC0442FF2C33.quest_desc": [
+    "&e💡&r Um baú e uma alavanca. Aceita upgrades."
+  ],
+  "quest.3F462A6D0377DAA5.title": "%s%sIron Chest",
+  "quest.3F462A6D0377DAA5.quest_desc": [
+    "&e💡&r Mais espaços."
+  ],
+  "quest.1DE2B759C93F25F1.title": "Menril Log",
+  "quest.1DE2B759C93F25F1.quest_desc": [
+    "&e💡&r Árvores azuis de Menril nascem no mundo. Necessárias para a mochila e o Storage Terminal."
+  ],
+  "quest.4010941A3AB19A9C.title": "Drying Basin",
+  "quest.4010941A3AB19A9C.quest_desc": [
+    "&e💡&r Troncos, corante preto e ferro."
+  ],
+  "quest.675CBE32D9ADB257.title": "Inventory Connector",
+  "quest.675CBE32D9ADB257.quest_desc": [
+    "&e💡&r Liga os baús ao redor."
+  ],
+  "quest.7D74BA7E31E7E2F2.title": "Storage Terminal",
+  "quest.7D74BA7E31E7E2F2.quest_desc": [
+    "&e💡&r Mudou neste pack: seque um Inventory Connector em Menril Resin (Drying Basin do Integrated Dynamics)."
+  ],
+  "quest.657BD25A4C7784AF.title": "Backpack",
+  "quest.657BD25A4C7784AF.quest_desc": [
+    "&e💡&r Mudou neste pack: precisa de Menril do Integrated Dynamics. Veja no JEI."
+  ],
+  "quest.0ED96BC428B7229E.title": "&bExploração",
+  "quest.0ED96BC428B7229E.quest_desc": [
+    "O mundo é grande. Viaje com esperteza.",
+    "",
+    "&e💡&r Baús de loot dão um loot próprio para cada jogador."
+  ],
+  "quest.046E6614D0DA0CAD.title": "Compass",
+  "quest.046E6614D0DA0CAD.quest_desc": [
+    "&e💡&r 4 barras de ferro e redstone."
+  ],
+  "quest.5FD605C9DDE6E84B.title": "Nature's Compass",
+  "quest.5FD605C9DDE6E84B.quest_desc": [
+    "&e💡&r Troncos, mudas e uma bússola. Encontra biomas."
+  ],
+  "quest.62EF819B9985264E.title": "Explorer's Compass",
+  "quest.62EF819B9985264E.quest_desc": [
+    "&e💡&r Teia, tijolos de pedra rachados e uma bússola. Encontra estruturas."
+  ],
+  "quest.448A74EB62FF2936.title": "Ao Mar",
+  "quest.448A74EB62FF2936.quest_desc": [
+    "Faça um barco para cruzar oceanos.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.101C5702C073A7D0.title": "Warp Stone",
+  "quest.101C5702C073A7D0.quest_desc": [
+    "&e💡&r Ametista, ender pearls e ouro."
+  ],
+  "quest.36552ABABDD9E543.title": "Waystone",
+  "quest.36552ABABDD9E543.quest_desc": [
+    "&e💡&r Uma Warp Stone e tijolos de pedra. Teleporte entre seus waystones."
+  ],
+  "quest.71F3AB7AB2480CD2.title": "&4Nether e End",
+  "quest.71F3AB7AB2480CD2.quest_desc": [
+    "Quando tiver uma boa armadura, vá mais longe."
+  ],
+  "quest.52896CE3629E1D5C.title": "Obsidian",
+  "quest.52896CE3629E1D5C.quest_desc": [
+    "&e💡&r Água na lava. Precisa de picareta de diamante."
+  ],
+  "quest.009E97A44D104C94.title": "Flint And Steel",
+  "quest.009E97A44D104C94.quest_desc": [
+    "&e💡&r Acenda o portal do Nether. Use ouro para acalmar os piglins."
+  ],
+  "quest.5EB17C49FB630C7D.title": "Blaze Rod",
+  "quest.5EB17C49FB630C7D.quest_desc": [
+    "&e💡&r Vem dos blazes, nas fortalezas do Nether."
+  ],
+  "quest.5DE86FD304B49A27.title": "Ender Pearl",
+  "quest.5DE86FD304B49A27.quest_desc": [
+    "&e💡&r Vem dos endermen."
+  ],
+  "quest.0AE8842EF0B716AB.title": "Ender Eye",
+  "quest.0AE8842EF0B716AB.quest_desc": [
+    "&e💡&r Arremesse para achar uma Stronghold."
+  ],
+  "quest.770146717D25A47A.title": "Enchanting Table",
+  "quest.770146717D25A47A.quest_desc": [
+    "&e💡&r Diamantes, obsidiana e um livro."
+  ],
+  "quest.41A64F4E31762114.title": "Pronto para a Fase 1",
+  "quest.41A64F4E31762114.quest_desc": [
+    "Abra o capítulo da Fase 1 e crafte seu primeiro componente.",
+    "",
+    "Marque esta quest quando terminar."
+  ],
+  "quest.2AE24208F590F6DF.title": "&2Plantação Mística",
+  "quest.2AE24208F590F6DF.quest_desc": [
+    "Cultive seus recursos. O Mystical Agriculture começa aqui."
+  ],
+  "quest.7B76ADD80FE1AAE3.title": "Prosperity Shard",
+  "quest.7B76ADD80FE1AAE3.quest_desc": [
+    "&e💡&r Minere Prosperity Ore."
+  ],
+  "quest.7D6E166942C1737A.title": "Inferium Essence",
+  "quest.7D6E166942C1737A.quest_desc": [
+    "&e💡&r Minere Inferium Ore, ou farme depois."
+  ],
+  "quest.18D68A0736750885.title": "Infusion Crystal",
+  "quest.18D68A0736750885.quest_desc": [
+    "&e💡&r Sobe a essência para tiers maiores."
+  ],
+  "quest.0F10678706338330.title": "Inferium Farmland",
+  "quest.0F10678706338330.quest_desc": [
+    "&e💡&r Use Inferium Essence em terra arada."
+  ],
+  "quest.724809CDE6E0C5B3.title": "Prudentium Essence",
+  "quest.724809CDE6E0C5B3.quest_desc": [
+    "&e💡&r O próximo tier. O Infusion Altar é liberado na Fase 2."
+  ],
+  "quest.3132377A0D43C16D.title": "&aMais Plantação e Cozinha",
+  "quest.3132377A0D43C16D.quest_desc": [
+    "Mods que facilitam a plantação e a cozinha."
+  ],
+  "quest.5113F84C34108629.title": "Market",
+  "quest.5113F84C34108629.quest_desc": [
+    "&e💡&r Compre sementes e mudas."
+  ],
+  "quest.7A2ABCACB2B52069.title": "Feeding Trough",
+  "quest.7A2ABCACB2B52069.quest_desc": [
+    "&e💡&r Alimenta seus animais automaticamente."
+  ],
+  "quest.289500F6D2B18788.title": "Chicken Nest",
+  "quest.289500F6D2B18788.quest_desc": [
+    "&e💡&r Coleta ovos."
+  ],
+  "quest.1E2EEB98F1927D41.title": "Frying Pan",
+  "quest.1E2EEB98F1927D41.quest_desc": [
+    "&e💡&r Usado em muitas receitas do Croptopia."
+  ],
+  "quest.688A3A6D5D2B637D.title": "Cooking Pot",
+  "quest.688A3A6D5D2B637D.quest_desc": [
+    "&e💡&r Sopas e ensopados."
+  ],
+  "quest.1899260E72BFDA54.title": "&bEquipamento e Viagem",
+  "quest.1899260E72BFDA54.quest_desc": [
+    "Ande mais rápido e construa com facilidade."
+  ],
+  "quest.42209E1AC9F6D2DE.title": "Paraglider",
+  "quest.42209E1AC9F6D2DE.quest_desc": [
+    "&e💡&r Gravetos e couro. Plane de lugares altos."
+  ],
+  "quest.1133A476EB0BBD5A.title": "Stickiest Stick",
+  "quest.1133A476EB0BBD5A.quest_desc": [
+    "&e💡&r Coloca vários blocos de uma vez."
+  ],
+  "quest.62EBD1EF2C8EC445.title": "White Elevator",
+  "quest.62EBD1EF2C8EC445.quest_desc": [
+    "&e💡&r Empilhe dois: pule para subir, agache para descer."
+  ],
+  "quest.3635CD459A396653.title": "Crafting Station",
+  "quest.3635CD459A396653.quest_desc": [
+    "&e💡&r A primeira mesa do Tinkers."
+  ],
+  "quest.284B51DEFB21B256.title": "Part Builder",
+  "quest.284B51DEFB21B256.quest_desc": [
+    "&e💡&r Faça suas próprias peças de ferramenta."
+  ],
+  "quest.4B997E1D1E3AFA31.title": "Gyrodyne",
+  "quest.4B997E1D1E3AFA31.quest_desc": [
+    "&e💡&r Sua primeira máquina voadora."
+  ],
+  "quest.2AD35071C3139291.title": "Biplane",
+  "quest.2AD35071C3139291.quest_desc": [
+    "&e💡&r Mais rápido, com motor."
+  ],
+  "quest.028DCBFB8C7DE9AC.title": "&8Máquinas Úteis",
+  "quest.028DCBFB8C7DE9AC.quest_desc": [
+    "Blocos pequenos que economizam tempo."
+  ],
+  "quest.43E205EE87FD8695.title": "Copper Furnace",
+  "quest.43E205EE87FD8695.quest_desc": [
+    "&e💡&r Mais rápida que a fornalha."
+  ],
+  "quest.5EDB3B26981EED18.title": "Iron Furnace",
+  "quest.5EDB3B26981EED18.quest_desc": [
+    "&e💡&r Mais rápida ainda."
+  ],
+  "quest.787F7AA2E0A72D45.title": "Item Trash Can",
+  "quest.787F7AA2E0A72D45.quest_desc": [
+    "&e💡&r Apaga itens que você não quer."
+  ],
+  "quest.46B03106CB4D3C2B.title": "Trader",
+  "quest.46B03106CB4D3C2B.quest_desc": [
+    "&e💡&r Guarde um villager num bloco e faça trocas."
+  ],
+  "quest.0A65E55CC6972F55.title": "Farmer",
+  "quest.0A65E55CC6972F55.quest_desc": [
+    "&e💡&r Um villager planta dentro de um bloco."
+  ],
+  "quest.0AA3809D9A6CA2FB.title": "&5Guias de Magia",
+  "quest.0AA3809D9A6CA2FB.quest_desc": [
+    "Cada mod de magia tem um guia. Pegue logo."
+  ],
+  "quest.01F20825A0D8A80D.title": "Dictionary Of Spirits",
+  "quest.01F20825A0D8A80D.quest_desc": [
+    "&e💡&r Sementes de datura e um livro."
+  ],
+  "quest.1CBA615D4BD3C876.title": "Thaumonomicon",
+  "quest.1CBA615D4BD3C876.quest_desc": [
+    "&e💡&r Use Salis Mundus numa estante."
+  ],
+  "quest.39DA7BD3F652A3BF.title": "Arcane Compendium",
+  "quest.39DA7BD3F652A3BF.quest_desc": [
+    "O livro-guia do Ars Magica.",
+    "",
+    "&e💡&r Ache Liquid Etherium, coloque um item frame ao lado e ponha um Livro no frame."
+  ],
+  "quest.4AA1A634399A778F.title": "Runic Tablet",
+  "quest.4AA1A634399A778F.quest_desc": [
+    "&e💡&r Guia do Roots Classic."
+  ]
+}

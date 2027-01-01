@@ -240,5 +240,6 @@
       "red",
       "gold"
     ]
-  }
+  },
+  "disableTooltipScrolling": false
 }

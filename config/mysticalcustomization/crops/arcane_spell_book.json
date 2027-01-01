@@ -1,0 +1,14 @@
+{
+  "name": "Arcane Spell Book",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "arsmagicalegacy:arcane_spell_book"
+  },
+  "color": "4aa3df",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

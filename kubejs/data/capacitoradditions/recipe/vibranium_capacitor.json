@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "capacitoradditions:allthemodium_capacitor",
+    "C": "enderio:powdered_coal",
+    "I": "allthemodium:vibranium_ingot"
+  },
+  "pattern": [
+    " I ",
+    "ACA",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "capacitoradditions:vibranium_capacitor"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "quest.3E07CA83F3B028C1.title": "&6Phase 9: Forbidden",
+  "quest.3E07CA83F3B028C1.quest_desc": [
+    "Goal: craft the &dForbidden Sigil&r.",
+    "",
+    "It needs: &dSpirit Rune&r (Phase 6), &dEnergized Cell&r (Phase 7).",
+    "",
+    "Crafting it unlocks the next phase. The machines on the right are what it opens up."
+  ],
+  "quest.1202F6A25C96DBDB.title": "Golden Ritual Bowl",
+  "quest.1202F6A25C96DBDB.quest_desc": [
+    "&e💡&r Unlocked by the Spirit Rune."
+  ],
+  "quest.311AA55BD9F9777E.title": "Spirit Attuned Gem",
+  "quest.311AA55BD9F9777E.quest_desc": [
+    "&e💡&r Use a diamond on Spirit Fire."
+  ],
+  "quest.1944CE827F7BD358.title": "Forbidden Sigil",
+  "quest.1944CE827F7BD358.quest_desc": [
+    "&e💡&r The recipe makes 2. Keep some: many machines need it."
+  ],
+  "quest.64183BA65ACC681B.title": "Quantum Computer Accelerator",
+  "quest.64183BA65ACC681B.quest_desc": [
+    "&e💡&r Advanced AE - needs the Forbidden Sigil."
+  ],
+  "quest.64C4C2A2E447914E.title": "Quantum Computer Core",
+  "quest.64C4C2A2E447914E.quest_desc": [
+    "&e💡&r Advanced AE - needs the Forbidden Sigil."
+  ],
+  "quest.353D6315C46CBCA0.title": "Quantum Computer Structural Glass",
+  "quest.353D6315C46CBCA0.quest_desc": [
+    "&e💡&r Advanced AE - needs the Forbidden Sigil."
+  ],
+  "quest.53BC9CA5D22054C7.title": "Advanced Rocket Motor",
+  "quest.53BC9CA5D22054C7.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Forbidden Sigil."
+  ],
+  "quest.2CB990C9587118AD.title": "Atmosphere Terraformer",
+  "quest.2CB990C9587118AD.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Forbidden Sigil."
+  ],
+  "quest.1948D9301254D0C5.title": "Black Hole Generator",
+  "quest.1948D9301254D0C5.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Forbidden Sigil."
+  ],
+  "quest.349C273688468188.title": "Space Elevator",
+  "quest.349C273688468188.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Forbidden Sigil."
+  ],
+  "quest.2AF3075FE17B6A5B.title": "Clibano Core",
+  "quest.2AF3075FE17B6A5B.quest_desc": [
+    "&e💡&r Forbidden Arcanus - needs the Forbidden Sigil."
+  ],
+  "quest.102E2670AB043C07.title": "Darkstone Pedestal",
+  "quest.102E2670AB043C07.quest_desc": [
+    "&e💡&r Forbidden Arcanus - needs the Forbidden Sigil."
+  ],
+  "quest.296A1D07AFE7D5E1.title": "Soul Extractor",
+  "quest.296A1D07AFE7D5E1.quest_desc": [
+    "&e💡&r Forbidden Arcanus - needs the Forbidden Sigil."
+  ],
+  "quest.2A6C41C590F21073.title": "Replicator",
+  "quest.2A6C41C590F21073.quest_desc": [
+    "&e💡&r Replication - needs the Forbidden Sigil."
+  ]
+}

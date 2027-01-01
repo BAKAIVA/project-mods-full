@@ -1,0 +1,14 @@
+{
+  "name": "Hydra Trophy",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "twilightforest:hydra_trophy"
+  },
+  "color": "3a7d44",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

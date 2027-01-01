@@ -13,3 +13,7 @@
 	defaultStoneworksAmount = 1
 	#Enable the Crafting Tweaks clear-grid integration that returns JEI-filled ingredients back into DeepNulls instead of normal player inventory.
 	enableCraftingTweaksReturnIntegration = true
+	#Let JEI's recipe transfer button pull ingredients out of carried DeepNulls into the inventory and Crafting Table grids.
+	#Set to false to leave crafting grids to JEI's own transfer, for example when it misbehaves with modded crafting tables.
+	#Takes effect the next time you join a world. The Null Workbench keeps its own JEI transfer either way.
+	enableJeiCraftingTransfer = true

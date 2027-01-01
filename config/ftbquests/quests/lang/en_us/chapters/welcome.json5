@@ -1,0 +1,73 @@
+{
+  "quest.254EFAAABF3EE029.title": "&6Welcome to No Limits Project",
+  "quest.254EFAAABF3EE029.quest_desc": [
+    "A &equasi-expert&r pack: the mods are all here, but many key machines now ask for &dprogression components&r.",
+    "",
+    "Follow the phases in order and you will never be stuck.",
+    "",
+    "Check this quest to begin."
+  ],
+  "quest.69E0717BF478D485.title": "&dThe Limitless Legend",
+  "quest.69E0717BF478D485.quest_desc": [
+    "Long ago, &bNature&r, &5Arcana&r, &7Industry&r, &3Data&r and &cAdventure&r were one single power.",
+    "",
+    "It shattered into &efive Fragments&r, each one hidden behind the mastery of a whole branch of mods.",
+    "",
+    "Your goal: master them all, reunite the Fragments on the &cHephaestus Forge&r and forge the &6&lNo Limits Core&r."
+  ],
+  "quest.4C8EEFE104C07FBE.title": "&aHow the Quests Work",
+  "quest.4C8EEFE104C07FBE.quest_desc": [
+    "Chapters are split into &ePhases&r. Each phase crafts one &dcomponent&r, and that component unlocks new machines.",
+    "",
+    "Do them in order: Phase 1 to Phase 9, then the Fragments, then the Core.",
+    "",
+    "Every quest in a phase shows an item whose recipe &nchanged&r in this pack."
+  ],
+  "quest.1BEF1C0A169CB4BC.title": "&aUsing JEI",
+  "quest.1BEF1C0A169CB4BC.quest_desc": [
+    "Press &eR&r on an item for its recipe and &eU&r for its uses.",
+    "",
+    "Search: &e@mod&r, &e#tag&r, &e$tooltip&r.",
+    "",
+    "&e💡&r Search &e#criativo&r to see every creative item you can craft with the Core."
+  ],
+  "quest.545ADC5B2B7033EA.title": "&bHomes",
+  "quest.545ADC5B2B7033EA.quest_desc": [
+    "&e/sethome&r - save your home (max 1)",
+    "&e/home&r - teleport to it",
+    "&e/delhome&r - delete it",
+    "&e/listhomes&r - list it"
+  ],
+  "quest.0F1634E724015D29.title": "&bSpawn and Random Teleport",
+  "quest.0F1634E724015D29.quest_desc": [
+    "&e/spawn&r - back to spawn (10s cooldown)",
+    "&e/rtp&r - random location, great for fresh terrain (10 min cooldown)"
+  ],
+  "quest.167A04E8FA4A6D01.title": "&bBack and TPA",
+  "quest.167A04E8FA4A6D01.quest_desc": [
+    "&e/back&r - return to your last position (30s cooldown)",
+    "&e/tpa <player>&r - ask to go to a player",
+    "&e/tpahere <player>&r - ask them to come",
+    "&e/tpaccept&r / &e/tpdeny&r"
+  ],
+  "quest.74CFF9261C451D5A.title": "&bWarps",
+  "quest.74CFF9261C451D5A.quest_desc": [
+    "&e/listwarps&r - see server warps",
+    "&e/warp <name>&r - teleport to one",
+    "",
+    "Only operators can create warps."
+  ],
+  "quest.5178A20EA7DF5CAA.title": "&bUtilities",
+  "quest.5178A20EA7DF5CAA.quest_desc": [
+    "&e/trashcan&r - destroy unwanted items",
+    "&e/hat&r - wear the item in your hand",
+    "&e/leaderboard&r - player stats",
+    "&e/kickme&r - disconnect yourself"
+  ],
+  "quest.46F52B78105BB2EA.title": "&bTeams and Chunks",
+  "quest.46F52B78105BB2EA.quest_desc": [
+    "&e/ftbteams party create <name>&r - play with friends and share quest progress.",
+    "",
+    "Open the FTB Chunks map (&eM&r) to claim chunks and protect your base."
+  ]
+}

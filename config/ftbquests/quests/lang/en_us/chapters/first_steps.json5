@@ -1,0 +1,408 @@
+{
+  "quest.31F4711EA8193763.title": "&6First Steps",
+  "quest.31F4711EA8193763.quest_desc": [
+    "A complete guide for your first days.",
+    "",
+    "You start with this book, a wooden pickaxe, a copper chestplate and some bacon.",
+    "",
+    "&e💡&r Nothing here is required: the phases do not depend on this chapter. Follow any line you want."
+  ],
+  "quest.7B8A551B7F79D41A.title": "&eWood and Tools",
+  "quest.7B8A551B7F79D41A.quest_desc": [
+    "Everything starts with a tree.",
+    "",
+    "&e💡&r Hold the FTB Ultimine key to chop a whole tree."
+  ],
+  "quest.58A436476A16FC43.title": "Get Wood",
+  "quest.58A436476A16FC43.quest_desc": [
+    "Punch a tree and collect logs. Any kind of wood works.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.0AA0E6AC058C610E.title": "Crafting Table",
+  "quest.0AA0E6AC058C610E.quest_desc": [
+    "&e💡&r 4 planks."
+  ],
+  "quest.2DEFADFE2C9FD07E.title": "Wooden Pickaxe",
+  "quest.2DEFADFE2C9FD07E.quest_desc": [
+    "&e💡&r You start with one. Use it to get cobblestone."
+  ],
+  "quest.4A9303E4D99ECFD3.title": "Stone Pickaxe",
+  "quest.4A9303E4D99ECFD3.quest_desc": [
+    "&e💡&r Cobblestone and sticks. It mines iron."
+  ],
+  "quest.18082FDB978AD8A6.title": "Stone Axe",
+  "quest.18082FDB978AD8A6.quest_desc": [
+    "&e💡&r Faster wood."
+  ],
+  "quest.2395AEF2398595B4.title": "Stone Shovel",
+  "quest.2395AEF2398595B4.quest_desc": [
+    "&e💡&r For dirt, sand and gravel."
+  ],
+  "quest.737C1ECB5ECAE1D2.title": "Furnace",
+  "quest.737C1ECB5ECAE1D2.quest_desc": [
+    "&e💡&r Changed in this pack: 8 cobblestone around any log."
+  ],
+  "quest.4A9B5E75700D79E2.title": "&7Mining",
+  "quest.4A9B5E75700D79E2.quest_desc": [
+    "Iron first, then diamonds.",
+    "",
+    "&e💡&r Bring torches, food and a water bucket."
+  ],
+  "quest.41E895CC70847DE9.title": "Coal",
+  "quest.41E895CC70847DE9.quest_desc": [
+    "&e💡&r Coal ore, or charcoal from logs in a furnace."
+  ],
+  "quest.12BBEE4574C687FD.title": "Torch",
+  "quest.12BBEE4574C687FD.quest_desc": [
+    "&e💡&r Light keeps monsters away."
+  ],
+  "quest.12EAA55B5BD36CCE.title": "Iron Ingot",
+  "quest.12EAA55B5BD36CCE.quest_desc": [
+    "&e💡&r Smelt raw iron."
+  ],
+  "quest.1983C79C8EDD1D98.title": "Iron Pickaxe",
+  "quest.1983C79C8EDD1D98.quest_desc": [
+    "&e💡&r Needed for gold, redstone and diamonds."
+  ],
+  "quest.0C99F342C7C2028B.title": "Bucket",
+  "quest.0C99F342C7C2028B.quest_desc": [
+    "&e💡&r 3 iron ingots. Water saves you from lava."
+  ],
+  "quest.5E963F353E18D5D4.title": "Diamond",
+  "quest.5E963F353E18D5D4.quest_desc": [
+    "&e💡&r Dig deep, near the bottom of the world."
+  ],
+  "quest.7467DD269B9BEEDF.title": "Diamond Pickaxe",
+  "quest.7467DD269B9BEEDF.quest_desc": [
+    "&e💡&r It mines obsidian."
+  ],
+  "quest.6DA4658EA40BEBA8.title": "&cGear and Combat",
+  "quest.6DA4658EA40BEBA8.quest_desc": [
+    "Do not fight with your bare hands."
+  ],
+  "quest.3278C1818BF3F894.title": "Stone Sword",
+  "quest.3278C1818BF3F894.quest_desc": [
+    "&e💡&r Your first weapon."
+  ],
+  "quest.6595401D98F38B2E.title": "Shield",
+  "quest.6595401D98F38B2E.quest_desc": [
+    "&e💡&r Planks and one iron ingot. Blocks arrows."
+  ],
+  "quest.2032E836B20AB84E.title": "Iron Helmet",
+  "quest.2032E836B20AB84E.quest_desc": [
+    "&e💡&r Armor up."
+  ],
+  "quest.600B09B026EBB7F0.title": "Iron Chestplate",
+  "quest.600B09B026EBB7F0.quest_desc": [
+    "&e💡&r Better than the copper one."
+  ],
+  "quest.6C6BCDE0B85E42B7.title": "Iron Leggings",
+  "quest.6C6BCDE0B85E42B7.quest_desc": [],
+  "quest.3EFBAF35B3E4957F.title": "Iron Boots",
+  "quest.3EFBAF35B3E4957F.quest_desc": [],
+  "quest.3601AEF4B379B3FD.title": "Bow",
+  "quest.3601AEF4B379B3FD.quest_desc": [
+    "&e💡&r Sticks and string from spiders."
+  ],
+  "quest.2CD7F9EA4E810E50.title": "&aFood and Farming",
+  "quest.2CD7F9EA4E810E50.quest_desc": [
+    "Your starting bacon will not last forever."
+  ],
+  "quest.652931F1BF005A85.title": "Stone Hoe",
+  "quest.652931F1BF005A85.quest_desc": [
+    "&e💡&r Till soil near water."
+  ],
+  "quest.69F976E109727C41.title": "Wheat",
+  "quest.69F976E109727C41.quest_desc": [
+    "&e💡&r Break grass to find seeds."
+  ],
+  "quest.6816C068A2472A68.title": "Bread",
+  "quest.6816C068A2472A68.quest_desc": [
+    "&e💡&r 3 wheat."
+  ],
+  "quest.4F40BDB35B8F373E.title": "Hot Meal",
+  "quest.4F40BDB35B8F373E.quest_desc": [
+    "Cook meat or fish in a furnace.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.36EE651DAFA2E406.title": "Start a Farm",
+  "quest.36EE651DAFA2E406.quest_desc": [
+    "Put two animals in a pen and feed them to breed.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.3A02F9B449F7DAB3.title": "Sink",
+  "quest.3A02F9B449F7DAB3.quest_desc": [
+    "&e💡&r Endless water for your kitchen."
+  ],
+  "quest.47DDA943BB871ECE.title": "Cooking Table",
+  "quest.47DDA943BB871ECE.quest_desc": [
+    "&e💡&r Needs a Crafting Book. Shows every food you can make nearby."
+  ],
+  "quest.42853B619EAB1B18.title": "&dYour Base",
+  "quest.42853B619EAB1B18.quest_desc": [
+    "Build a safe place to come back to."
+  ],
+  "quest.32571AF45CA7E594.title": "Shelter",
+  "quest.32571AF45CA7E594.quest_desc": [
+    "Build walls, a roof and a door.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.163282F46B9D818E.title": "A Bed",
+  "quest.163282F46B9D818E.quest_desc": [
+    "Sleep in a bed to set your spawn point. Then use /sethome.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.5DEB7C8498BC9416.title": "White Sleeping Bag",
+  "quest.5DEB7C8498BC9416.quest_desc": [
+    "&e💡&r White wool. Sleep anywhere without moving your spawn point."
+  ],
+  "quest.3C41495AFEEF959E.title": "Claim Your Land",
+  "quest.3C41495AFEEF959E.quest_desc": [
+    "Open the FTB Chunks map (M) and claim your base.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.77ABA94575601202.title": "About Death",
+  "quest.77ABA94575601202.quest_desc": [
+    "If you die, your items wait in a grave. Go back to the place where you died.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.0C3DA296EEF4309A.title": "Mega Torch",
+  "quest.0C3DA296EEF4309A.quest_desc": [
+    "&e💡&r Torches, diamonds, gold blocks and logs. Stops monsters spawning in a big radius."
+  ],
+  "quest.272FA2E9D22131CC.title": "&6Storage",
+  "quest.272FA2E9D22131CC.quest_desc": [
+    "Your chests will fill up fast."
+  ],
+  "quest.578FC8C91590DB80.title": "Chest",
+  "quest.578FC8C91590DB80.quest_desc": [
+    "&e💡&r 8 planks."
+  ],
+  "quest.457CBC0442FF2C33.title": "%s%sChest",
+  "quest.457CBC0442FF2C33.quest_desc": [
+    "&e💡&r A chest and a lever. It accepts upgrades."
+  ],
+  "quest.3F462A6D0377DAA5.title": "%s%sIron Chest",
+  "quest.3F462A6D0377DAA5.quest_desc": [
+    "&e💡&r More slots."
+  ],
+  "quest.1DE2B759C93F25F1.title": "Menril Log",
+  "quest.1DE2B759C93F25F1.quest_desc": [
+    "&e💡&r Blue Menril trees grow in the world. Needed for the backpack and Storage Terminal."
+  ],
+  "quest.4010941A3AB19A9C.title": "Drying Basin",
+  "quest.4010941A3AB19A9C.quest_desc": [
+    "&e💡&r Logs, black dye and iron."
+  ],
+  "quest.675CBE32D9ADB257.title": "Inventory Connector",
+  "quest.675CBE32D9ADB257.quest_desc": [
+    "&e💡&r Links the chests around it."
+  ],
+  "quest.7D74BA7E31E7E2F2.title": "Storage Terminal",
+  "quest.7D74BA7E31E7E2F2.quest_desc": [
+    "&e💡&r Changed in this pack: dry an Inventory Connector in Menril Resin (Integrated Dynamics Drying Basin)."
+  ],
+  "quest.657BD25A4C7784AF.title": "Backpack",
+  "quest.657BD25A4C7784AF.quest_desc": [
+    "&e💡&r Changed in this pack: it needs Menril from Integrated Dynamics. See JEI."
+  ],
+  "quest.0ED96BC428B7229E.title": "&bExploring",
+  "quest.0ED96BC428B7229E.quest_desc": [
+    "The world is big. Travel smart.",
+    "",
+    "&e💡&r Loot chests give each player their own loot."
+  ],
+  "quest.046E6614D0DA0CAD.title": "Compass",
+  "quest.046E6614D0DA0CAD.quest_desc": [
+    "&e💡&r 4 iron ingots and redstone."
+  ],
+  "quest.5FD605C9DDE6E84B.title": "Nature's Compass",
+  "quest.5FD605C9DDE6E84B.quest_desc": [
+    "&e💡&r Logs, saplings and a compass. Finds biomes."
+  ],
+  "quest.62EF819B9985264E.title": "Explorer's Compass",
+  "quest.62EF819B9985264E.quest_desc": [
+    "&e💡&r Cobweb, cracked stone bricks and a compass. Finds structures."
+  ],
+  "quest.448A74EB62FF2936.title": "Set Sail",
+  "quest.448A74EB62FF2936.quest_desc": [
+    "Make a boat to cross oceans.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.101C5702C073A7D0.title": "Warp Stone",
+  "quest.101C5702C073A7D0.quest_desc": [
+    "&e💡&r Amethyst, ender pearls and gold."
+  ],
+  "quest.36552ABABDD9E543.title": "Waystone",
+  "quest.36552ABABDD9E543.quest_desc": [
+    "&e💡&r A Warp Stone and stone bricks. Teleport between your waystones."
+  ],
+  "quest.71F3AB7AB2480CD2.title": "&4Nether and End",
+  "quest.71F3AB7AB2480CD2.quest_desc": [
+    "When you have good armor, go further."
+  ],
+  "quest.52896CE3629E1D5C.title": "Obsidian",
+  "quest.52896CE3629E1D5C.quest_desc": [
+    "&e💡&r Water on lava. Needs a diamond pickaxe."
+  ],
+  "quest.009E97A44D104C94.title": "Flint And Steel",
+  "quest.009E97A44D104C94.quest_desc": [
+    "&e💡&r Light your Nether portal. Wear gold to calm piglins."
+  ],
+  "quest.5EB17C49FB630C7D.title": "Blaze Rod",
+  "quest.5EB17C49FB630C7D.quest_desc": [
+    "&e💡&r From blazes, in Nether fortresses."
+  ],
+  "quest.5DE86FD304B49A27.title": "Ender Pearl",
+  "quest.5DE86FD304B49A27.quest_desc": [
+    "&e💡&r From endermen."
+  ],
+  "quest.0AE8842EF0B716AB.title": "Ender Eye",
+  "quest.0AE8842EF0B716AB.quest_desc": [
+    "&e💡&r Throw it to find a Stronghold."
+  ],
+  "quest.770146717D25A47A.title": "Enchanting Table",
+  "quest.770146717D25A47A.quest_desc": [
+    "&e💡&r Diamonds, obsidian and a book."
+  ],
+  "quest.41A64F4E31762114.title": "Ready for Phase 1",
+  "quest.41A64F4E31762114.quest_desc": [
+    "Open the Phase 1 chapter and craft your first component.",
+    "",
+    "Check this quest when you are done."
+  ],
+  "quest.2AE24208F590F6DF.title": "&2Mystical Farming",
+  "quest.2AE24208F590F6DF.quest_desc": [
+    "Grow your resources. Mystical Agriculture starts here."
+  ],
+  "quest.7B76ADD80FE1AAE3.title": "Prosperity Shard",
+  "quest.7B76ADD80FE1AAE3.quest_desc": [
+    "&e💡&r Mine Prosperity Ore."
+  ],
+  "quest.7D6E166942C1737A.title": "Inferium Essence",
+  "quest.7D6E166942C1737A.quest_desc": [
+    "&e💡&r Mine Inferium Ore, or farm it later."
+  ],
+  "quest.18D68A0736750885.title": "Infusion Crystal",
+  "quest.18D68A0736750885.quest_desc": [
+    "&e💡&r Upgrades essence to higher tiers."
+  ],
+  "quest.0F10678706338330.title": "Inferium Farmland",
+  "quest.0F10678706338330.quest_desc": [
+    "&e💡&r Use Inferium Essence on farmland."
+  ],
+  "quest.724809CDE6E0C5B3.title": "Prudentium Essence",
+  "quest.724809CDE6E0C5B3.quest_desc": [
+    "&e💡&r The next tier. The Infusion Altar unlocks in Phase 2."
+  ],
+  "quest.3132377A0D43C16D.title": "&aMore Farm and Kitchen",
+  "quest.3132377A0D43C16D.quest_desc": [
+    "Mods that make farming and cooking easier."
+  ],
+  "quest.5113F84C34108629.title": "Market",
+  "quest.5113F84C34108629.quest_desc": [
+    "&e💡&r Buy seeds and saplings."
+  ],
+  "quest.7A2ABCACB2B52069.title": "Feeding Trough",
+  "quest.7A2ABCACB2B52069.quest_desc": [
+    "&e💡&r Feeds your animals automatically."
+  ],
+  "quest.289500F6D2B18788.title": "Chicken Nest",
+  "quest.289500F6D2B18788.quest_desc": [
+    "&e💡&r Collects eggs."
+  ],
+  "quest.1E2EEB98F1927D41.title": "Frying Pan",
+  "quest.1E2EEB98F1927D41.quest_desc": [
+    "&e💡&r Used in many Croptopia recipes."
+  ],
+  "quest.688A3A6D5D2B637D.title": "Cooking Pot",
+  "quest.688A3A6D5D2B637D.quest_desc": [
+    "&e💡&r Soups and stews."
+  ],
+  "quest.1899260E72BFDA54.title": "&bGear and Travel",
+  "quest.1899260E72BFDA54.quest_desc": [
+    "Move faster and build easier."
+  ],
+  "quest.42209E1AC9F6D2DE.title": "Paraglider",
+  "quest.42209E1AC9F6D2DE.quest_desc": [
+    "&e💡&r Sticks and leather. Glide from high places."
+  ],
+  "quest.1133A476EB0BBD5A.title": "Stickiest Stick",
+  "quest.1133A476EB0BBD5A.quest_desc": [
+    "&e💡&r Places many blocks at once."
+  ],
+  "quest.62EBD1EF2C8EC445.title": "White Elevator",
+  "quest.62EBD1EF2C8EC445.quest_desc": [
+    "&e💡&r Stack two: jump to go up, sneak to go down."
+  ],
+  "quest.3635CD459A396653.title": "Crafting Station",
+  "quest.3635CD459A396653.quest_desc": [
+    "&e💡&r The first Tinkers' table."
+  ],
+  "quest.284B51DEFB21B256.title": "Part Builder",
+  "quest.284B51DEFB21B256.quest_desc": [
+    "&e💡&r Make your own tool parts."
+  ],
+  "quest.4B997E1D1E3AFA31.title": "Gyrodyne",
+  "quest.4B997E1D1E3AFA31.quest_desc": [
+    "&e💡&r Your first flying machine."
+  ],
+  "quest.2AD35071C3139291.title": "Biplane",
+  "quest.2AD35071C3139291.quest_desc": [
+    "&e💡&r Faster, with an engine."
+  ],
+  "quest.028DCBFB8C7DE9AC.title": "&8Handy Machines",
+  "quest.028DCBFB8C7DE9AC.quest_desc": [
+    "Small blocks that save time."
+  ],
+  "quest.43E205EE87FD8695.title": "Copper Furnace",
+  "quest.43E205EE87FD8695.quest_desc": [
+    "&e💡&r Faster than a furnace."
+  ],
+  "quest.5EDB3B26981EED18.title": "Iron Furnace",
+  "quest.5EDB3B26981EED18.quest_desc": [
+    "&e💡&r Faster still."
+  ],
+  "quest.787F7AA2E0A72D45.title": "Item Trash Can",
+  "quest.787F7AA2E0A72D45.quest_desc": [
+    "&e💡&r Delete junk items."
+  ],
+  "quest.46B03106CB4D3C2B.title": "Trader",
+  "quest.46B03106CB4D3C2B.quest_desc": [
+    "&e💡&r Keep a villager inside a block and trade."
+  ],
+  "quest.0A65E55CC6972F55.title": "Farmer",
+  "quest.0A65E55CC6972F55.quest_desc": [
+    "&e💡&r A villager farms inside a block."
+  ],
+  "quest.0AA3809D9A6CA2FB.title": "&5Magic Guides",
+  "quest.0AA3809D9A6CA2FB.quest_desc": [
+    "Each magic mod has a guide. Get them early."
+  ],
+  "quest.01F20825A0D8A80D.title": "Dictionary Of Spirits",
+  "quest.01F20825A0D8A80D.quest_desc": [
+    "&e💡&r Datura seeds and a book."
+  ],
+  "quest.1CBA615D4BD3C876.title": "Thaumonomicon",
+  "quest.1CBA615D4BD3C876.quest_desc": [
+    "&e💡&r Use Salis Mundus on a bookshelf."
+  ],
+  "quest.39DA7BD3F652A3BF.title": "Arcane Compendium",
+  "quest.39DA7BD3F652A3BF.quest_desc": [
+    "The Ars Magica guide book.",
+    "",
+    "&e💡&r Find Liquid Etherium, hang an item frame next to it and put a Book in the frame."
+  ],
+  "quest.4AA1A634399A778F.title": "Runic Tablet",
+  "quest.4AA1A634399A778F.quest_desc": [
+    "&e💡&r Roots Classic guide."
+  ]
+}

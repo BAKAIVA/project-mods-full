@@ -1,0 +1,145 @@
+#Simulation Calculator, one value per tier: basic, red_dwarf, yellow_star, blue_giant, neutron_star, singularity
+[calculator]
+	#Specimen Core slots that simulate at the same time
+	coreSlots = [1, 2, 3, 4, 6, 8]
+	#Ticks per simulation cycle (20 ticks = 1 second)
+	cycleTicks = [300, 240, 180, 120, 80, 40]
+	#Highest Looting level Plunder Lenses can reach in this tier
+	maxLooting = [0, 1, 2, 3, 3, 4]
+	#Highest number of parallel simulations per core (Binary Star Splitters)
+	maxParallel = [1, 1, 2, 2, 3, 4]
+	#Lowest calculator tier that may simulate bosses (0 = basic ... 5 = singularity)
+	# Default: 4
+	# Range: 0 ~ 5
+	bossMinTier = 4
+
+#Costs
+[costs]
+	#FE per cycle for a mob of complexity 1 (20 health, no armor)
+	# Default: 2048
+	# Range: > 0
+	baseEnergy = 2048
+	#Bosses cost this many times more energy
+	# Default: 12.0
+	# Range: 1.0 ~ 1000.0
+	bossEnergyFactor = 12.0
+	# Default: 0.5
+	# Range: 0.01 ~ 100.0
+	minComplexity = 0.5
+	#Complexity = max health / 20 + armor / 10, clamped to these limits
+	# Default: 8.0
+	# Range: 0.01 ~ 1000.0
+	maxComplexity = 8.0
+	#Stardust Matrix used per cycle
+	# Default: 1
+	# Range: 0 ~ 64
+	matrixPerCycle = 1
+	#Stardust Matrix used per boss cycle
+	# Default: 16
+	# Range: 0 ~ 64
+	matrixPerBossCycle = 16
+	#Each Pulsar Accelerator multiplies the cycle time by this
+	# Default: 0.8
+	# Range: 0.05 ~ 1.0
+	speedUpgradeTime = 0.8
+	#Each Pulsar Accelerator multiplies the energy per cycle by this
+	# Default: 1.3
+	# Range: 1.0 ~ 100.0
+	speedUpgradeEnergy = 1.3
+	#Each active Looting level multiplies the energy per cycle by this
+	# Default: 1.25
+	# Range: 1.0 ~ 100.0
+	lootingUpgradeEnergy = 1.25
+
+#Knowledge (Stellar Bestiary)
+[knowledge]
+	#Knowledge points needed for each stage: basic, red_dwarf, yellow_star, blue_giant, neutron_star, singularity
+	thresholds = [1, 8, 32, 96, 256, 640]
+	#Chance per stage that a cycle succeeds (0..1)
+	fidelity = [0.25, 0.45, 0.65, 0.8, 0.92, 1.0]
+	# Default: 1
+	# Range: 0 ~ 10000
+	pointsPerKill = 1
+	# Default: 16
+	# Range: 0 ~ 10000
+	pointsPerBossKill = 16
+	#Successful simulations add a point until this many points - beyond only real hunting counts (0 = never)
+	# Default: 32
+	# Range: > 0
+	simulationLearnCap = 32
+	#Lowest knowledge stage for simulating a boss (0 = basic ... 5 = singularity)
+	# Default: 3
+	# Range: 0 ~ 5
+	bossMinKnowledge = 3
+	#Singularity knowledge: chance that a cycle does not use up its matrix
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	singularitySaveChance = 0.25
+	#Kills only count while the player carries a Stellar Bestiary
+	needBestiary = true
+	#One shared knowledge for all players instead of one per player
+	globalKnowledge = false
+	#Players in the same team share their knowledge: what one learns, all members learn; joining a team
+	#brings in what the team already knows, leaving keeps what you have. Team = FTB Teams party if FTB Teams is
+	#installed, otherwise the vanilla scoreboard team (/team). Ignored with globalKnowledge
+	teamKnowledge = true
+	#Research dial in the Simulation Calculator window: trade loot for faster learning. Above 0 % simulations teach all the way up to singularity
+	researchDial = true
+	#Learning speed at 100 % research (1.0 = like 0 %, 3.0 = three times as many knowledge points per successful cycle). Loot drops linearly to 0 % at 100 %
+	# Default: 3.0
+	# Range: 1.0 ~ 100.0
+	researchMaxLearnFactor = 3.0
+	#SCC: Calculated Defense installed: kills by a Star Tower with a Specimen Core inside teach that core's mob to the tower owner (bosses never)
+	towerLearning = true
+	#Knowledge points per tower kill (see towerLearning)
+	# Default: 1
+	# Range: 0 ~ 10000
+	pointsPerTowerKill = 1
+
+#Mob catalog (scan of all loot tables at server start and after /reload)
+[catalog]
+	#Loot rolls per mob and looting level when the catalog is built
+	# Default: 96
+	# Range: 8 ~ 4096
+	scanRolls = 96
+	#Entity types that cannot be simulated, e.g. "minecraft:villager" or "somemod:*" (also tag scc_mobs:no_simulation)
+	mobBlacklist = ["minecraft:villager", "minecraft:wandering_trader", "minecraft:player"]
+	#Items that never come out of a simulation (also tag scc_mobs:no_loot)
+	itemBlacklist = []
+	#Bosses (tag c:bosses, scc_mobs:bosses) can be simulated at all
+	allowBosses = true
+	#Apotheosis loot switch on a Simulation Calculator: extra gem chance per simulated monster kill
+	#(Apotheosis gives real players 4 % on top of the 0.5 % any kill gets)
+	# Default: 0.04
+	# Range: 0.0 ~ 1.0
+	apotheosisGemChance = 0.04
+	#Apotheosis loot switch: chance per simulated monster kill for an affix equipment piece,
+	#one value per world tier of the owner (Haven, Frontier, Ascent, Summit, Pinnacle) - like the elite mobs that
+	#spawn with affix gear in the world
+	apotheosisGearChance = [0.01, 0.015, 0.02, 0.025, 0.03]
+	#Apotheosis loot switch: bosses roll gems and gear this many times as often (capped at 100 %)
+	# Default: 10.0
+	# Range: 0.0 ~ 1000.0
+	apotheosisBossFactor = 10.0
+	#XP mode of the Simulation Calculator: at most this many experience points per simulated kill
+	#(the mob's normal death experience, capped - keeps bosses in check). 1 point = 20 mB of liquid experience
+	# Default: 100
+	# Range: 0 ~ 1000000
+	xpModeMaxPerKill = 100
+	#Also simulate drops a mob creates in code instead of its loot table (Wither: Nether Star)
+	customDrops = true
+	#Simulate the whole death drop like a real kill: loot table, drops created in code and the drop events of
+	#other mods (LivingDropsEvent) - nothing is spawned, the drops are caught. Off: only loot table (+ customDrops)
+	simulateDeath = true
+	#Loot that a mod hands out only after death (e.g. a corpse you harvest): "mob=table|table" -
+	#used when the mob itself drops nothing, one of the tables per cycle
+	extraLootTables = ["iceandfire:fire_dragon=iceandfire:entities/dragon/fire_dragon_male|iceandfire:entities/dragon/fire_dragon_female", "iceandfire:ice_dragon=iceandfire:entities/dragon/ice_dragon_male|iceandfire:entities/dragon/ice_dragon_female", "iceandfire:lightning_dragon=iceandfire:entities/dragon/lightning_dragon_male|iceandfire:entities/dragon/lightning_dragon_female"]
+	#Prepare the simulated mob before its death: "mob=method(123)" or "mob=method(\"text\")" - a public method with
+	#one int or String parameter (e.g. grown-up dragons of the right colour - Ice and Fire scales the loot with age)
+	mobSetup = ["iceandfire:fire_dragon=setAgeInDays(100)", "iceandfire:ice_dragon=setAgeInDays(100)", "iceandfire:lightning_dragon=setAgeInDays(100)", "iceandfire:fire_dragon=setVariant(\"red\")", "iceandfire:ice_dragon=setVariant(\"blue\")", "iceandfire:lightning_dragon=setVariant(\"electric\")"]
+	#Offer 'Calculated Mobs' recipes to JEI and the SCC recipe analysis (autocrafting)
+	exportRecipes = true
+	#Drops rarer than this per cycle get no autocrafting recipe (they still drop)
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	recipeMinChance = 0.02

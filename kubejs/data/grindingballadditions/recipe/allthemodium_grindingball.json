@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "allthemodium:allthemodium_ingot"
+  },
+  "pattern": [
+    " A ",
+    "AAA",
+    " A "
+  ],
+  "result": {
+    "count": 64,
+    "id": "grindingballadditions:allthemodium_grindingball"
+  }
+}

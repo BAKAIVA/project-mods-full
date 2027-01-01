@@ -1,0 +1,14 @@
+{
+  "name": "Ender Boots",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "arsmagicalegacy:ender_boots"
+  },
+  "color": "4aa3df",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

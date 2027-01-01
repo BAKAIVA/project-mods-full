@@ -1,0 +1,14 @@
+{
+  "name": "Godforged Pearl",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "apotheosis:godforged_pearl"
+  },
+  "color": "ffd24a",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

@@ -1,0 +1,11 @@
+StartupEvents.registry('item', event => {
+  event.create('selo_aprendiz').rarity('uncommon')
+  event.create('engrenagem_aprendiz').rarity('uncommon')
+  event.create('nucleo_mecanico').rarity('uncommon')
+  event.create('matriz_ender').rarity('uncommon')
+  event.create('cristal_arcano').rarity('uncommon')
+  event.create('runa_espiritual').rarity('uncommon')
+  event.create('celula_energizada').rarity('uncommon')
+  event.create('processador_quantico').rarity('uncommon')
+  event.create('sigilo_proibido').rarity('uncommon')
+})

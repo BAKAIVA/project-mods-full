@@ -1,0 +1,81 @@
+{
+  "RESOURCEFUL_LASER": {
+    "rubetine": {
+      "energyStorage": 25000000,
+      "duration": 200,
+      "energyPerTick": 1500
+    },
+    "aurantium": {
+      "energyStorage": 50000000,
+      "duration": 180,
+      "energyPerTick": 2200
+    },
+    "citrinetine": {
+      "energyStorage": 100000000,
+      "duration": 160,
+      "energyPerTick": 3200
+    },
+    "verdium": {
+      "energyStorage": 250000000,
+      "duration": 140,
+      "energyPerTick": 4500
+    },
+    "azurine": {
+      "energyStorage": 500000000,
+      "duration": 120,
+      "energyPerTick": 6500
+    },
+    "caerium": {
+      "energyStorage": 750000000,
+      "duration": 100,
+      "energyPerTick": 9000
+    },
+    "amethystine": {
+      "energyStorage": 1000000000,
+      "duration": 80,
+      "energyPerTick": 13000
+    },
+    "rosarium": {
+      "energyStorage": 1500000000,
+      "duration": 60,
+      "energyPerTick": 19000
+    },
+    "ultimate": {
+      "energyStorage": 2147483647,
+      "duration": 40,
+      "energyPerTick": 30000
+    }
+  },
+  "RESONATORS": {
+    "diamond_resonator": {
+      "targetItem": "minecraft:diamond_ore",
+      "chargesPerItem": 16,
+      "guaranteed": true,
+      "weightMultiplier": 1.0
+    },
+    "emerald_resonator": {
+      "targetItem": "minecraft:emerald_ore",
+      "chargesPerItem": 16,
+      "guaranteed": true,
+      "weightMultiplier": 1.0
+    },
+    "debris_resonator": {
+      "targetItem": "minecraft:ancient_debris",
+      "chargesPerItem": 8,
+      "guaranteed": true,
+      "weightMultiplier": 1.0
+    },
+    "umbraline_resonator": {
+      "targetItem": "voidminersremastered:umbraline_shard",
+      "chargesPerItem": 32,
+      "guaranteed": false,
+      "weightMultiplier": 25.0
+    },
+    "star_resonator": {
+      "targetItem": "minecraft:nether_star",
+      "chargesPerItem": 4,
+      "guaranteed": true,
+      "weightMultiplier": 1.0
+    }
+  }
+}

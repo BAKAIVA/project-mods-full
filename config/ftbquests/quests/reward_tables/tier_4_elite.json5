@@ -1,0 +1,112 @@
+{
+  id: "6E5D8DE81B96423E",
+  order_index: 3,
+  icon: {
+    id: "ftbquests:custom_icon",
+    count: 1,
+    components: {
+      "ftbquests:icon": "nlp:textures/questpics/dice_tier4.png",
+    },
+  },
+  loot_size: 1,
+  hide_tooltip: true,
+  use_title: true,
+  rewards: [
+    {
+      id: "58B6EEB07674ACA5",
+      item: {
+        id: "minecraft:diamond_block",
+        count: 1,
+      },
+      count: 4,
+      weight: 10.0,
+    },
+    {
+      id: "32417724F1653BF0",
+      item: {
+        id: "minecraft:emerald_block",
+        count: 1,
+      },
+      count: 8,
+      weight: 8.0,
+    },
+    {
+      id: "31EF0D31479F6F12",
+      item: {
+        id: "minecraft:experience_bottle",
+        count: 1,
+      },
+      count: 64,
+      weight: 8.0,
+    },
+    {
+      id: "14D0183D6BF1DA75",
+      item: {
+        id: "minecraft:ender_eye",
+        count: 1,
+      },
+      count: 16,
+      weight: 8.0,
+    },
+    {
+      id: "3E22F56C686CE0C3",
+      item: {
+        id: "minecraft:dragon_breath",
+        count: 1,
+      },
+      count: 8,
+      weight: 6.0,
+    },
+    {
+      id: "62FEE9A5421D5176",
+      item: {
+        id: "mysticalagriculture:supremium_essence",
+        count: 1,
+      },
+      count: 8,
+      weight: 8.0,
+    },
+    {
+      id: "50EDED66AD5ADA66",
+      item: {
+        id: "minecraft:netherite_ingot",
+        count: 1,
+      },
+      count: 2,
+      weight: 6.0,
+    },
+    {
+      id: "7E2F23CDDBF81B55",
+      item: {
+        id: "minecraft:shulker_shell",
+        count: 1,
+      },
+      count: 4,
+      weight: 5.0,
+    },
+    {
+      id: "1D6CC15B603B70AD",
+      item: {
+        id: "minecraft:totem_of_undying",
+        count: 1,
+      },
+      weight: 4.0,
+    },
+    {
+      id: "1EE5411E57C04CD9",
+      item: {
+        id: "minecraft:nether_star",
+        count: 1,
+      },
+      weight: 3.0,
+    },
+    {
+      id: "7014B81FB00C3EB7",
+      item: {
+        id: "minecraft:enchanted_golden_apple",
+        count: 1,
+      },
+      weight: 2.0,
+    },
+  ],
+}

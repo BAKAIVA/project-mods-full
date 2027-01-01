@@ -35,27 +35,27 @@
 	MYSTIC_STAFF_BEAM_VOLUME_FACTOR = 0.1
 	#Whether Mystic Staff explosions play their sound
 	MYSTIC_STAFF_EXPLOSION_SOUND = true
-	#Added X value to left tab position of Mystic Eyes of Insight
+	#Horizontal offset of Insight’s status effects panel.
 	# Default: 0
 	# Range: -10000 ~ 10000
 	INSIGHT_LEFT_X = 0
-	#Added Y value to left tab position of Mystic Eyes of Insight
+	#Vertical offset of Insight’s status effects panel.
 	# Default: 0
 	# Range: -10000 ~ 10000
 	INSIGHT_LEFT_Y = 0
-	#Added X value to right tab position of Mystic Eyes of Insight
+	#Horizontal offset of Insight’s inventory panel.
 	# Default: 0
 	# Range: -10000 ~ 10000
 	INSIGHT_RIGHT_X = 0
-	#Added Y value to right tab position of Mystic Eyes of Insight
+	#Vertical offset of Insight’s inventory panel.
 	# Default: 0
 	# Range: -10000 ~ 10000
 	INSIGHT_RIGHT_Y = 0
-	#Added X value to bottom tab position of Mystic Eyes of Insight
+	#Horizontal offset of Insight’s main-hand item panel.
 	# Default: 0
 	# Range: -10000 ~ 10000
 	INSIGHT_BOTTOM_X = 0
-	#Added Y value to bottom tab position of Mystic Eyes of Insight
+	#Vertical offset of Insight’s main-hand item panel.
 	# Default: 0
 	# Range: -10000 ~ 10000
 	INSIGHT_BOTTOM_Y = 0
@@ -87,3 +87,5 @@
 	SMOKE_RING_PARTICLE_QUALITY = 24
 	#Cache images between restarts used in the mahoujin projector
 	CACHE_IMAGES = false
+	#Enable JSON magic circle animations.
+	ANIMATED_MAGIC_CIRCLES = true

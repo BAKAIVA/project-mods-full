@@ -35,3 +35,8 @@
 	animateDockedNulls = true
 	#Show full item counts in DeepNull screens instead of compact 1.5K / 2M style numbers.
 	showFullDeepNullCounts = false
+	#Look of the DeepNull screens: LEGACY, VANILLA or VANILLA_DARK.
+	#This version draws LEGACY only; the choice is kept for the themes coming in a later version.
+	#New installs start on VANILLA. Installs updated from an earlier version start on LEGACY.
+	#Allowed Values: LEGACY, VANILLA, VANILLA_DARK
+	uiTheme = "LEGACY"

@@ -1,197 +1,366 @@
+#Energy Cell Array
 [energy_cell_array]
-	#Base energy capacity of the Energy Cell Array
+	#Base energy capacity
 	# Default: 1000000
 	# Range: > 1
 	energy_capacity = 1000000
-	#Base transfer rate (per tick) of the Energy Cell Array
+	#Base energy transfer rate per tick
 	# Default: 10000
 	# Range: > 1
-	transfer_rate = 10000
+	energy_transfer_rate = 10000
 
+#Digital Furnace
 [digital_furnace]
-	#Base energy capacity of the Digital Furnace
+	#Base energy capacity
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Base energy usage per operation tick of the Digital Furnace
+	#Base energy usage per tick
 	# Default: 25
 	# Range: > 1
 	energy_usage = 25
+	#Base duration multiplier applied to vanilla duration for use in LTXI machines. Values are rounded naturally.
+	#For example, 0.7 will make 200-tick duration vanilla recipes take 140 ticks in LTXI machines.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	default_time_modifier = 0.7
 
+#Digital Smoker
 [digital_smoker]
-	#Base energy capacity of the Digital Smoker
+	#Base energy capacity
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Base energy usage per operation tick of the Digital Smoker
+	#Base energy usage per tick
 	# Default: 10
 	# Range: > 1
 	energy_usage = 10
+	#Base duration multiplier applied to vanilla duration for use in LTXI machines. Values are rounded naturally.
+	#For example, 0.7 will make 200-tick duration vanilla recipes take 140 ticks in LTXI machines.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	default_time_modifier = 0.7
 
+#Digital Blast Furnace
 [digital_blast_furnace]
-	#Base energy capacity of the Digital Blast Furnace
+	#Base energy capacity
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Base energy usage per operation tick of the Digital Blast Furnace
+	#Base energy usage per tick
 	# Default: 15
 	# Range: > 1
 	energy_usage = 15
+	#Base duration multiplier applied to vanilla duration for use in LTXI machines. Values are rounded naturally.
+	#For example, 0.7 will make 200-tick duration vanilla recipes take 140 ticks in LTXI machines.
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	default_time_modifier = 0.7
 
+#Grinder
 [grinder]
-	#Base energy capacity of the Grinder
+	#Base energy capacity
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Base energy usage per operation tick of the Grinder
+	#Base energy usage per tick
 	# Default: 30
 	# Range: > 1
 	energy_usage = 30
-
-[material_fusing_chamber]
-	#Base energy capacity of the Material Fusing Chamber
-	# Default: 100000
+	#Default recipe crafting time in ticks
+	# Default: 160
 	# Range: > 1
-	energy_capacity = 100000
-	#Base energy usage per operation tick of the Material Fusing Chamber
-	# Default: 30
-	# Range: > 1
-	energy_usage = 30
+	default_recipe_ticks = 160
 
+#ElectroCentrifuge
 [electrocentrifuge]
-	#Base energy capacity of the ElectroCentrifuge
+	#Base energy capacity
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Base energy usage per operation tick of the ElectroCentrifuge
+	#Base energy usage per tick
 	# Default: 40
 	# Range: > 1
 	energy_usage = 40
+	#Default recipe crafting time in ticks
+	# Default: 160
+	# Range: > 1
+	default_recipe_ticks = 160
 
+#Mixer
 [mixer]
-	#Base energy capacity of the Mixer
+	#Base energy capacity
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Base energy usage per operation tick of the Mixer
+	#Base energy usage per tick
 	# Default: 30
 	# Range: > 1
 	energy_usage = 30
+	#Default recipe crafting time in ticks
+	# Default: 160
+	# Range: > 1
+	default_recipe_ticks = 160
 
+#Voltaic Injector
 [voltaic_injector]
-	#Base energy capacity of the Voltaic Injector
+	#Base energy capacity
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Base energy usage per operation tick of the Voltaic Injector
+	#Base energy usage per tick
 	# Default: 25
 	# Range: > 1
 	energy_usage = 25
+	#Default recipe crafting time in ticks
+	# Default: 160
+	# Range: > 1
+	default_recipe_ticks = 160
 
+#Chem Lab
 [chem_lab]
-	#Base energy capacity of the Chem Lab
+	#Base energy capacity
 	# Default: 250000
 	# Range: > 1
 	energy_capacity = 250000
-	#Base energy usage per operation tick of the Chem Lab
+	#Base energy usage per tick
 	# Default: 80
 	# Range: > 1
 	energy_usage = 80
+	#Default recipe crafting time in ticks
+	# Default: 160
+	# Range: > 1
+	default_recipe_ticks = 160
 
+#Assembler
 [assembler]
-	#Base energy capacity of the Assembler
+	#Base energy capacity
 	# Default: 250000
 	# Range: > 1
 	energy_capacity = 250000
-	#Base energy usage per operation tick of the Assembler
+	#Base energy usage per tick
 	# Default: 80
 	# Range: > 1
 	energy_usage = 80
+	#Default recipe crafting time in ticks
+	# Default: 300
+	# Range: > 1
+	default_recipe_ticks = 300
 
+#Geo Synthesizer
 [geo_synthesizer]
-	#Base energy capacity of the Geo Synthesizer
+	#Base energy capacity
 	# Default: 100000
 	# Range: > 1
 	energy_capacity = 100000
-	#Base energy usage per operation tick of the Geo Synthesizer
+	#Base energy usage per tick
 	# Default: 10
 	# Range: > 1
 	energy_usage = 10
+	#Default recipe crafting time in ticks
+	# Default: 80
+	# Range: > 1
+	default_recipe_ticks = 80
 
+#Bio/ARU Garden
 [digital_garden]
-	#Base energy capacity of the Bio/ARU Garden
+	#Base energy capacity
 	# Default: 250000
 	# Range: > 1
 	energy_capacity = 250000
-	#Base energy usage per operation tick of the Bio/ARU Garden
-	# Default: 100
+	#Base energy usage per tick
+	# Default: 80
+	# Range: > 1
+	energy_usage = 100
+	#Default recipe crafting time in ticks
+	# Default: 400
+	# Range: > 1
+	default_recipe_ticks = 400
+
+#Ionos Turret
+[arc_turret]
+	#Base energy capacity
+	# Default: 200000
+	# Range: > 1
+	energy_capacity = 200000
+	#Base energy usage per tick
+	# Default: 200
+	# Range: > 1
+	energy_usage = 200
+	#Base damage per tick
+	# Default: 2.0
+	# Range: 0.5 ~ 4096.0
+	base_damage = 2.0
+
+#Atmos Turret
+[rocket_turret]
+	#Base energy capacity
+	# Default: 200000
+	# Range: > 1
+	energy_capacity = 200000
+	#Base damage per rocket
+	# Default: 40.0
+	# Range: 0.5 ~ 4096.0
+	base_damage = 40.0
+	#Base energy usage per rocket fired
+	# Default: 10000
+	# Range: > 1
+	energy_usage = 10000
+
+#Noctis Turret
+[railgun_turret]
+	#Base energy capacity
+	# Default: 2000000
+	# Range: > 1
+	energy_capacity = 1500000
+	#Base damage per shot
+	# Default: 200.0
+	# Range: 0.5 ~ 4096.0
+	base_damage = 200.0
+	#Base energy usage per shot fired
+	# Default: 500000
+	# Range: > 1
+	energy_usage = 500000
+
+#Repair Station
+[repair_station]
+	#Base energy capacity
+	# Default: 250000
+	# Range: > 1
+	energy_capacity = 250000
+	#Base energy usage per tick
+	# Default: 80
 	# Range: > 1
 	energy_usage = 100
 
-[fabricator]
-	#Base energy capacity of the Fabricator.
+#Portable Tank
+[portable_tank]
+	#Base fluid capacity of the Portable Tank in mB
+	# Default: 16000
+	# Range: > 1
+	fluid_capacity = 16000
+
+#Material Press
+[material_press]
+	#Base energy capacity
+	# Default: 100000
+	# Range: > 1
+	energy_capacity = 100000
+	#Base energy usage per tick
+	# Default: 30
+	# Range: > 1
+	energy_usage = 30
+	#Default recipe crafting time in ticks
+	# Default: 160
+	# Range: > 1
+	default_recipe_ticks = 160
+
+#Arc Furnace
+[arc_furnace]
+	#Base energy capacity
+	# Default: 100000
+	# Range: > 1
+	energy_capacity = 100000
+	#Base energy usage per tick
+	# Default: 30
+	# Range: > 1
+	energy_usage = 30
+	#Default recipe crafting time in ticks
+	# Default: 160
+	# Range: > 1
+	default_recipe_ticks = 160
+
+#HydroSieve
+[hydrosieve]
+	#Base energy capacity
+	# Default: 100000
+	# Range: > 1
+	energy_capacity = 100000
+	#Base energy usage per tick
+	# Default: 40
+	# Range: > 1
+	energy_usage = 40
+	#Default recipe crafting time in ticks
+	# Default: 160
+	# Range: > 1
+	default_recipe_ticks = 160
+
+#Atmospheric Scrubber
+[atmospheric_scrubber]
+	#Base energy capacity
 	# Default: 250000
 	# Range: > 1
 	energy_capacity = 250000
-	#The energy usage of the Fabricator. Affects how quickly the fabricator completes recipes.
+	#Base energy usage per tick
+	# Default: 80
+	# Range: > 1
+	energy_usage = 80
+	#Default recipe crafting time in ticks
+	# Default: 400
+	# Range: > 1
+	default_recipe_ticks = 400
+
+#Fabricator and Auto Fabricator
+[fabricators]
+	#Base energy capacity
+	# Default: 250000
+	# Range: > 1
+	energy_capacity = 250000
+	#Base energy usage per tick of the Fabricator. Affects how quickly Fabrication recipes are completed.
 	# Default: 2500
 	# Range: > 1
 	energy_usage = 2500
 	#If set to true, AE2 Pattern Providers will automatically re-configure the Auto Fabricator's IO item configuration when inserting a pattern.
 	ae2_pattern_auto_reconfigure = true
 
-[arc_turret]
-	#Base energy capacity of the Ionos turret.
-	# Default: 200000
+#Portable Generator
+[portable_generator]
+	#Base energy capacity
+	# Default: 100000
 	# Range: > 1
-	energy_capacity = 200000
-	#Base energy usage per tick of the Ionos turret.
-	# Default: 200
+	energy_capacity = 100000
+	#Base energy generated per tick
+	# Default: 80
 	# Range: > 1
-	energy_usage = 200
-	#Base damage per tick of the Ionos turret's electricity.
-	# Default: 2.0
-	# Range: 0.5 ~ 1.7976931348623157E308
-	base_damage = 2.0
+	energy_generation = 80
+	#How much energy a fuel unit produces
+	# Default: 2500
+	# Range: > 1
+	energy_per_fuel = 2500
 
-[rocket_turret]
-	#Base energy capacity of the Atmos turret.
-	# Default: 200000
+#Solar Panel
+[solar_panel]
+	#Base energy capacity
+	# Default: 100000
 	# Range: > 1
-	energy_capacity = 200000
-	#Base energy usage per rocket fired.
-	# Default: 10000
+	energy_capacity = 100000
+	#Base energy generated per tick
+	# Default: 30
 	# Range: > 1
-	energy_per_target = 10000
-	#Base damage dealt by rockets from the Atmos turret.
-	# Default: 40.0
-	# Range: 1.0 ~ 1.7976931348623157E308
-	base_damage = 40.0
+	energy_generation = 30
 
-[railgun_turret]
-	#Base energy capacity of the Noctis turret.
-	# Default: 1500000
+#Gas Turbine
+[gas_turbine]
+	#Base energy capacity
+	# Default: 20000000
 	# Range: > 1
-	energy_capacity = 1500000
-	#Base energy usage per shot fired.
+	energy_capacity = 20000000
+	#Base energy generated per tick
+	# Default: 8192
+	# Range: > 1
+	energy_generation = 8192
+
+#Electrokinetic Excavation Unit
+[electrokinetic_miner]
+	#Base energy capacity
 	# Default: 500000
 	# Range: > 1
-	energy_per_target = 500000
-	#Base damage per shot of the Noctis turret.
-	# Default: 200.0
-	# Range: 1.0 ~ 1.7976931348623157E308
-	base_damage = 200.0
-
-[repair_station]
-	#Base energy capacity of the Repair Station
-	# Default: 250000
+	energy_capacity = 500000
+	#Base energy usage per tick
+	# Default: 80
 	# Range: > 1
-	energy_capacity = 250000
-	#Base energy usage per operation tick of the Repair Station
-	# Default: 100
+	energy_usage = 80
+	#Ticks required for a machine cycle/operation
+	# Default: 400
 	# Range: > 1
-	energy_usage = 100
-	#The base tick count needed for one Repair Station operation.
-	# Default: 40
-	# Range: > 1
-	ticks_per_operation = 40
+	ticks_per_operation = 400

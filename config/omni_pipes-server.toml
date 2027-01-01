@@ -7,6 +7,8 @@
 	# Default: 100
 	# Range: 1 ~ 1200
 	maxSleepTicks = 100
+	#Pipes only extract items from sides with an Item Upgrade, just like how fluids and energy need theirs.
+	requireItemUpgrade = false
 
 #Pipe transfer settings, sub sections override these for each upgrade
 [settings]
@@ -129,3 +131,12 @@
 		# Default: 152000
 		# Range: > 1
 		riftEnergyTransferRate = 152000
+
+#Ender Linker settings
+[ender_linker]
+	#Let Ender Linkers in different dimensions link.
+	crossDimensionLinks = true
+	#Farthest apart, in blocks, two Ender Linkers in the same dimension can link. 0 means no limit.
+	# Default: 0
+	# Range: > 0
+	maxLinkDistance = 0

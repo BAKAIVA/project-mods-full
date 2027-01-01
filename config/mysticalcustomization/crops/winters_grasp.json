@@ -1,0 +1,14 @@
+{
+  "name": "Winters Grasp",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "arsmagicalegacy:winters_grasp"
+  },
+  "color": "4aa3df",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

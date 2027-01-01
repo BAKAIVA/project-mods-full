@@ -1,0 +1,14 @@
+{
+  "name": "Earth Armor",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "arsmagicalegacy:earth_armor"
+  },
+  "color": "4aa3df",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

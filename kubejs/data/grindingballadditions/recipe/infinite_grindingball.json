@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "allthemodium:unobtainium_vibranium_alloy_ingot",
+    "G": "enderio:grains_of_infinity"
+  },
+  "pattern": [
+    "GEG",
+    "EEE",
+    "GEG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "grindingballadditions:infinite_grindingball"
+  }
+}

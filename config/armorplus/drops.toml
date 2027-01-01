@@ -1,0 +1,123 @@
+#wither_boss drops
+[wither_boss]
+	#Chance (0.0 - 1.0) that the material drops on death, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	regularDropChance = 1.0
+	#Minimum material amount
+	# Default: 4
+	# Range: 0 ~ 64
+	regularDropMin = 4
+	#Maximum material amount
+	# Default: 6
+	# Range: 0 ~ 64
+	regularDropMax = 6
+	#Chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	soulDropChance = 1.0
+
+#ender_dragon drops
+[ender_dragon]
+	#Chance (0.0 - 1.0) that the material drops on death, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	regularDropChance = 1.0
+	#Minimum material amount
+	# Default: 4
+	# Range: 0 ~ 64
+	regularDropMin = 4
+	#Maximum material amount
+	# Default: 6
+	# Range: 0 ~ 64
+	regularDropMax = 6
+	#Chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	soulDropChance = 1.0
+
+#elder_guardian drops
+[elder_guardian]
+	#Chance (0.0 - 1.0) that the material drops on death, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	regularDropChance = 1.0
+	#Minimum material amount
+	# Default: 4
+	# Range: 0 ~ 64
+	regularDropMin = 4
+	#Maximum material amount
+	# Default: 6
+	# Range: 0 ~ 64
+	regularDropMax = 6
+	#Chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	soulDropChance = 1.0
+
+#wither_skeleton drops
+[wither_skeleton]
+	#Chance (0.0 - 1.0) that the material drops on death, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	regularDropChance = 1.0
+	#Minimum material amount
+	# Default: 0
+	# Range: 0 ~ 64
+	regularDropMin = 0
+	#Maximum material amount
+	# Default: 3
+	# Range: 0 ~ 64
+	regularDropMax = 3
+	#Chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul, 0 disables it
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	soulDropChance = 0.25
+
+#guardian drops
+[guardian]
+	#Chance (0.0 - 1.0) that the material drops on death, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	regularDropChance = 1.0
+	#Minimum material amount
+	# Default: 0
+	# Range: 0 ~ 64
+	regularDropMin = 0
+	#Maximum material amount
+	# Default: 3
+	# Range: 0 ~ 64
+	regularDropMax = 3
+	#Chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul, 0 disables it
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	soulDropChance = 0.25
+
+#enderman drops
+[enderman]
+	#Chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul, 0 disables it
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	soulDropChance = 0.25
+
+#blaze drops
+[blaze]
+	#Chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul, 0 disables it
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	soulDropChance = 0.25
+
+#warden drops
+[warden]
+	#Chance (0.0 - 1.0) that the material drops on death, 0 disables it
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	regularDropChance = 1.0
+	#Minimum material amount
+	# Default: 1
+	# Range: 0 ~ 64
+	regularDropMin = 1
+	#Maximum material amount
+	# Default: 1
+	# Range: 0 ~ 64
+	regularDropMax = 1

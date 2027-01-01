@@ -1,0 +1,114 @@
+{
+  "quest.48B65F4277028720.title": "&6Fase 3: Mecânica",
+  "quest.48B65F4277028720.quest_desc": [
+    "Objetivo: craftar &dMechanical Core&r.",
+    "",
+    "Precisa de: &dApprentice Gear&r (Fase 2).",
+    "",
+    "Craftar ele libera a próxima fase. As máquinas à direita são o que ele abre."
+  ],
+  "quest.71479B2811D80783.title": "Nickel Ingot",
+  "quest.71479B2811D80783.quest_desc": [
+    "&e💡&r Minere níquel e asse."
+  ],
+  "quest.68F721226E68B5C7.title": "Steel Ingot",
+  "quest.68F721226E68B5C7.quest_desc": [
+    "&e💡&r Ferro com carvão. A Oritech Foundry (Fase 2) ajuda muito."
+  ],
+  "quest.6446281F7F2D09AC.title": "Magnetic Coil",
+  "quest.6446281F7F2D09AC.quest_desc": [],
+  "quest.1F243E1C15D069C2.title": "Motor",
+  "quest.1F243E1C15D069C2.quest_desc": [],
+  "quest.3D3FD65C24D98DE1.title": "Adamant Ingot",
+  "quest.3D3FD65C24D98DE1.quest_desc": [
+    "&e💡&r Níquel com diamante."
+  ],
+  "quest.7F2ADE858390E336.title": "Mechanical Core",
+  "quest.7F2ADE858390E336.quest_desc": [
+    "&e💡&r A receita faz 2. Guarde alguns: muitas máquinas precisam."
+  ],
+  "quest.24C3028249E7BBD4.title": "Building Gadget",
+  "quest.24C3028249E7BBD4.quest_desc": [
+    "&e💡&r Building Gadgets 2 - precisa de: Mechanical Core."
+  ],
+  "quest.58047080E361B5A0.title": "Copy Paste Gadget",
+  "quest.58047080E361B5A0.quest_desc": [
+    "&e💡&r Building Gadgets 2 - precisa de: Mechanical Core."
+  ],
+  "quest.56945DE16BDE7741.title": "Cut Paste Gadget",
+  "quest.56945DE16BDE7741.quest_desc": [
+    "&e💡&r Building Gadgets 2 - precisa de: Mechanical Core."
+  ],
+  "quest.0061C40E85D7107D.title": "Destruction Gadget",
+  "quest.0061C40E85D7107D.quest_desc": [
+    "&e💡&r Building Gadgets 2 - precisa de: Mechanical Core."
+  ],
+  "quest.498CF0685B7C69C8.title": "Exchanging Gadget",
+  "quest.498CF0685B7C69C8.quest_desc": [
+    "&e💡&r Building Gadgets 2 - precisa de: Mechanical Core."
+  ],
+  "quest.7DEDB160703CE5C3.title": "Combustion Generator",
+  "quest.7DEDB160703CE5C3.quest_desc": [
+    "&e💡&r Cyclic - precisa de: Mechanical Core."
+  ],
+  "quest.2B884AFCFD6475C2.title": "Crafting Machine",
+  "quest.2B884AFCFD6475C2.quest_desc": [
+    "&e💡&r Cyclic - precisa de: Mechanical Core."
+  ],
+  "quest.08EF0CD3E8D3E054.title": "Crushing Macerator",
+  "quest.08EF0CD3E8D3E054.quest_desc": [
+    "&e💡&r Cyclic - precisa de: Mechanical Core."
+  ],
+  "quest.5AFC2DEFD6324676.title": "Devouring Generator",
+  "quest.5AFC2DEFD6324676.quest_desc": [
+    "&e💡&r Cyclic - precisa de: Mechanical Core."
+  ],
+  "quest.7BBA19F0A1981065.title": "Evaporation Generator",
+  "quest.7BBA19F0A1981065.quest_desc": [
+    "&e💡&r Cyclic - precisa de: Mechanical Core."
+  ],
+  "quest.73FBB004D097DD6F.title": "Material Generator",
+  "quest.73FBB004D097DD6F.quest_desc": [
+    "&e💡&r Cyclic - precisa de: Mechanical Core."
+  ],
+  "quest.13022D8BCEFFDC99.title": "Miner",
+  "quest.13022D8BCEFFDC99.quest_desc": [
+    "&e💡&r Cyclic - precisa de: Mechanical Core."
+  ],
+  "quest.357D94496A98DFC5.title": "Void Chassis",
+  "quest.357D94496A98DFC5.quest_desc": [
+    "&e💡&r Ender IO - precisa de: Mechanical Core."
+  ],
+  "quest.69D4138B2B60B8BD.title": "Machine Block",
+  "quest.69D4138B2B60B8BD.quest_desc": [
+    "&e💡&r FTB Industrial Contraptions - precisa de: Mechanical Core."
+  ],
+  "quest.6D18ECE75D590DDA.title": "Bio Generator",
+  "quest.6D18ECE75D590DDA.quest_desc": [
+    "&e💡&r Oritech - precisa de: Mechanical Core."
+  ],
+  "quest.78052DB3F1692824.title": "Centrifuge",
+  "quest.78052DB3F1692824.quest_desc": [
+    "&e💡&r Oritech - precisa de: Mechanical Core."
+  ],
+  "quest.3BBE7EFEDB8659CF.title": "Fuel Generator",
+  "quest.3BBE7EFEDB8659CF.quest_desc": [
+    "&e💡&r Oritech - precisa de: Mechanical Core."
+  ],
+  "quest.1DDA8F46472C135A.title": "Lava Generator",
+  "quest.1DDA8F46472C135A.quest_desc": [
+    "&e💡&r Oritech - precisa de: Mechanical Core."
+  ],
+  "quest.46EAF5C52585ADD1.title": "Powered Furnace",
+  "quest.46EAF5C52585ADD1.quest_desc": [
+    "&e💡&r Oritech - precisa de: Mechanical Core."
+  ],
+  "quest.20EBAE454D269EC5.title": "Black Foundry Controller",
+  "quest.20EBAE454D269EC5.quest_desc": [
+    "&e💡&r Productive Metalworks - precisa de: Mechanical Core."
+  ],
+  "quest.5BFF2336515B06AA.title": "Hardened Solar Core",
+  "quest.5BFF2336515B06AA.quest_desc": [
+    "&e💡&r SolarGeneration - precisa de: Mechanical Core."
+  ]
+}

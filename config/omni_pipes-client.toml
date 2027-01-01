@@ -1,0 +1,13 @@
+#Panel color as #rrggbb. Buttons, slots and borders are shaded from it, and text turns dark on light colors.
+mainColor = "#1f2228"
+#Accent color as #rrggbb, or "channel" to use the side's channel color.
+accentColor = "#3d7ff0"
+#Rows of filter slots shown at once.
+# Default: 2
+# Range: 2 ~ 4
+filterRows = 2
+#Where the redstone, distribution and speed buttons go: LEFT of the panel, or a ROW inside it.
+#Allowed Values: LEFT, ROW
+sideControls = "LEFT"
+#Show text next to the redstone, distribution and speed icons.
+buttonLabels = false

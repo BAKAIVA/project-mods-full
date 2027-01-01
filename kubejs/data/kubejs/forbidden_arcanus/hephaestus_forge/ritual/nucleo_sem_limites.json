@@ -1,0 +1,43 @@
+{
+  "essences": {
+    "aureal": 6300,
+    "blood": 20000,
+    "ectoplasm": 500,
+    "experience": 3420
+  },
+  "forge_tier": 5,
+  "inputs": [
+    {
+      "ingredient": "kubejs:fragmento_natureza"
+    },
+    {
+      "ingredient": "kubejs:fragmento_arcano"
+    },
+    {
+      "ingredient": "kubejs:fragmento_industrial"
+    },
+    {
+      "ingredient": "kubejs:fragmento_digital"
+    },
+    {
+      "ingredient": "kubejs:fragmento_aventura"
+    },
+    {
+      "amount": 3,
+      "ingredient": "allthemodium:unobtainium_vibranium_alloy_ingot"
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": "allthemodium:piglich_heart",
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "id": "kubejs:nucleo_sem_limites"
+    }
+  },
+  "enhancers": [
+    "forbidden_arcanus:elementarium",
+    "forbidden_arcanus:divine_pact",
+    "forbidden_arcanus:maledictus_pact"
+  ]
+}

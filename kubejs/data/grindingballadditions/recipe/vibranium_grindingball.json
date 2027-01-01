@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "V": "allthemodium:vibranium_ingot"
+  },
+  "pattern": [
+    " V ",
+    "VVV",
+    " V "
+  ],
+  "result": {
+    "count": 64,
+    "id": "grindingballadditions:vibranium_grindingball"
+  }
+}

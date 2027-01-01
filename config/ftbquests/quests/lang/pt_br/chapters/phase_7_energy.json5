@@ -1,0 +1,228 @@
+{
+  "quest.20C640EF76835BA8.title": "&6Fase 7: Energia",
+  "quest.20C640EF76835BA8.quest_desc": [
+    "Objetivo: craftar &dEnergized Cell&r.",
+    "",
+    "Precisa de: &dArcane Crystal&r (Fase 5), &dEnder Matrix&r (Fase 4).",
+    "",
+    "Craftar ele libera a próxima fase. As máquinas à direita são o que ele abre."
+  ],
+  "quest.01F66D4D8F62C2FD.title": "Basic Capacitor",
+  "quest.01F66D4D8F62C2FD.quest_desc": [],
+  "quest.05FEFDBFCE69E4B8.title": "Dielectric Casing",
+  "quest.05FEFDBFCE69E4B8.quest_desc": [
+    "&e💡&r Liberado pela Ender Matrix."
+  ],
+  "quest.519FAD30F304BEE7.title": "Energizing Orb",
+  "quest.519FAD30F304BEE7.quest_desc": [
+    "&e💡&r Forneça energia com Energizing Rods."
+  ],
+  "quest.4A344D8189E881A9.title": "Energized Steel",
+  "quest.4A344D8189E881A9.quest_desc": [
+    "&e💡&r Feito no Energizing Orb."
+  ],
+  "quest.527A0080EDC48B51.title": "Energized Cell",
+  "quest.527A0080EDC48B51.quest_desc": [
+    "&e💡&r A receita faz 2. Guarde alguns: muitas máquinas precisam."
+  ],
+  "quest.4B8534FED1E59A01.title": "Centrifuge",
+  "quest.4B8534FED1E59A01.quest_desc": [
+    "&e💡&r Advanced Rocketry - precisa de: Energized Cell."
+  ],
+  "quest.67E0F612C8F4B248.title": "Chemical Reactor",
+  "quest.67E0F612C8F4B248.quest_desc": [
+    "&e💡&r Advanced Rocketry - precisa de: Energized Cell."
+  ],
+  "quest.633D2741F684C09F.title": "Crystallizer",
+  "quest.633D2741F684C09F.quest_desc": [
+    "&e💡&r Advanced Rocketry - precisa de: Energized Cell."
+  ],
+  "quest.414AEA89C0C911D6.title": "Cutting Machine",
+  "quest.414AEA89C0C911D6.quest_desc": [
+    "&e💡&r Advanced Rocketry - precisa de: Energized Cell."
+  ],
+  "quest.7E13D6CA9230948D.title": "Electric Arc Furnace",
+  "quest.7E13D6CA9230948D.quest_desc": [
+    "&e💡&r Advanced Rocketry - precisa de: Energized Cell."
+  ],
+  "quest.69CF856862CBABD8.title": "Electrolyzer",
+  "quest.69CF856862CBABD8.quest_desc": [
+    "&e💡&r Advanced Rocketry - precisa de: Energized Cell."
+  ],
+  "quest.7AECAAA0D41C7543.title": "Lathe",
+  "quest.7AECAAA0D41C7543.quest_desc": [
+    "&e💡&r Advanced Rocketry - precisa de: Energized Cell."
+  ],
+  "quest.4645F694AB8DED91.title": "Rolling Machine",
+  "quest.4645F694AB8DED91.quest_desc": [
+    "&e💡&r Advanced Rocketry - precisa de: Energized Cell."
+  ],
+  "quest.786EC8116CAA050E.title": "Inscriber",
+  "quest.786EC8116CAA050E.quest_desc": [
+    "&e💡&r Applied Energistics 2 - precisa de: Energized Cell."
+  ],
+  "quest.519E86A814762142.title": "ME Controller",
+  "quest.519E86A814762142.quest_desc": [
+    "&e💡&r Applied Energistics 2 - precisa de: Energized Cell."
+  ],
+  "quest.36937F0E2B4D56D1.title": "Advanced Capacitor Bank",
+  "quest.36937F0E2B4D56D1.quest_desc": [
+    "&e💡&r Ender IO - precisa de: Energized Cell."
+  ],
+  "quest.6CE8B7B1A14361E7.title": "Octadic Capacitor",
+  "quest.6CE8B7B1A14361E7.quest_desc": [
+    "&e💡&r Ender IO - precisa de: Energized Cell."
+  ],
+  "quest.3023CEB06665240F.title": "Travel Anchor",
+  "quest.3023CEB06665240F.quest_desc": [
+    "&e💡&r Ender IO - precisa de: Energized Cell."
+  ],
+  "quest.43268808C2551D5F.title": "Vibrant Capacitor Bank",
+  "quest.43268808C2551D5F.quest_desc": [
+    "&e💡&r Ender IO - precisa de: Energized Cell."
+  ],
+  "quest.45A53948BE0956D0.title": "Elite Machine Frame",
+  "quest.45A53948BE0956D0.quest_desc": [
+    "&e💡&r Energized Power - precisa de: Energized Cell."
+  ],
+  "quest.02DEDC9CDACAAF00.title": "Reinforced Advanced Machine Frame",
+  "quest.02DEDC9CDACAAF00.quest_desc": [
+    "&e💡&r Energized Power - precisa de: Energized Cell."
+  ],
+  "quest.5DA78BE1D96E8E77.title": "Flux Core",
+  "quest.5DA78BE1D96E8E77.quest_desc": [
+    "&e💡&r Flux Networks - precisa de: Energized Cell."
+  ],
+  "quest.665212BE37EE26A7.title": "Nuclear Reactor",
+  "quest.665212BE37EE26A7.quest_desc": [
+    "&e💡&r FTB Industrial Contraptions - precisa de: Energized Cell."
+  ],
+  "quest.4121267F1C8DDBF9.title": "Quarry",
+  "quest.4121267F1C8DDBF9.quest_desc": [
+    "&e💡&r FTB Industrial Contraptions - precisa de: Energized Cell."
+  ],
+  "quest.111AB434BE126709.title": "Loot Fabricator",
+  "quest.111AB434BE126709.quest_desc": [
+    "&e💡&r Hostile Neural Networks - precisa de: Energized Cell."
+  ],
+  "quest.3F6DE5397BF2E079.title": "Auto Fabricator",
+  "quest.3F6DE5397BF2E079.quest_desc": [
+    "&e💡&r LTX Industries - precisa de: Energized Cell."
+  ],
+  "quest.027D74565B114EDA.title": "ElectroCentrifuge",
+  "quest.027D74565B114EDA.quest_desc": [
+    "&e💡&r LTX Industries - precisa de: Energized Cell."
+  ],
+  "quest.384DDAB66A903404.title": "Bio Reactor",
+  "quest.384DDAB66A903404.quest_desc": [
+    "&e💡&r NauTec 2 - precisa de: Energized Cell."
+  ],
+  "quest.45D729BB83B0CFA8.title": "Industrial Bio Reactor",
+  "quest.45D729BB83B0CFA8.quest_desc": [
+    "&e💡&r NauTec 2 - precisa de: Energized Cell."
+  ],
+  "quest.3A15700C697B21AC.title": "Book of Binding: Afrit",
+  "quest.3A15700C697B21AC.quest_desc": [
+    "&e💡&r Occultism - precisa de: Energized Cell."
+  ],
+  "quest.1B7E9734A881BB7C.title": "Book of Binding: Marid",
+  "quest.1B7E9734A881BB7C.quest_desc": [
+    "&e💡&r Occultism - precisa de: Energized Cell."
+  ],
+  "quest.1B4E0856FEA8CA1A.title": "Dimensional Storage Actuator",
+  "quest.1B4E0856FEA8CA1A.quest_desc": [
+    "&e💡&r Occultism - precisa de: Energized Cell."
+  ],
+  "quest.627143DA1AAC4FA8.title": "Addon Splicer",
+  "quest.627143DA1AAC4FA8.quest_desc": [
+    "&e💡&r Oritech - precisa de: Energized Cell."
+  ],
+  "quest.635FD5583F7CB732.title": "Arcane Research Station",
+  "quest.635FD5583F7CB732.quest_desc": [
+    "&e💡&r Oritech - precisa de: Energized Cell."
+  ],
+  "quest.79D9957EF8279D08.title": "Cybernetic Augmentation Center",
+  "quest.79D9957EF8279D08.quest_desc": [
+    "&e💡&r Oritech - precisa de: Energized Cell."
+  ],
+  "quest.2B375763F2140BCD.title": "Cybernetic Research Station",
+  "quest.2B375763F2140BCD.quest_desc": [
+    "&e💡&r Oritech - precisa de: Energized Cell."
+  ],
+  "quest.609152B449DFCE6C.title": "Drone Port",
+  "quest.609152B449DFCE6C.quest_desc": [
+    "&e💡&r Oritech - precisa de: Energized Cell."
+  ],
+  "quest.058FE4660130DDD2.title": "Elite Machine Core",
+  "quest.058FE4660130DDD2.quest_desc": [
+    "&e💡&r Oritech - precisa de: Energized Cell."
+  ],
+  "quest.23ECDA74D302B5BE.title": "Niotic Capacitor",
+  "quest.23ECDA74D302B5BE.quest_desc": [
+    "&e💡&r Powah - precisa de: Energized Cell."
+  ],
+  "quest.7BFE4B918439ACA6.title": "Autocrafter",
+  "quest.7BFE4B918439ACA6.quest_desc": [
+    "&e💡&r Refined Storage - precisa de: Energized Cell."
+  ],
+  "quest.2B0CB99DEDBE1580.title": "Disk Drive",
+  "quest.2B0CB99DEDBE1580.quest_desc": [
+    "&e💡&r Refined Storage - precisa de: Energized Cell."
+  ],
+  "quest.6C6380055A4999E2.title": "Machine Casing",
+  "quest.6C6380055A4999E2.quest_desc": [
+    "&e💡&r Refined Storage - precisa de: Energized Cell."
+  ],
+  "quest.15B686215347065D.title": "Wireless Transmitter",
+  "quest.15B686215347065D.quest_desc": [
+    "&e💡&r Refined Storage - precisa de: Energized Cell."
+  ],
+  "quest.3D5E86917F3CC4CA.title": "Builder",
+  "quest.3D5E86917F3CC4CA.quest_desc": [
+    "&e💡&r RFToolsBuilder - precisa de: Energized Cell."
+  ],
+  "quest.00053762E163032D.title": "Space Chamber Controller",
+  "quest.00053762E163032D.quest_desc": [
+    "&e💡&r RFToolsBuilder - precisa de: Energized Cell."
+  ],
+  "quest.2AFCFA8716111EBF.title": "Amethystine Miner Controller",
+  "quest.2AFCFA8716111EBF.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.4CEDD98BE9B27322.title": "Aurantium Miner Controller",
+  "quest.4CEDD98BE9B27322.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.2FD03A36541E7258.title": "Azurine Miner Controller",
+  "quest.2FD03A36541E7258.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.646F74975DDA8662.title": "Caerium Miner Controller",
+  "quest.646F74975DDA8662.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.364927C7CCF9F5AE.title": "Citrinetine Miner Controller",
+  "quest.364927C7CCF9F5AE.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.6FCABD16D79971B0.title": "Rosarium Miner Controller",
+  "quest.6FCABD16D79971B0.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.308DECFE08AC8A13.title": "Rubetine Miner Controller",
+  "quest.308DECFE08AC8A13.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.4831F4EE982F109B.title": "Ultimate Miner Controller",
+  "quest.4831F4EE982F109B.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.0DF24062DCCAD2BE.title": "Verdium Miner Controller",
+  "quest.0DF24062DCCAD2BE.quest_desc": [
+    "&e💡&r Void Miners Remastered - precisa de: Energized Cell."
+  ],
+  "quest.247408BD8C91E332.title": "Controller",
+  "quest.247408BD8C91E332.quest_desc": [
+    "&e💡&r XNet - precisa de: Energized Cell."
+  ]
+}

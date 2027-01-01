@@ -58,12 +58,15 @@
       "display.one_way_tubes": "GOGGLES",
       "display.centrifuges": "GOGGLES",
       "display.restricted_tubes": "GOGGLES",
+      "display.brain_jars": "GOGGLES",
       "display.smelters": "GOGGLES",
+      "display.mirrors": "GOGGLES",
       "display": true,
       "display.nodes": "GOGGLES",
       "display.advanced_alchemical_furnaces": "GOGGLES",
       "display.thaumatoriums": "GOGGLES",
       "display.jars": "GOGGLES",
+      "display.essentia_mirrors": "GOGGLES",
       "display.vis_relays": "GOGGLES",
       "display.spas": "GOGGLES",
       "display.buffers": "GOGGLES",
@@ -71,7 +74,9 @@
       "display.alembics": "GOGGLES",
       "display.infernal_furnaces": "GOGGLES",
       "display.golems": "GOGGLES",
-      "display.deconstruction_tables": "GOGGLES"
+      "display.potion_sprayers": "GOGGLES",
+      "display.deconstruction_tables": "GOGGLES",
+      "machine_icon": true
     },
     "ae2": {
       "part_icon": true,
@@ -98,9 +103,12 @@
       "cable_bus": true,
       "processor": true,
       "collector": true,
+      "quarry": true,
       "security": true,
       "transfer": true,
       "crafter": true,
+      "sky_features": true,
+      "logic_calculator": true,
       "wireless": true,
       "emitter": true,
       "cable": true,
@@ -149,9 +157,23 @@
       "solars": true,
       "miners": true
     },
+    "adv_rocketry": {
+      "machine_status": true,
+      "transport_status": true
+    },
     "logisticsnetworks": {
       "logistics_node_entity": true,
       "node_attached": true
+    },
+    "chicken_roost": {
+      "feeder.state": true,
+      "collector.state": true,
+      "basechickenentity.data": true,
+      "pipe.state": true,
+      "roost.progress": true,
+      "breeder.progress": true,
+      "soul_extractor.progress": true,
+      "trainer.progress": true
     },
     "apotheosis": {
       "adventure": true
@@ -176,12 +198,20 @@
       "part": true,
       "squeezer": true
     },
+    "mysticalextendedtier": {
+      "infused_farmland": true
+    },
     "xycraft": {
       "energy_pipe_debug": true,
       "extractor_component": true
     },
     "mysticalagradditions": {
       "infused_farmland": true
+    },
+    "twilightforest": {
+      "drying_rack": true,
+      "chiseled_bookshelf_spawner": true,
+      "quest_ram_wool": true
     },
     "stellaris": {
       "proxy_as_main": true,
@@ -265,11 +295,27 @@
     "apothic_spawners": {
       "spawner": true
     },
+    "thaumic_decoration": {
+      "focus": true
+    },
+    "hostilenetworks": {
+      "io_port_mode": true
+    },
     "entangled": {
       "entangled_block_component": true
     },
     "ftbquests": {
       "barrier": true
+    },
+    "avaritia": {
+      "extreme_smithing": true,
+      "neutron_collector": true,
+      "spear_mark": true,
+      "crafting_table": true,
+      "compressor": true
+    },
+    "just_enough_oritech": {
+      "reactor_printer": true
     },
     "growthacceleratortiers": {
       "boosted_growth_accelerator": true,
@@ -288,6 +334,10 @@
       "block_properties": false,
       "loot_table": false,
       "mod_name": "ON"
+    },
+    "ltxi": {
+      "recipe_mode": true,
+      "pg_fuel": true
     },
     "allthemodium": {
       "teleport_pad": true
@@ -331,9 +381,15 @@
       "entity_info": true,
       "showcustomname": true
     },
+    "replication": {
+      "matter_tank": true
+    },
     "framedblocks": {
       "framed_item_frame": true,
       "framed_block_generic": true
+    },
+    "appliedagristics": {
+      "bio_crop_identity": true
     },
     "railcraft": {
       "signals": true,
@@ -344,6 +400,11 @@
     "tombstone": {
       "decorative_graves": true,
       "player_graves": true
+    },
+    "applied_oritech": {
+      "grid_node_state": true,
+      "pattern_provider": true,
+      "auto_return": true
     },
     "skylogistics": {
       "sky_distributor": true,
@@ -383,7 +444,9 @@
     "nautec": {
       "aquatic_catalyst": true,
       "energy_converter": true,
+      "osmosis_filter": true,
       "laser_junction": true,
+      "bacterial_enrichment_catalyst": true,
       "laser_crafting_matrix": true,
       "beam_speed": true,
       "prismarine_crystal": true,
@@ -397,6 +460,12 @@
     },
     "jadeaddons": {
       "equipment_requirement": ""
+    },
+    "cakesticklib": {
+      "textual_delay": true
+    },
+    "enderio_conduit_opt": {
+      "conduit_info": true
     },
     "jadeaddons.lootr": {
       "info": true
@@ -412,6 +481,7 @@
       "etherium": true
     },
     "omni_pipes": {
+      "ender_linker": true,
       "pipe": true
     }
   }

@@ -1,0 +1,55 @@
+[networks]
+	#Maximum networks each player can own. Super admins bypass this limit. -1 = no limit.
+	#0 only allows super admins to create networks.
+	# Default: 5
+	# Range: > -1
+	maximumPerPlayer = 5
+	#Allows someone to become a network super admin (access to every network and device).
+	enableSuperAdmin = true
+	#Operator level (ops.json) required to activate Super Admin. 0 = anyone.
+	#In single player the world owner always can.
+	# Default: 1
+	# Range: 0 ~ 4
+	superAdminRequiredPermission = 1
+
+[general]
+	#Redstone crushed by an obsidian block above bedrock (or a Flux Block) gives Flux Dust.
+	enableFluxRecipe = true
+	#Allows flux devices to keep their chunk loaded.
+	enableChunkLoading = true
+
+[blacklist]
+	#Blocks flux devices must not connect to ('modid:name').
+	blockBlacklist = ["actuallyadditions:block_phantom_energyface"]
+	#Items wireless charging must not charge ('modid:name').
+	itemBlacklist = []
+
+[energy]
+	#Default transfer limit of a Flux Plug, Point and Controller (FE/t)
+	# Default: 800000
+	# Range: 0 ~ 9223372036854775807
+	defaultLimit = 800000
+	#Capacity of a Basic Flux Storage (FE)
+	# Default: 2000000
+	# Range: 0 ~ 9223372036854775807
+	basicCapacity = 2000000
+	#Default transfer limit of a Basic Flux Storage (FE/t)
+	# Default: 20000
+	# Range: 0 ~ 9223372036854775807
+	basicTransfer = 20000
+	#Capacity of a Herculean Flux Storage (FE)
+	# Default: 16000000
+	# Range: 0 ~ 9223372036854775807
+	herculeanCapacity = 16000000
+	#Default transfer limit of a Herculean Flux Storage (FE/t)
+	# Default: 120000
+	# Range: 0 ~ 9223372036854775807
+	herculeanTransfer = 120000
+	#Capacity of a Gargantuan Flux Storage (FE)
+	# Default: 128000000
+	# Range: 0 ~ 9223372036854775807
+	gargantuanCapacity = 128000000
+	#Default transfer limit of a Gargantuan Flux Storage (FE/t)
+	# Default: 720000
+	# Range: 0 ~ 9223372036854775807
+	gargantuanTransfer = 720000

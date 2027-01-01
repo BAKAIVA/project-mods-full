@@ -1,0 +1,52 @@
+{
+  "quest.79745FF62C922221.title": "&6Metais Raros",
+  "quest.79745FF62C922221.quest_desc": [
+    "O ritual final precisa de um &dPiglich Heart&r e &d3 Unobtainium-Vibranium Alloy Ingots&r.",
+    "",
+    "Ordem de mineração: ferramenta de Netherite, depois Allthemodium, depois Vibranium."
+  ],
+  "quest.7E2D7C3AD9E34900.title": "Netherite Ingot",
+  "quest.7E2D7C3AD9E34900.quest_desc": [
+    "&e💡&r Ancient debris, no Nether."
+  ],
+  "quest.6F5A4B3CF0E84449.title": "Allthemodium Ingot",
+  "quest.6F5A4B3CF0E84449.quest_desc": [
+    "&e💡&r Deep Dark, bem fundo. Precisa de ferramenta de nível netherite."
+  ],
+  "quest.78CAE906CDED4607.title": "Allthemodium Smithing Template",
+  "quest.78CAE906CDED4607.quest_desc": [
+    "&e💡&r Veja a receita no JEI."
+  ],
+  "quest.4485CFC98A20CFB8.title": "Allthemodium Pickaxe",
+  "quest.4485CFC98A20CFB8.quest_desc": [
+    "&e💡&r Upgrade na Smithing Table. Minera Vibranium."
+  ],
+  "quest.18DCCB35EDD067C1.title": "Teleport Pad",
+  "quest.18DCCB35EDD067C1.quest_desc": [
+    "&e💡&r Agache e clique com o botão direito de mãos vazias. Coloque no Nether para chegar ao The Other."
+  ],
+  "quest.62616D1127519314.title": "Piglich Heart",
+  "quest.62616D1127519314.quest_desc": [
+    "&e💡&r Mate um Piglich no The Other (vilas de piglins). Leve bom equipamento!"
+  ],
+  "quest.393760EEA0B8EE44.title": "Vibranium Ingot",
+  "quest.393760EEA0B8EE44.quest_desc": [
+    "&e💡&r Nether, andares de cima."
+  ],
+  "quest.0577DF1DE0026917.title": "Vibranium Smithing Template",
+  "quest.0577DF1DE0026917.quest_desc": [
+    "&e💡&r Veja a receita no JEI."
+  ],
+  "quest.132A67963E5B6A20.title": "Vibranium Pickaxe",
+  "quest.132A67963E5B6A20.quest_desc": [
+    "&e💡&r Minera Unobtainium."
+  ],
+  "quest.7B173171DF88822E.title": "Unobtainium Ingot",
+  "quest.7B173171DF88822E.quest_desc": [
+    "&e💡&r End Highlands."
+  ],
+  "quest.6D6858AF2FA6E949.title": "Unobtainium - Vibranium Alloy Ingot",
+  "quest.6D6858AF2FA6E949.quest_desc": [
+    "&e💡&r Energizing Orb do Powah: 1 barra de Unobtainium + 1 de Vibranium. Precisa de 10M FE cada."
+  ]
+}

@@ -1,0 +1,6 @@
+# ae2craftingcore client settings
+textShadow = false
+showEmoji = true
+badgeBackground = false
+badgeOpacity = 176
+badgeColor = "#000000"

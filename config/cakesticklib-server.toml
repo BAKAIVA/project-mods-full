@@ -1,0 +1,80 @@
+	[upgrades.modifiers]
+		#This config key is mainly used from other mods otherwise it doesn't affect anything
+		#
+		#Max Speed Increaser Upgrade Types usable for each machine
+		# Default: 4
+		# Range: 0 ~ 16
+		max_speed_upgrades = 4
+		#This config key is mainly used from other mods otherwise it doesn't affect anything
+		#
+		#Max Energy Efficiency Upgrade Types usable for each machine
+		# Default: 16
+		# Range: 0 ~ 16
+		max_energy_upgrades = 16
+		#This config key is mainly used from other mods otherwise it doesn't affect anything
+		#
+		#Max Secondary Output Increaser Upgrade Types usable for each machine
+		# Default: 4
+		# Range: 0 ~ 16
+		max_luck_upgrades = 4
+		#This config key is mainly used from other mods otherwise it doesn't affect anything
+		#
+		#Max Fluid Efficiency Upgrade Types usable for each machine
+		# Default: 4
+		# Range: 0 ~ 16
+		max_fluid_upgrades = 4
+
+	[upgrades.limits]
+		#This config key is mainly used from other mods otherwise it doesn't affect anything
+		#
+		#Minimal tick delay based on upgrade installed
+		# Default: 1
+		# Range: > 0
+		min_tick_rate = 1
+		#This config key is mainly used from other mods otherwise it doesn't affect anything
+		#
+		#Minimal Energy cost based on upgrade installed
+		# Default: 5
+		# Range: > 0
+		min_fe_cost = 5
+		#This config key is mainly used from other mods otherwise it doesn't affect anything
+		#
+		#Minimal Fluid cost based on upgrade installed
+		# Default: 1
+		# Range: > 0
+		min_mb_cost = 1
+		#This config key is mainly used from other mods otherwise it doesn't affect anything
+		#
+		#Maximal Secondary Chance based on upgrade installed
+		# Default: 100
+		# Range: 0 ~ 100
+		max_luck = 100
+
+[extra]
+	#This config key is mainly used from other mods otherwise it doesn't affect anything
+	#
+	#Max number of harvestable blocks for each interaction
+	# Default: 2048
+	# Range: > 0
+	tree_cutting_limit = 2048
+	#Disable the warning tooltip on specific unobtainable item ingredients
+	disable_unobtainable_warning = false
+
+	[extra.events]
+		#Player can right-click on crops to collect instead of breaking
+		#If detected Farmers Delight it will turn off by default
+		harvestable_action = true
+		#End Portal Frame can be interacted with to remove Eye of Ender
+		ender_eye_return = true
+		#Patina and other items will drop when scrapping specific oxidized copper blocks
+		patina_drop = true
+		#Items will drop when stripping specific blocks
+		strip_blocks = true
+		#Redstone Acid can be used to increase a stage of oxidation at the copper block clicked
+		redstone_acid_oxide = true
+		#Honey Solution can be used to wax copper blocks clicked
+		honey_solution_wax = true
+		#Leaves drop more items when broken with a crook item
+		crook_drop_event = true
+		#Mined blocks with specific tools will return the crafted result instead of the dropped
+		mined_return_craft_event = true

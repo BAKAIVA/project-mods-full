@@ -1,0 +1,1625 @@
+#Armor stats per material (requires restart). Defense is the armor points of each piece.
+[armor]
+
+	#coal armor stats
+	[armor.coal]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 2
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 2
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		chestplateDefense = 1
+		#Leggings armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		leggingsDefense = 2
+		#Boots armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		bootsDefense = 1
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+	#redstone armor stats
+	[armor.redstone]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 11
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 11
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		chestplateDefense = 2
+		#Leggings armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		leggingsDefense = 3
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+	#lapis armor stats
+	[armor.lapis]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 11
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 11
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		chestplateDefense = 2
+		#Leggings armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		leggingsDefense = 3
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+	#chicken armor stats
+	[armor.chicken]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 1
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 1
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		chestplateDefense = 1
+		#Leggings armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		leggingsDefense = 2
+		#Boots armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		bootsDefense = 1
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+	#slime armor stats
+	[armor.slime]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 1
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 1
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		chestplateDefense = 1
+		#Leggings armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		leggingsDefense = 2
+		#Boots armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		bootsDefense = 1
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+	#emerald armor stats
+	[armor.emerald]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 35
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 35
+		#Helmet armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		helmetDefense = 3
+		#Chestplate armor points
+		# Default: 6
+		# Range: 0 ~ 100
+		chestplateDefense = 6
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 16
+		# Range: 0 ~ 1000
+		enchantability = 16
+
+	#obsidian armor stats
+	[armor.obsidian]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 40
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 40
+		#Helmet armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		helmetDefense = 3
+		#Chestplate armor points
+		# Default: 6
+		# Range: 0 ~ 100
+		chestplateDefense = 6
+		#Leggings armor points
+		# Default: 7
+		# Range: 0 ~ 100
+		leggingsDefense = 7
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 16
+		# Range: 0 ~ 1000
+		enchantability = 16
+
+	#infused_lava armor stats
+	[armor.infused_lava]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 55
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 55
+		#Helmet armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		helmetDefense = 3
+		#Chestplate armor points
+		# Default: 6
+		# Range: 0 ~ 100
+		chestplateDefense = 6
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 16
+		# Range: 0 ~ 1000
+		enchantability = 16
+
+	#guardian armor stats
+	[armor.guardian]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 80
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 80
+		#Helmet armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		helmetDefense = 4
+		#Chestplate armor points
+		# Default: 7
+		# Range: 0 ~ 100
+		chestplateDefense = 7
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 30
+		# Range: 0 ~ 1000
+		enchantability = 30
+
+	#super_star armor stats
+	[armor.super_star]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 80
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 80
+		#Helmet armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		helmetDefense = 4
+		#Chestplate armor points
+		# Default: 7
+		# Range: 0 ~ 100
+		chestplateDefense = 7
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 30
+		# Range: 0 ~ 1000
+		enchantability = 30
+
+	#ender_dragon armor stats
+	[armor.ender_dragon]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 80
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 80
+		#Helmet armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		helmetDefense = 4
+		#Chestplate armor points
+		# Default: 7
+		# Range: 0 ~ 100
+		chestplateDefense = 7
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 30
+		# Range: 0 ~ 1000
+		enchantability = 30
+
+	#warden armor stats
+	[armor.warden]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 80
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 80
+		#Helmet armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		helmetDefense = 4
+		#Chestplate armor points
+		# Default: 7
+		# Range: 0 ~ 100
+		chestplateDefense = 7
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 30
+		# Range: 0 ~ 1000
+		enchantability = 30
+
+	#ardite armor stats
+	[armor.ardite]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 55
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 55
+		#Helmet armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		helmetDefense = 2
+		#Chestplate armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		chestplateDefense = 3
+		#Leggings armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		leggingsDefense = 4
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 16
+		# Range: 0 ~ 1000
+		enchantability = 16
+
+	#cobalt armor stats
+	[armor.cobalt]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 44
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 44
+		#Helmet armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		helmetDefense = 2
+		#Chestplate armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		chestplateDefense = 3
+		#Leggings armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		leggingsDefense = 4
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 16
+		# Range: 0 ~ 1000
+		enchantability = 16
+
+	#knight_slime armor stats
+	[armor.knight_slime]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 33
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 33
+		#Helmet armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		helmetDefense = 2
+		#Chestplate armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		chestplateDefense = 3
+		#Leggings armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		leggingsDefense = 4
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 16
+		# Range: 0 ~ 1000
+		enchantability = 16
+
+	#pig_iron armor stats
+	[armor.pig_iron]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 33
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 33
+		#Helmet armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		helmetDefense = 2
+		#Chestplate armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		chestplateDefense = 3
+		#Leggings armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		leggingsDefense = 4
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 16
+		# Range: 0 ~ 1000
+		enchantability = 16
+
+	#manyullyn armor stats
+	[armor.manyullyn]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 66
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 66
+		#Helmet armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		helmetDefense = 3
+		#Chestplate armor points
+		# Default: 5
+		# Range: 0 ~ 100
+		chestplateDefense = 5
+		#Leggings armor points
+		# Default: 5
+		# Range: 0 ~ 100
+		leggingsDefense = 5
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 30
+		# Range: 0 ~ 1000
+		enchantability = 30
+
+	#slayer armor stats
+	[armor.slayer]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 169
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 169
+		#Helmet armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		helmetDefense = 4
+		#Chestplate armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		chestplateDefense = 8
+		#Leggings armor points
+		# Default: 9
+		# Range: 0 ~ 100
+		leggingsDefense = 9
+		#Boots armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		bootsDefense = 4
+		#Armor toughness of each piece
+		# Default: 5.0
+		# Range: 0.0 ~ 100.0
+		toughness = 5.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#enhanced_chainmail armor stats
+	[armor.enhanced_chainmail]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 20
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 20
+		#Helmet armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		helmetDefense = 2
+		#Chestplate armor points
+		# Default: 5
+		# Range: 0 ~ 100
+		chestplateDefense = 5
+		#Leggings armor points
+		# Default: 6
+		# Range: 0 ~ 100
+		leggingsDefense = 6
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 15
+		# Range: 0 ~ 1000
+		enchantability = 15
+
+	#enhanced_golden armor stats
+	[armor.enhanced_golden]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 10
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 10
+		#Helmet armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		helmetDefense = 2
+		#Chestplate armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		chestplateDefense = 4
+		#Leggings armor points
+		# Default: 5
+		# Range: 0 ~ 100
+		leggingsDefense = 5
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 30
+		# Range: 0 ~ 1000
+		enchantability = 30
+
+	#enhanced_copper armor stats
+	[armor.enhanced_copper]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 20
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 20
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		chestplateDefense = 3
+		#Leggings armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		leggingsDefense = 4
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 15
+		# Range: 0 ~ 1000
+		enchantability = 15
+
+	#enhanced_iron armor stats
+	[armor.enhanced_iron]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 20
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 20
+		#Helmet armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		helmetDefense = 2
+		#Chestplate armor points
+		# Default: 5
+		# Range: 0 ~ 100
+		chestplateDefense = 5
+		#Leggings armor points
+		# Default: 6
+		# Range: 0 ~ 100
+		leggingsDefense = 6
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 15
+		# Range: 0 ~ 1000
+		enchantability = 15
+
+	#enhanced_diamond armor stats
+	[armor.enhanced_diamond]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 35
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 35
+		#Helmet armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		helmetDefense = 3
+		#Chestplate armor points
+		# Default: 6
+		# Range: 0 ~ 100
+		chestplateDefense = 6
+		#Leggings armor points
+		# Default: 7
+		# Range: 0 ~ 100
+		leggingsDefense = 7
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 3.0
+		# Range: 0.0 ~ 100.0
+		toughness = 3.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 20
+		# Range: 0 ~ 1000
+		enchantability = 20
+
+	#enhanced_netherite armor stats
+	[armor.enhanced_netherite]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 47
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 47
+		#Helmet armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		helmetDefense = 3
+		#Chestplate armor points
+		# Default: 6
+		# Range: 0 ~ 100
+		chestplateDefense = 6
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 4.0
+		# Range: 0.0 ~ 100.0
+		toughness = 4.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.10000000149011612
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.10000000149011612
+		#Enchantability, higher values give better enchantments
+		# Default: 25
+		# Range: 0 ~ 1000
+		enchantability = 25
+
+	#frost armor stats
+	[armor.frost]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 55
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 55
+		#Helmet armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		helmetDefense = 3
+		#Chestplate armor points
+		# Default: 6
+		# Range: 0 ~ 100
+		chestplateDefense = 6
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 1.0
+		# Range: 0.0 ~ 100.0
+		toughness = 1.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 16
+		# Range: 0 ~ 1000
+		enchantability = 16
+
+	#frost_lava armor stats
+	[armor.frost_lava]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 70
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 70
+		#Helmet armor points
+		# Default: 4
+		# Range: 0 ~ 100
+		helmetDefense = 4
+		#Chestplate armor points
+		# Default: 7
+		# Range: 0 ~ 100
+		chestplateDefense = 7
+		#Leggings armor points
+		# Default: 8
+		# Range: 0 ~ 100
+		leggingsDefense = 8
+		#Boots armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		bootsDefense = 3
+		#Armor toughness of each piece
+		# Default: 2.0
+		# Range: 0.0 ~ 100.0
+		toughness = 2.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 32
+		# Range: 0 ~ 1000
+		enchantability = 32
+
+	#amethyst armor stats
+	[armor.amethyst]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 11
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 11
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		chestplateDefense = 2
+		#Leggings armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		leggingsDefense = 3
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+	#quartz armor stats
+	[armor.quartz]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 11
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 11
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		chestplateDefense = 2
+		#Leggings armor points
+		# Default: 3
+		# Range: 0 ~ 100
+		leggingsDefense = 3
+		#Boots armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		bootsDefense = 2
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+	#glowstone armor stats
+	[armor.glowstone]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 1
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 1
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		chestplateDefense = 1
+		#Leggings armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		leggingsDefense = 2
+		#Boots armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		bootsDefense = 1
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+	#honey armor stats
+	[armor.honey]
+		#Durability multiplier, multiplied with the base durability of each slot (helmet 11, chestplate 16, leggings 15, boots 13)
+		# Default: 1
+		# Range: 1 ~ 10000
+		durabilityMultiplier = 1
+		#Helmet armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		helmetDefense = 1
+		#Chestplate armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		chestplateDefense = 1
+		#Leggings armor points
+		# Default: 2
+		# Range: 0 ~ 100
+		leggingsDefense = 2
+		#Boots armor points
+		# Default: 1
+		# Range: 0 ~ 100
+		bootsDefense = 1
+		#Armor toughness of each piece
+		# Default: 0.0
+		# Range: 0.0 ~ 100.0
+		toughness = 0.0
+		#Knockback resistance of each piece (0.1 = 10%)
+		# Default: 0.0
+		# Range: 0.0 ~ 1.0
+		knockbackResistance = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 8
+		# Range: 0 ~ 1000
+		enchantability = 8
+
+#Tool and weapon stats per material (requires restart). Bows use half of the durability.
+[tools]
+
+	#coal tool and weapon stats
+	[tools.coal]
+		#Durability (max uses)
+		# Default: 60
+		# Range: 1 ~ 1000000
+		durability = 60
+		#Mining speed
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 2.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 0.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 10
+		# Range: 0 ~ 1000
+		enchantability = 10
+
+	#redstone tool and weapon stats
+	[tools.redstone]
+		#Durability (max uses)
+		# Default: 250
+		# Range: 1 ~ 1000000
+		durability = 250
+		#Mining speed
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 6.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 1.0
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#lapis tool and weapon stats
+	[tools.lapis]
+		#Durability (max uses)
+		# Default: 250
+		# Range: 1 ~ 1000000
+		durability = 250
+		#Mining speed
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 6.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 1.0
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#emerald tool and weapon stats
+	[tools.emerald]
+		#Durability (max uses)
+		# Default: 1561
+		# Range: 1 ~ 1000000
+		durability = 1561
+		#Mining speed
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 8.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 3.0
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#obsidian tool and weapon stats
+	[tools.obsidian]
+		#Durability (max uses)
+		# Default: 5200
+		# Range: 1 ~ 1000000
+		durability = 5200
+		#Mining speed
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 6.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 2.0
+		#Enchantability, higher values give better enchantments
+		# Default: 30
+		# Range: 0 ~ 1000
+		enchantability = 30
+
+	#infused_lava tool and weapon stats
+	[tools.infused_lava]
+		#Durability (max uses)
+		# Default: 3000
+		# Range: 1 ~ 1000000
+		durability = 3000
+		#Mining speed
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 10.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 3.0
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#guardian tool and weapon stats
+	[tools.guardian]
+		#Durability (max uses)
+		# Default: 6000
+		# Range: 1 ~ 1000000
+		durability = 6000
+		#Mining speed
+		# Default: 14.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 14.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 5.0
+		#Enchantability, higher values give better enchantments
+		# Default: 70
+		# Range: 0 ~ 1000
+		enchantability = 70
+
+	#super_star tool and weapon stats
+	[tools.super_star]
+		#Durability (max uses)
+		# Default: 6000
+		# Range: 1 ~ 1000000
+		durability = 6000
+		#Mining speed
+		# Default: 14.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 14.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 5.0
+		#Enchantability, higher values give better enchantments
+		# Default: 70
+		# Range: 0 ~ 1000
+		enchantability = 70
+
+	#ender_dragon tool and weapon stats
+	[tools.ender_dragon]
+		#Durability (max uses)
+		# Default: 6000
+		# Range: 1 ~ 1000000
+		durability = 6000
+		#Mining speed
+		# Default: 14.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 14.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 5.0
+		#Enchantability, higher values give better enchantments
+		# Default: 70
+		# Range: 0 ~ 1000
+		enchantability = 70
+
+	#warden tool and weapon stats
+	[tools.warden]
+		#Durability (max uses)
+		# Default: 6000
+		# Range: 1 ~ 1000000
+		durability = 6000
+		#Mining speed
+		# Default: 14.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 14.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 5.0
+		#Enchantability, higher values give better enchantments
+		# Default: 70
+		# Range: 0 ~ 1000
+		enchantability = 70
+
+	#slayer tool and weapon stats
+	[tools.slayer]
+		#Durability (max uses)
+		# Default: 9001
+		# Range: 1 ~ 1000000
+		durability = 9001
+		#Mining speed
+		# Default: 20.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 20.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 7.0
+		#Enchantability, higher values give better enchantments
+		# Default: 100
+		# Range: 0 ~ 1000
+		enchantability = 100
+
+	#amethyst tool and weapon stats
+	[tools.amethyst]
+		#Durability (max uses)
+		# Default: 250
+		# Range: 1 ~ 1000000
+		durability = 250
+		#Mining speed
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 6.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 1.0
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#quartz tool and weapon stats
+	[tools.quartz]
+		#Durability (max uses)
+		# Default: 250
+		# Range: 1 ~ 1000000
+		durability = 250
+		#Mining speed
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 6.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 1.0
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#glowstone tool and weapon stats
+	[tools.glowstone]
+		#Durability (max uses)
+		# Default: 60
+		# Range: 1 ~ 1000000
+		durability = 60
+		#Mining speed
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 2.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 0.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 10
+		# Range: 0 ~ 1000
+		enchantability = 10
+
+	#honey tool and weapon stats
+	[tools.honey]
+		#Durability (max uses)
+		# Default: 60
+		# Range: 1 ~ 1000000
+		durability = 60
+		#Mining speed
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 2.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 0.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 10
+		# Range: 0 ~ 1000
+		enchantability = 10
+
+	#chicken tool and weapon stats
+	[tools.chicken]
+		#Durability (max uses)
+		# Default: 60
+		# Range: 1 ~ 1000000
+		durability = 60
+		#Mining speed
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 2.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 0.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 0.0
+		#Enchantability, higher values give better enchantments
+		# Default: 10
+		# Range: 0 ~ 1000
+		enchantability = 10
+
+	#slime tool and weapon stats
+	[tools.slime]
+		#Durability (max uses)
+		# Default: 100
+		# Range: 1 ~ 1000000
+		durability = 100
+		#Mining speed
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 3.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 0.5
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 0.5
+		#Enchantability, higher values give better enchantments
+		# Default: 15
+		# Range: 0 ~ 1000
+		enchantability = 15
+
+	#ardite tool and weapon stats
+	[tools.ardite]
+		#Durability (max uses)
+		# Default: 1800
+		# Range: 1 ~ 1000000
+		durability = 1800
+		#Mining speed
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 9.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 3.5
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 3.5
+		#Enchantability, higher values give better enchantments
+		# Default: 40
+		# Range: 0 ~ 1000
+		enchantability = 40
+
+	#cobalt tool and weapon stats
+	[tools.cobalt]
+		#Durability (max uses)
+		# Default: 1500
+		# Range: 1 ~ 1000000
+		durability = 1500
+		#Mining speed
+		# Default: 8.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 8.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 3.0
+		#Enchantability, higher values give better enchantments
+		# Default: 40
+		# Range: 0 ~ 1000
+		enchantability = 40
+
+	#knight_slime tool and weapon stats
+	[tools.knight_slime]
+		#Durability (max uses)
+		# Default: 1000
+		# Range: 1 ~ 1000000
+		durability = 1000
+		#Mining speed
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 7.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 2.5
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 2.5
+		#Enchantability, higher values give better enchantments
+		# Default: 30
+		# Range: 0 ~ 1000
+		enchantability = 30
+
+	#pig_iron tool and weapon stats
+	[tools.pig_iron]
+		#Durability (max uses)
+		# Default: 800
+		# Range: 1 ~ 1000000
+		durability = 800
+		#Mining speed
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 6.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 2.0
+		#Enchantability, higher values give better enchantments
+		# Default: 20
+		# Range: 0 ~ 1000
+		enchantability = 20
+
+	#manyullyn tool and weapon stats
+	[tools.manyullyn]
+		#Durability (max uses)
+		# Default: 4000
+		# Range: 1 ~ 1000000
+		durability = 4000
+		#Mining speed
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 12.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 4.5
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 4.5
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#frost tool and weapon stats
+	[tools.frost]
+		#Durability (max uses)
+		# Default: 2500
+		# Range: 1 ~ 1000000
+		durability = 2500
+		#Mining speed
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 9.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 3.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 3.0
+		#Enchantability, higher values give better enchantments
+		# Default: 50
+		# Range: 0 ~ 1000
+		enchantability = 50
+
+	#frost_lava tool and weapon stats
+	[tools.frost_lava]
+		#Durability (max uses)
+		# Default: 4500
+		# Range: 1 ~ 1000000
+		durability = 4500
+		#Mining speed
+		# Default: 12.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 12.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 5.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 5.0
+		#Enchantability, higher values give better enchantments
+		# Default: 60
+		# Range: 0 ~ 1000
+		enchantability = 60
+
+	#enhanced_chainmail tool and weapon stats
+	[tools.enhanced_chainmail]
+		#Durability (max uses)
+		# Default: 400
+		# Range: 1 ~ 1000000
+		durability = 400
+		#Mining speed
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 6.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 1.5
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 1.5
+		#Enchantability, higher values give better enchantments
+		# Default: 15
+		# Range: 0 ~ 1000
+		enchantability = 15
+
+	#enhanced_golden tool and weapon stats
+	[tools.enhanced_golden]
+		#Durability (max uses)
+		# Default: 200
+		# Range: 1 ~ 1000000
+		durability = 200
+		#Mining speed
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 10.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 1.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 1.0
+		#Enchantability, higher values give better enchantments
+		# Default: 40
+		# Range: 0 ~ 1000
+		enchantability = 40
+
+	#enhanced_copper tool and weapon stats
+	[tools.enhanced_copper]
+		#Durability (max uses)
+		# Default: 350
+		# Range: 1 ~ 1000000
+		durability = 350
+		#Mining speed
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 6.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 1.5
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 1.5
+		#Enchantability, higher values give better enchantments
+		# Default: 20
+		# Range: 0 ~ 1000
+		enchantability = 20
+
+	#enhanced_iron tool and weapon stats
+	[tools.enhanced_iron]
+		#Durability (max uses)
+		# Default: 500
+		# Range: 1 ~ 1000000
+		durability = 500
+		#Mining speed
+		# Default: 7.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 7.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 2.0
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 2.0
+		#Enchantability, higher values give better enchantments
+		# Default: 20
+		# Range: 0 ~ 1000
+		enchantability = 20
+
+	#enhanced_diamond tool and weapon stats
+	[tools.enhanced_diamond]
+		#Durability (max uses)
+		# Default: 2000
+		# Range: 1 ~ 1000000
+		durability = 2000
+		#Mining speed
+		# Default: 9.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 9.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 3.5
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 3.5
+		#Enchantability, higher values give better enchantments
+		# Default: 15
+		# Range: 0 ~ 1000
+		enchantability = 15
+
+	#enhanced_netherite tool and weapon stats
+	[tools.enhanced_netherite]
+		#Durability (max uses)
+		# Default: 3500
+		# Range: 1 ~ 1000000
+		durability = 3500
+		#Mining speed
+		# Default: 10.0
+		# Range: 0.0 ~ 1000.0
+		miningSpeed = 10.0
+		#Attack damage bonus, added to each tool type's own base damage
+		# Default: 4.5
+		# Range: 0.0 ~ 1000.0
+		attackDamage = 4.5
+		#Enchantability, higher values give better enchantments
+		# Default: 25
+		# Range: 0 ~ 1000
+		enchantability = 25

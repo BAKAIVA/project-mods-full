@@ -1,0 +1,180 @@
+#All machines, one value per tier: basic, red_dwarf, yellow_star, blue_giant, neutron_star, singularity
+[tiers]
+	#Processing slots that run in parallel (like Mekanism factories), 1..6
+	lanes = [1, 2, 3, 4, 5, 6]
+	#Items one slot processes per run (one run = one recipe time). Output per input is always the recipe's - this only adds speed
+	perRun = [1, 2, 3, 4, 6, 8]
+	#Run time in percent of the recipe time (100 = like a furnace for smelting)
+	timePercent = [100, 80, 65, 50, 40, 30]
+	#Energy buffer of a Basic machine in FE; every tier above holds four times as much
+	# Default: 50000
+	# Range: 1000 ~ 2097151
+	capacity = 50000
+
+#FE per processed item at the recipe's normal time (longer recipes cost more)
+[energy]
+	# Default: 800
+	# Range: > 0
+	smelting = 800
+	# Default: 1200
+	# Range: > 0
+	crushing = 1200
+	# Default: 1000
+	# Range: > 0
+	pressing = 1000
+	# Default: 1600
+	# Range: > 0
+	alloying = 1600
+	# Default: 400
+	# Range: > 0
+	sawing = 400
+	# Default: 2000
+	# Range: > 0
+	enchanting = 2000
+	# Default: 800
+	# Range: > 0
+	recycling = 800
+
+#Upgrades (four slots per machine)
+[upgrades]
+	#Each Pulsar Overclock multiplies the run time by this
+	# Default: 0.75
+	# Range: 0.05 ~ 1.0
+	speedTime = 0.75
+	#Each Pulsar Overclock multiplies the energy per item by this
+	# Default: 1.25
+	# Range: 1.0 ~ 100.0
+	speedEnergy = 1.25
+	#Each Dyson Capacitor multiplies the energy per item by this
+	# Default: 0.8
+	# Range: 0.05 ~ 1.0
+	energyFactor = 0.8
+	#Dyson Capacitors never bring the energy below this share
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	minEnergyFactor = 0.2
+	#Each Nebula Compressor adds this share of the tier's items per run (0.5 = +50 %); never more output per input
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	stackShare = 0.5
+	#Upgrades of one kind that count at most
+	# Default: 8
+	# Range: 1 ~ 32
+	maxPerKind = 8
+
+#Recipes
+[recipes]
+	#Multiplier for the small bonus chances of the crushing recipes (0 = never a second dust)
+	# Default: 1.0
+	# Range: 0.0 ~ 4.0
+	crushingBonusFactor = 1.0
+	#Planks from a log compared to the crafting table (1.5 = 6 instead of 4)
+	# Default: 1.5
+	# Range: 1.0 ~ 4.0
+	sawingPlanksFactor = 1.5
+	#Smelting uses the blast furnace time where a blasting recipe exists for the same item
+	smeltingBlastTime = true
+	#If a result is a tag (c:dusts/iron), the item of the first mod in this list wins
+	preferredMods = ["minecraft", "alltheores", "mekanism", "thermal", "immersiveengineering", "create", "enderio", "modern_industrialization", "oritech"]
+	#Recipe ids that the machines ignore, e.g. "scc_machinery:crushing/bone" or "minecraft:*"
+	blacklist = []
+	#Offer the machine recipes to the SCC recipe analysis (autocrafting)
+	exportRecipes = true
+
+#Phase 2 machines: Cobble, Fluid Pump, Condensing Calculator, Star Collector, Combustion Calculator
+[resources]
+	#Tank of a Basic Fluid Pump / Condensing / Combustion Calculator in buckets; every tier above doubles it
+	# Default: 16
+	# Range: 1 ~ 1000000
+	tankBuckets = 16
+	#Generators: Dyson Capacitors raise the energy per fuel (Combustion) or the output (Star Collector) at most by this factor
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	generatorMaxBonus = 2.0
+	#Cobble Calculator: blocks per second per tier (Pulsar Overclocks and Nebula Compressors add to it)
+	cobblePerSecond = [1, 2, 4, 8, 16, 32]
+	#Cobble Calculator: FE per cobblestone
+	# Default: 10
+	# Range: > 0
+	cobbleEnergy = 10
+	#Cobble Calculator: FE per stone, cobbled deepslate or basalt
+	# Default: 20
+	# Range: > 0
+	cobbleEnergyRefined = 20
+	#Fluid Pump Calculator: horizontal reach in blocks per tier
+	pumpRadius = [4, 6, 8, 12, 16, 24]
+	#Fluid Pump Calculator: how far down it reaches per tier
+	pumpDepth = [16, 32, 48, 64, 96, 128]
+	#Fluid Pump Calculator: source blocks (buckets) per cycle per tier
+	pumpPerCycle = [1, 1, 1, 2, 2, 3]
+	#Fluid Pump Calculator: ticks per cycle at Basic (the tier time and Pulsar Overclocks shorten it)
+	# Default: 20
+	# Range: 1 ~ 1200
+	pumpInterval = 20
+	#Fluid Pump Calculator: FE per bucket
+	# Default: 100
+	# Range: > 0
+	pumpEnergy = 100
+	#Water with at least two neighbouring sources (like vanilla) is pumped without removing it
+	infiniteWater = true
+	#Fluid Pump Calculator: fluid blocks one scan looks at, at most
+	# Default: 4096
+	# Range: 64 ~ 1000000
+	pumpScanLimit = 4096
+	#Condensing Calculator: collection radius in blocks per tier
+	condensingRadius = [4, 6, 8, 12, 16, 24]
+	#Condensing Calculator: ticks between two sweeps (Pulsar Overclocks shorten it)
+	# Default: 10
+	# Range: 1 ~ 1200
+	condensingInterval = 10
+	#Condensing Calculator: FE per experience point
+	# Default: 4
+	# Range: > 0
+	condensingEnergy = 4
+	#Star Collector: FE per tick at full daylight with open sky, per tier
+	starRate = [8, 24, 64, 160, 400, 1000]
+	#Star Collector: share of the output at night (starlight)
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	starNight = 0.25
+	#Star Collector: each Pulsar Overclock adds this to the night share
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	starNightUpgrade = 0.05
+	#Star Collector: the night share never goes above this
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	starNightMax = 0.6
+	#Combustion Calculator: FE per tick while burning, per tier (Pulsar Overclocks burn faster)
+	combustionRate = [40, 80, 160, 320, 640, 1280]
+	#Combustion Calculator: FE per furnace burn tick of an item fuel (coal = 1600 ticks)
+	# Default: 10
+	# Range: 1 ~ 10000
+	fePerBurnTick = 10
+	#Combustion Calculator: burnable fluids as "fluid=FE per mB" or "#fluid_tag=FE per mB" (first match wins)
+	fluidFuels = ["minecraft:lava=100", "#c:lava=100", "#c:refined_fuel=300", "#c:gasoline=250", "#c:diesel=200", "#c:kerosene=220", "#c:lpg=220", "#c:fuel=200", "#c:biodiesel=150", "#c:biofuel=150", "#c:ethanol=120", "#c:crude_oil=50", "#c:oil=50", "#c:plantoil=40", "#c:tree_oil=40", "#c:creosote=20"]
+
+#Phase 3 machines: Enchanting, Recycling, Charging Calculator
+[comfort]
+	#Enchanting Calculator: experience it holds at Basic, in points (20 mB liquid XP each); every tier above doubles it
+	# Default: 2000
+	# Range: 100 ~ 100000000
+	enchantingXpCapacity = 2000
+	#Enchanting Calculator: points per anvil cost = the points from level 0 to the anvil's level cost, times this
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	enchantingXpFactor = 1.0
+	#Enchanting Calculator: levels the 'Deposit levels' button takes per click (shift-click: all that fit)
+	# Default: 5
+	# Range: 1 ~ 100
+	enchantingDepositLevels = 5
+	#Recycling Calculator: share of the cheapest recipe's metals/gems you get back from a broken item (no durability left)
+	# Default: 0.25
+	# Range: 0.0 ~ 0.5
+	recyclingMin = 0.25
+	#Recycling Calculator: share you get back from an undamaged item (never above 0.5)
+	# Default: 0.5
+	# Range: 0.0 ~ 0.5
+	recyclingMax = 0.5
+	#Charging Calculator: FE per tick per slot, per tier (Pulsar Overclocks charge faster)
+	chargingRate = [250, 1000, 4000, 16000, 64000, 256000]

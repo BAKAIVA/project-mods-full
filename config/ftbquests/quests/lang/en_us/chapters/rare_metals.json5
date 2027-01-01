@@ -1,0 +1,52 @@
+{
+  "quest.79745FF62C922221.title": "&6Rare Metals",
+  "quest.79745FF62C922221.quest_desc": [
+    "The final ritual needs a &dPiglich Heart&r and &d3 Unobtainium-Vibranium Alloy Ingots&r.",
+    "",
+    "Mining order: Netherite tool, then Allthemodium, then Vibranium."
+  ],
+  "quest.7E2D7C3AD9E34900.title": "Netherite Ingot",
+  "quest.7E2D7C3AD9E34900.quest_desc": [
+    "&e💡&r Ancient debris, in the Nether."
+  ],
+  "quest.6F5A4B3CF0E84449.title": "Allthemodium Ingot",
+  "quest.6F5A4B3CF0E84449.quest_desc": [
+    "&e💡&r Deep Dark, deep underground. Needs a netherite-level tool."
+  ],
+  "quest.78CAE906CDED4607.title": "Allthemodium Smithing Template",
+  "quest.78CAE906CDED4607.quest_desc": [
+    "&e💡&r Check JEI for its recipe."
+  ],
+  "quest.4485CFC98A20CFB8.title": "Allthemodium Pickaxe",
+  "quest.4485CFC98A20CFB8.quest_desc": [
+    "&e💡&r Smithing Table upgrade. Mines Vibranium."
+  ],
+  "quest.18DCCB35EDD067C1.title": "Teleport Pad",
+  "quest.18DCCB35EDD067C1.quest_desc": [
+    "&e💡&r Sneak + right click it with empty hands. Place it in the Nether to reach The Other."
+  ],
+  "quest.62616D1127519314.title": "Piglich Heart",
+  "quest.62616D1127519314.quest_desc": [
+    "&e💡&r Kill a Piglich in The Other (piglin villages). Bring good gear!"
+  ],
+  "quest.393760EEA0B8EE44.title": "Vibranium Ingot",
+  "quest.393760EEA0B8EE44.quest_desc": [
+    "&e💡&r Nether, upper levels."
+  ],
+  "quest.0577DF1DE0026917.title": "Vibranium Smithing Template",
+  "quest.0577DF1DE0026917.quest_desc": [
+    "&e💡&r Check JEI for its recipe."
+  ],
+  "quest.132A67963E5B6A20.title": "Vibranium Pickaxe",
+  "quest.132A67963E5B6A20.quest_desc": [
+    "&e💡&r Mines Unobtainium."
+  ],
+  "quest.7B173171DF88822E.title": "Unobtainium Ingot",
+  "quest.7B173171DF88822E.quest_desc": [
+    "&e💡&r End Highlands."
+  ],
+  "quest.6D6858AF2FA6E949.title": "Unobtainium - Vibranium Alloy Ingot",
+  "quest.6D6858AF2FA6E949.quest_desc": [
+    "&e💡&r Powah Energizing Orb: 1 Unobtainium + 1 Vibranium ingot. Needs 10M FE each."
+  ]
+}

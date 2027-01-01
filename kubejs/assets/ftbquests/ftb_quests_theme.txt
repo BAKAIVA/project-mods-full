@@ -1,0 +1,2 @@
+[*]
+dependency_line_thickness: 0.17

@@ -1,0 +1,107 @@
+{
+  "quest.75750720A280116B.title": "&6The Hephaestus Forge",
+  "quest.75750720A280116B.quest_desc": [
+    "Only a &cTier 5 Hephaestus Forge&r can reunite the Fragments.",
+    "",
+    "Build it, raise it from tier 1 to 5, fill its essences and place the three enhancers."
+  ],
+  "quest.4CA96435879E0CDB.title": "Mundabitur Dust",
+  "quest.4CA96435879E0CDB.quest_desc": [],
+  "quest.7E4D4F7A3D5A4D23.title": "Hephaestus Forge",
+  "quest.7E4D4F7A3D5A4D23.quest_desc": [
+    "&e💡&r Build the pedestal structure around a Smithing Table and use Mundabitur Dust on it. See the Forbiddenomicon."
+  ],
+  "quest.04D2B394FBAECCB0.title": "Edelwood Planks",
+  "quest.04D2B394FBAECCB0.quest_desc": [],
+  "quest.37606EFAB0491620.title": "Arcane Crystal",
+  "quest.37606EFAB0491620.quest_desc": [],
+  "quest.2A203B51C56BA0B7.title": "Spawner Scrap",
+  "quest.2A203B51C56BA0B7.quest_desc": [
+    "&e💡&r Break mob spawners."
+  ],
+  "quest.37991B7E44B88A65.title": "&cForge Tier 2",
+  "quest.37991B7E44B88A65.quest_desc": [
+    "Perform the Tier 2 upgrade ritual.",
+    "",
+    "Ritual: the first item goes in the center of the forge, the others on the pedestals.",
+    "Essences: 500 Aureal, 6000 Blood, 10 Ectoplasm.",
+    "",
+    "Check this quest when your forge is upgraded."
+  ],
+  "quest.1F72B1D7516930F9.title": "Chiseled Polished Darkstone",
+  "quest.1F72B1D7516930F9.quest_desc": [],
+  "quest.2F2550DA8E9F6B2A.title": "Arcane Crystal",
+  "quest.2F2550DA8E9F6B2A.quest_desc": [],
+  "quest.7CE2FE2F68E958CA.title": "Deorum Ingot",
+  "quest.7CE2FE2F68E958CA.quest_desc": [],
+  "quest.10A1D0B96AE85CC3.title": "&cForge Tier 3",
+  "quest.10A1D0B96AE85CC3.quest_desc": [
+    "Perform the Tier 3 upgrade ritual.",
+    "",
+    "Ritual: the first item goes in the center of the forge, the others on the pedestals.",
+    "Essences: 1000 Aureal, 9000 Blood, 50 Ectoplasm.",
+    "",
+    "Check this quest when your forge is upgraded."
+  ],
+  "quest.12587C7992246466.title": "Chiseled Polished Darkstone",
+  "quest.12587C7992246466.quest_desc": [],
+  "quest.7ECA6A58DD2434EC.title": "Stellarite Piece",
+  "quest.7ECA6A58DD2434EC.quest_desc": [],
+  "quest.5CF7EFB1DFE1557E.title": "Rune",
+  "quest.5CF7EFB1DFE1557E.quest_desc": [],
+  "quest.70DD033369E3E417.title": "&cForge Tier 4",
+  "quest.70DD033369E3E417.quest_desc": [
+    "Perform the Tier 4 upgrade ritual.",
+    "",
+    "Ritual: the first item goes in the center of the forge, the others on the pedestals.",
+    "Essences: 2000 Aureal, 12000 Blood, 100 Ectoplasm.",
+    "",
+    "Check this quest when your forge is upgraded."
+  ],
+  "quest.1361D9E5D92593B5.title": "Stellarite Block",
+  "quest.1361D9E5D92593B5.quest_desc": [],
+  "quest.00C2A23220F0B3AA.title": "Dark Nether Star",
+  "quest.00C2A23220F0B3AA.quest_desc": [
+    "&e💡&r Needs Stygian Steel from the Clibano."
+  ],
+  "quest.2E84DCB3DDF680A2.title": "Dragon Scale",
+  "quest.2E84DCB3DDF680A2.quest_desc": [
+    "&e💡&r Dropped by the Ender Dragon."
+  ],
+  "quest.6FE0816BB49A4ED8.title": "&cForge Tier 5",
+  "quest.6FE0816BB49A4ED8.quest_desc": [
+    "Perform the Tier 5 upgrade ritual.",
+    "",
+    "Ritual: the first item goes in the center of the forge, the others on the pedestals.",
+    "Essences: 5000 Aureal, 20000 Blood, 500 Ectoplasm.",
+    "Also 4 Sculk Catalysts.",
+    "",
+    "Check this quest when your forge is upgraded."
+  ],
+  "quest.72371043F2CD0B19.title": "Elementarium",
+  "quest.72371043F2CD0B19.quest_desc": [
+    "&e💡&r Chest loot: jungle temples, desert pyramids, ocean ruins and more. Check JEI."
+  ],
+  "quest.30EED7741B61C21A.title": "Divine Pact",
+  "quest.30EED7741B61C21A.quest_desc": [
+    "&e💡&r Gold blocks, 2 Nether Stars, 2 Totems and an Enchanted Golden Apple."
+  ],
+  "quest.186BBFA5D3C2FBD0.title": "Maledictus Pact",
+  "quest.186BBFA5D3C2FBD0.quest_desc": [
+    "&e💡&r Bastion treasure chests."
+  ],
+  "quest.274AD8DFACD4F985.title": "No Limits Core",
+  "quest.274AD8DFACD4F985.quest_desc": [
+    "&dRitual (Tier 5):",
+    "Center: Piglich Heart",
+    "Pedestals: 5 Fragments + 3 Unobtainium-Vibranium Alloy Ingots",
+    "Enhancers: Elementarium, Divine Pact, Maledictus Pact",
+    "Essences: 6300 Aureal, 20000 Blood, 500 Ectoplasm, 3420 Experience"
+  ],
+  "quest.57F9952AE84BA4B9.title": "&6&lNo Limits",
+  "quest.57F9952AE84BA4B9.quest_desc": [
+    "You reunited the five powers. There are no limits left.",
+    "",
+    "The &eCreative Items&r chapter is now open: every one is crafted with the Core in the center."
+  ]
+}

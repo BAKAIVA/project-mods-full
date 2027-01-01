@@ -1,0 +1,14 @@
+{
+  "name": "Hydra Heart",
+  "type": "mysticalagriculture:resource",
+  "tier": "mysticalagriculture:5",
+  "ingredient": {
+    "item": "iceandfire:hydra_heart"
+  },
+  "color": "2e8b57",
+  "recipes": {
+    "crafting": false,
+    "infusion": false,
+    "reprocessor": true
+  }
+}

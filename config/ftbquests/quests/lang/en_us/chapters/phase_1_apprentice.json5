@@ -1,0 +1,38 @@
+{
+  "quest.6A08973DB90975BA.title": "&6Phase 1: Apprentice",
+  "quest.6A08973DB90975BA.quest_desc": [
+    "Goal: craft the &dApprentice Seal&r.",
+    "",
+    "No previous component needed.",
+    "",
+    "Crafting it unlocks the next phase. The machines on the right are what it opens up."
+  ],
+  "quest.138C4E6FBE236CDD.title": "Amethyst Shard",
+  "quest.138C4E6FBE236CDD.quest_desc": [
+    "&e💡&r Found in amethyst geodes."
+  ],
+  "quest.414EEC39B9DA6EB8.title": "Lapis Lazuli",
+  "quest.414EEC39B9DA6EB8.quest_desc": [
+    "&e💡&r Mine deep, around Y 0."
+  ],
+  "quest.5DE7FD9E4E2EEC57.title": "Gold Ingot",
+  "quest.5DE7FD9E4E2EEC57.quest_desc": [
+    "&e💡&r Smelt gold ore."
+  ],
+  "quest.6F9DF27317489565.title": "Apprentice Seal",
+  "quest.6F9DF27317489565.quest_desc": [
+    "&e💡&r The recipe makes 2. Keep some: many machines need it."
+  ],
+  "quest.39CC3C1EF0CF8E8F.title": "Casting Altar",
+  "quest.39CC3C1EF0CF8E8F.quest_desc": [
+    "&e💡&r Roots Classic - needs the Apprentice Seal."
+  ],
+  "quest.5D7E160DBBD4542F.title": "Imbuer",
+  "quest.5D7E160DBBD4542F.quest_desc": [
+    "&e💡&r Roots Classic - needs the Apprentice Seal."
+  ],
+  "quest.73A0AF88D1F5408F.title": "Iron Cap",
+  "quest.73A0AF88D1F5408F.quest_desc": [
+    "&e💡&r Thaumaturge - needs the Apprentice Seal."
+  ]
+}

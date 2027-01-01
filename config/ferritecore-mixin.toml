@@ -10,3 +10,13 @@ dataComponentPatch = true
 replaceNeighborLookup = true
 #Do not store the properties of a state explicitly and read themfrom the replace neighbor table instead. Requires replaceNeighborLookup to be enabled
 replacePropertyMap = true
+#Do not allocate goal and brain storage for mobs until it is first used
+entityAiDedup = true
+#Share the predicate instances used in multipart models between blocks with the same properties
+cacheMultipartPredicates = true
+#Share one string instance per identifier (resource location) namespace
+namespaceDeduplication = true
+#Keep the vanilla multi-threaded access detector of chunk data, but store its state in one flag instead of two lock objects
+compactThreadingDetector = true
+#Share empty attribute modifier storage between entity attribute instances until a modifier is added
+entityAttributeDedup = true

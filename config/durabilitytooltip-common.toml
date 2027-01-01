@@ -1,33 +1,83 @@
-[Client]
-    # What should be the style of the tooltip? 'numbers' means 'Durability: 30 / 100', 'text' means 'Durability: pristine/slight damaged/nearly broken', 'bar' means 'Durability: [███▒▒▒▒▒▒▒]'
-    # Allowed values: BAR, NUMBERS, TEXT - Default: NUMBERS
-    tooltipStyle = "NUMBERS"
+# Config of Durability Tooltip (durabilitytooltip).
+# Only used by the game on this computer; servers don't see it.
+# Edit it in game with the Mod configs button in the pause menu, or the Config button in the mod list.
 
-    # Should the tooltip include the 'Durability:' hint?
-    # Allowed values: true, false - Default: true
-    showTooltipHint = true
+# How the durability in the tooltip looks
+[appearance]
+    # How the durability is written.
+    # Options: numbers, bar, bar_and_numbers, text
+    # Default: numbers
+    style = "numbers"
 
-    # What colors should be used for the reactive part (numbers/text/bar characters) of the tooltip? 'base' means use the base color, 'gold' means always gold, 'varying' means green/orange/red depending on remaining durability.
-    # Allowed values: BASE, GOLD, VARYING - Default: VARYING
-    tooltipColorStyle = "VARYING"
+    # How many characters long the bar is.
+    # Range: 5 to 20
+    # Default: 10
+    barLength = 10
 
-    # What should be the base text color of the tooltip?
-    # Allowed values: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE, GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE, OBFUSCATED, BOLD, STRIKETHROUGH, UNDERLINE, ITALIC, RESET - Default: GRAY
-    baseTooltipColor = "GRAY"
+    # Whether the line starts with "Durability:".
+    # Default: true
+    showLabel = true
 
-    # Should the durability tooltip only be shown on vanilla tools?
-    # Allowed values: true, false - Default: false
-    onlyVanillaTools = false
+    # Leaves an empty line between the durability and the rest of the tooltip.
+    # Default: false
+    emptyLine = false
 
-    # Should the durability tooltip be shown when a tool is not damaged?
-    # Allowed values: true, false - Default: true
+    # With advanced tooltips on (F3 + H), the game adds its own durability line. Turn this on to show the line of this mod there instead.
+    # Default: false
+    replaceAdvancedLine = false
+
+# The colors of the durability in the tooltip
+[colors]
+    # What decides the color of the numbers, bar or text.
+    # Options: by_durability, fixed_color, text_color
+    # Default: by_durability
+    valueColor = "by_durability"
+
+    # The color of the label and the rest of the line.
+    # Format: #RRGGBB
+    # Default: #AAAAAA
+    textColor = "#AAAAAA"
+
+    # The color of the numbers, bar or text.
+    # Format: #RRGGBB
+    # Default: #FFAA00
+    fixedColor = "#FFAA00"
+
+    # The color while an item is in good shape.
+    # Format: #RRGGBB
+    # Default: #55FF55
+    goodColor = "#55FF55"
+
+    # The color while an item is worn.
+    # Format: #RRGGBB
+    # Default: #FFAA00
+    wornColor = "#FFAA00"
+
+    # The color while an item is almost broken.
+    # Format: #RRGGBB
+    # Default: #FF5555
+    almostBrokenColor = "#FF5555"
+
+    # An item with more durability left than this counts as good, one with less as almost broken. The text style uses the same limits.
+    # Format: {min = 1, max = 5}, both between 0 and 100
+    # Default: 10..40
+    wornBetween = { min = 10, max = 40 }
+
+# Which items show their durability
+[items]
+    # Whether to skip all items from mods.
+    # Default: false
+    onlyVanillaItems = false
+
+    # Whether undamaged items show their durability.
+    # Default: true
     showWhenFull = true
 
-    # Should the durability tooltip be shown when a tool is broken, i.e. 0 durability? Only relevant for mods that allow items to have 0 durability.
-    # Allowed values: true, false - Default: true
+    # Whether broken items show their durability. Only some mods have items that stay when they break.
+    # Default: true
     showWhenBroken = true
 
-    # Which mods should be blacklisted? Items from blacklisted mods won't show the durability tooltip.
-    # Allowed length: 0 ~ 100 - Default: 'tconstruct,supplementaries'
-    blackListedMods = "tconstruct,supplementaries"
-
+    # Which items show their durability. Takes single items, tags and whole mods.
+    # Entries: ids (minecraft:stone), tags (#c:ores) and mod ids (@create). Start with "!" to refuse these entries instead of allowing them
+    # Default: !, @tconstruct, @supplementaries
+    items = ["!", "@tconstruct", "@supplementaries"]

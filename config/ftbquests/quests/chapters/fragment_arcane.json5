@@ -1,0 +1,748 @@
+{
+  id: "01805F375ECBA243",
+  group: "0EE7CECC811EDFB1",
+  order_index: 2,
+  icon: {
+    id: "kubejs:fragmento_arcano",
+    count: 1,
+  },
+  filename: "fragment_arcane",
+  default_quest_shape: "",
+  default_hide_dependency_lines: false,
+  progression_mode: "flexible",
+  quests: [
+    {
+      icon: {
+        id: "kubejs:fragmento_arcano",
+        count: 1,
+      },
+      x: 0.0,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "47B21FB72AC247A9",
+        "5DD2EB709A0996F4",
+      ],
+      size: 2.0,
+      id: "6FD7C20AB8E7A635",
+      tasks: [
+        {
+          id: "6EAB56B80A244AE3",
+          type: "checkmark",
+        },
+      ],
+      rewards: [
+        {
+          id: "78CB38A0C8DCACDD",
+          type: "xp",
+          xp: 5,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 2.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "792B82FC64C38467",
+      tasks: [
+        {
+          id: "12C6BAFD87316201",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:affinity_essence",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "2CDC13BC4DF32C7D",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "0ADC4F5E6F75582A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 2.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "52995AC38A4A89BA",
+      tasks: [
+        {
+          id: "46EAD94BE535FBA3",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:air_sled",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "34C178DC1647D214",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5EDB88949D26CD68",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 2.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "725C5C7EF2EF24BB",
+      tasks: [
+        {
+          id: "16CD7D061A8188DB",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:arcane_spell_book",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "586AA2867D38C0BF",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4DAC39B4F0D6F1DA",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 2.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "450C82C776F49714",
+      tasks: [
+        {
+          id: "60B8130B19566F73",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:earth_armor",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "1AD85F85954998F5",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "370A4D58AE170D80",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 2.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "69BB639EC1636148",
+      tasks: [
+        {
+          id: "464D7BB61A5CD6C6",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:ender_boots",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "46C2D62C28F7BC0D",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "478C8A1D02F488F2",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 3.75,
+      y: 2.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "0F28C633FC4D6AF1",
+      tasks: [
+        {
+          id: "64EF6B2E52580EDD",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:fire_antennae",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2A814A74EB3327F2",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2B5032A234717E36",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 3.5,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "6EE4512149457633",
+      tasks: [
+        {
+          id: "715F84F6BF140202",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:life_ward",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4183326C53A00B0A",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "1F108C75F40C75C5",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 3.5,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "730243D725C6C362",
+      tasks: [
+        {
+          id: "021E9DFA9FC78A05",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:lightning_charm",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4BB9AA575ADF7642",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "378782AA8103EB85",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 3.5,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "704B35F5DAE6E362",
+      tasks: [
+        {
+          id: "5B00D77BA22954FC",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:nature_scythe",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "0D4B3A5BE6E12B1D",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "261A534070B1F3B5",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 3.5,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "4D676FEA6804D6BF",
+      tasks: [
+        {
+          id: "42A343B9E926992D",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:purified_vinteum_dust",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "2F834EE4D9EFE4AA",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "47DD8857207F93A0",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 3.5,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "6675DD086051F1F8",
+      tasks: [
+        {
+          id: "2AB1A4F00823F468",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:water_orbs",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5AE7C7AE0F7E8CD8",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "44A6BEF778672816",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 3.75,
+      y: 3.5,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "4F945DD5E276EB5C",
+      tasks: [
+        {
+          id: "4DB1B06321AFBF5F",
+          type: "item",
+          item: {
+            id: "arsmagicalegacy:winters_grasp",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4D984CAC5D650F40",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "58015B9522C12FE3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 5.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "15CF95F4F3B9813F",
+      tasks: [
+        {
+          id: "67E1C00E1F448949",
+          type: "item",
+          item: {
+            id: "occultism:dimensional_matrix",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "4F5B8C9E85631605",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "51957FBFBB5A5F2E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 5.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "541E0000C3F1C01E",
+      tasks: [
+        {
+          id: "2D6CA310885DC545",
+          type: "item",
+          item: {
+            id: "occultism:iesnium_block",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "07EC2BA97192BC5E",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "4546119277013E87",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -0.75,
+      y: 5.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "48A4DDBB220C0550",
+      tasks: [
+        {
+          id: "2B5C19CAE86BC8DF",
+          type: "item",
+          item: {
+            id: "occultism:marid_essence",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "329978911D51C952",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "5377AD23301D7E17",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.75,
+      y: 5.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "2AB46574E0742215",
+      tasks: [
+        {
+          id: "7436309C418CD3BF",
+          type: "item",
+          item: {
+            id: "occultism:soul_gem",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "2FE41AABB860E07C",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7CAB5298C525B65A",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 2.25,
+      y: 5.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "7EB81F090DB26E4D",
+      tasks: [
+        {
+          id: "287602785D0A494E",
+          type: "item",
+          item: {
+            id: "thaumaturge:eldritch_eye",
+            count: 1,
+          },
+          count: 8,
+        },
+      ],
+      rewards: [
+        {
+          id: "3CF6750EF523CE9F",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "7846EA8629FA509F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 3.75,
+      y: 5.0,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "79F12C8E71E75544",
+      tasks: [
+        {
+          id: "364FEB3D20441D82",
+          type: "item",
+          item: {
+            id: "thaumaturge:ingot_void",
+            count: 1,
+          },
+          count: 18,
+        },
+      ],
+      rewards: [
+        {
+          id: "2B3D75995851E48A",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "6B3E6BEEF24A9871",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -3.75,
+      y: 6.5,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "44197C12E744D55F",
+      tasks: [
+        {
+          id: "4B098D578631A287",
+          type: "item",
+          item: {
+            id: "thaumaturge:node_stabilizer_advanced",
+            count: 1,
+          },
+          count: 4,
+        },
+      ],
+      rewards: [
+        {
+          id: "1584DE52FFBDCFFB",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "2D803E6E90ED0C4C",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: -2.25,
+      y: 6.5,
+      dependencies: [
+        "6FD7C20AB8E7A635",
+      ],
+      size: 1.0,
+      id: "7A6335822A45B96C",
+      tasks: [
+        {
+          id: "00A859C6B3757D65",
+          type: "item",
+          item: {
+            id: "thaumaturge:primal_charm",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "27785CBCDCC2FBE0",
+          type: "xp",
+          xp: 10,
+        },
+        {
+          id: "42683356FA65C2D3",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 8.8,
+      shape: "pentagon",
+      dependencies: [
+        "792B82FC64C38467",
+        "52995AC38A4A89BA",
+        "725C5C7EF2EF24BB",
+        "450C82C776F49714",
+        "69BB639EC1636148",
+        "0F28C633FC4D6AF1",
+        "6EE4512149457633",
+        "730243D725C6C362",
+        "704B35F5DAE6E362",
+        "4D676FEA6804D6BF",
+        "6675DD086051F1F8",
+        "4F945DD5E276EB5C",
+        "15CF95F4F3B9813F",
+        "541E0000C3F1C01E",
+        "48A4DDBB220C0550",
+        "2AB46574E0742215",
+        "7EB81F090DB26E4D",
+        "79F12C8E71E75544",
+        "44197C12E744D55F",
+        "7A6335822A45B96C",
+      ],
+      size: 2.0,
+      id: "35478CCCE41F29C4",
+      tasks: [
+        {
+          id: "6FF2CC6CDD21379A",
+          type: "item",
+          item: {
+            id: "kubejs:fragmento_arcano",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "03AFFABB496B55DC",
+          type: "xp",
+          xp: 200,
+        },
+        {
+          id: "545CE005E0118DEC",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 7952668545040925246,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+  ],
+  images: [
+  ],
+}

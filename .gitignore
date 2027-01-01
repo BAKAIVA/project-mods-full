@@ -13,3 +13,13 @@ servers.dat
 usercache.json
 minecraftinstance.json
 *.log
+.cache/
+local/
+*.bak
+*.bak.*
+*.7z
+user-prefs.json
+command_history.txt
+servers.dat_old
+kubejs/config/web_server.json
+config/resourceful-config-web.json

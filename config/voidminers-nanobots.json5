@@ -1,0 +1,132 @@
+{
+  "SPIRE_TIERS": {
+    "rubetine": {
+      "radius": 32,
+      "energyCapacity": 1000000,
+      "maxEffectLevel": 1
+    },
+    "aurantium": {
+      "radius": 42,
+      "energyCapacity": 2000000,
+      "maxEffectLevel": 1
+    },
+    "citrinetine": {
+      "radius": 52,
+      "energyCapacity": 4000000,
+      "maxEffectLevel": 2
+    },
+    "verdium": {
+      "radius": 62,
+      "energyCapacity": 8000000,
+      "maxEffectLevel": 2
+    },
+    "azurine": {
+      "radius": 72,
+      "energyCapacity": 16000000,
+      "maxEffectLevel": 3
+    },
+    "caerium": {
+      "radius": 82,
+      "energyCapacity": 32000000,
+      "maxEffectLevel": 3
+    },
+    "amethystine": {
+      "radius": 92,
+      "energyCapacity": 64000000,
+      "maxEffectLevel": 4
+    },
+    "rosarium": {
+      "radius": 102,
+      "energyCapacity": 128000000,
+      "maxEffectLevel": 5
+    },
+    "ultimate": {
+      "radius": 112,
+      "energyCapacity": 256000000,
+      "maxEffectLevel": 5
+    }
+  },
+  "TETHER_TIERS": {
+    "rubetine": {
+      "radius": 0,
+      "energyCapacity": 500000,
+      "maxEffectLevel": 1
+    },
+    "aurantium": {
+      "radius": 0,
+      "energyCapacity": 1000000,
+      "maxEffectLevel": 1
+    },
+    "citrinetine": {
+      "radius": 0,
+      "energyCapacity": 2000000,
+      "maxEffectLevel": 2
+    },
+    "verdium": {
+      "radius": 0,
+      "energyCapacity": 4000000,
+      "maxEffectLevel": 2
+    },
+    "azurine": {
+      "radius": 0,
+      "energyCapacity": 8000000,
+      "maxEffectLevel": 3
+    },
+    "caerium": {
+      "radius": 0,
+      "energyCapacity": 16000000,
+      "maxEffectLevel": 3
+    },
+    "amethystine": {
+      "radius": 0,
+      "energyCapacity": 32000000,
+      "maxEffectLevel": 4
+    },
+    "rosarium": {
+      "radius": 0,
+      "energyCapacity": 64000000,
+      "maxEffectLevel": 5
+    },
+    "ultimate": {
+      "radius": 0,
+      "energyCapacity": 128000000,
+      "maxEffectLevel": 5
+    }
+  },
+  "SPIRE_BASE_CONSUMPTION": 1024,
+  "TETHER_BASE_CONSUMPTION": 512,
+  "CONSUMPTION_PER_MODIFIER": 64,
+  "EFFECT_MAX_LEVEL": {
+    "speed": 5,
+    "haste": 5,
+    "strength": 5,
+    "resistance": 5,
+    "regeneration": 5,
+    "jump_boost": 4,
+    "night_vision": 1,
+    "water_breathing": 1,
+    "fire_resistance": 1,
+    "luck": 5,
+    "dolphins_grace": 1,
+    "slow_falling": 1,
+    "health_boost": 5,
+    "flight": 1,
+    "flight_speed": 4,
+    "saturation": 1
+  },
+  "EFFECT_REFRESH_INTERVAL": 10,
+  "FLIGHT_SPEED_BONUS_PER_LEVEL": 0.5,
+  "ARMOR_ENERGY_CAPACITY": 1000000,
+  "EXCAVATOR_ENERGY_CAPACITY": 1000000,
+  "CAPACITY_MODULE_BONUS": 1000000,
+  "MAX_CAPACITY_MODULES": 4,
+  "MAX_AREA_MODULES": 2,
+  "EXCAVATOR_BASE_AREA_RADIUS": 1,
+  "EXCAVATOR_MINING_SPEED": 12.0,
+  "EXCAVATOR_ATTACK_DAMAGE": 7.0,
+  "EXCAVATOR_ENERGY_PER_BLOCK": 200,
+  "ARMOR_ABSORB_PER_PIECE": 0.22,
+  "ARMOR_ENERGY_PER_DAMAGE": 250,
+  "GEAR_TRANSFER_RATE": 100000,
+  "WIRELESS_CHARGE_PER_ITEM": 20000
+}

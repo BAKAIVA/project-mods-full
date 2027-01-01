@@ -1,0 +1,443 @@
+#Effect entries (armorBuffs, weaponBuffs) are formatted as "modid:effect|level", optionally "|seconds" for the duration, e.g. "minecraft:haste|2" or "minecraft:wither|2|4".
+#Any vanilla or modded effect works, as do the ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity,
+#armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify (armor) and armorplus:ignite (weapons).
+#Start an entry with "!" to switch it off without removing it, e.g. "!minecraft:haste|2".
+#Armor entries can end with the pieces of the set they need: "@head" (or chest, legs, feet), "@legs,feet" (all of these pieces), "@chest,legs,feet:2" (any 2 of these pieces) or "@2" (any 2 pieces), e.g. "minecraft:night_vision|1@head".
+#Entries without it use their "effectSlots" default, otherwise "defaultSetPieces".
+#
+#Number of worn pieces of a set its effects need (4 = full set), unless the entry says otherwise or the effect is listed in "effectSlots"
+# Default: 4
+# Range: 1 ~ 4
+defaultSetPieces = 4
+#Let players switch individual set and rune effects on/off for themselves, per set (Armor Effects key, G by default), tool rune effects (Tool Effects key, H by default), weapon effects (Weapon Effects key, J by default) and ranged rune effects (Ranged Effects key, K by default)
+allowEffectToggles = true
+#Seconds before a worn or held instant effect (Instant Health, Saturation, ...) can fire again for a player, shared by all gear. Instant Health and Saturation wait until they'd help, and they don't start the cooldown until then. 0 = once a second. On-hit effects of weapons aren't affected
+# Default: 5
+# Range: 0 ~ 3600
+instantEffectCooldown = 5
+#Strength of instant effects from held tools, compared to worn armor (0.5 = half). Instant Health heals this fraction of the normal amount, effects without a strength like Saturation aren't affected
+# Default: 0.5
+# Range: 0.0 ~ 1.0
+heldInstantEffectStrength = 0.5
+#The default pieces an effect needs, for every set, formatted as "id|pieces": comma separated slots head, chest, legs and feet (all of them needed, e.g. "minecraft:night_vision|head" or "minecraft:conduit_power|legs,feet"; ":count" needs only that many of them, e.g. "minecraft:speed|chest,legs,feet:2") or a piece count (any of that many pieces, e.g. "minecraft:speed|2"). Set effects with slots are only listed on those pieces and runes of the effect only fit into them; a piece count without slots only applies to sets, runes of the effect fit into any piece. A set can use other pieces for an effect by ending its entry with them, e.g. "minecraft:night_vision|1@chest" or "minecraft:night_vision|1@4"
+effectSlots = ["minecraft:night_vision|head", "minecraft:water_breathing|head", "minecraft:saturation|head,chest,legs,feet:2", "armorplus:illuminate|head,chest,legs,feet:2", "armorplus:darkness_immunity|head", "minecraft:haste|chest", "minecraft:resistance|head,chest,legs,feet:2", "minecraft:fire_resistance|head,chest,legs,feet:2", "minecraft:regeneration|head,chest,legs,feet:2", "minecraft:absorption|head,chest,legs,feet:2", "minecraft:strength|head,chest,legs,feet:2", "minecraft:luck|legs", "armorplus:fire_extinguish|head,chest,legs,feet:2", "armorplus:mining_fatigue_immunity|chest,legs:2", "minecraft:speed|legs,feet:1", "minecraft:jump_boost|legs,feet:1", "minecraft:slow_falling|legs,feet:1", "minecraft:hero_of_the_village|head,chest:1", "minecraft:conduit_power|legs,feet:1", "minecraft:dolphins_grace|legs,feet:1", "minecraft:health_boost|head,chest,legs,feet:2", "minecraft:invisibility|head,chest,legs,feet:2", "armorplus:flight|head,chest,legs,feet", "armorplus:wither_immunity|head,chest,legs,feet", "armorplus:natural_immunity|head,chest,legs,feet", "armorplus:powdered_snow_immunity|head,chest,legs,feet", "armorplus:sculk_immunity|head,chest,legs,feet", "armorplus:warden_pacify|head,chest,legs,feet", "armorplus:fire_weakness|head,chest,legs,feet:1"]
+#Effects whose level makes no difference, so tooltips never show a level for them (levels I are never shown)
+singleLevelEffects = ["minecraft:night_vision", "minecraft:fire_resistance", "minecraft:water_breathing", "minecraft:invisibility", "minecraft:slow_falling", "minecraft:glowing", "minecraft:dolphins_grace"]
+
+#Mobs wearing or holding ArmorPlus gear and runes
+[mobs]
+	#Mobs get the set and rune effects of the armor they wear (checked once a second, only for mobs that wear such armor)
+	mobsUseRuneEffects = true
+	#Strength of ranged runes fired by mobs, compared to players (0.5 = half): Seeker range and turning, Ricochet range, Marked and Long Shot bonus damage
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	mobRangedEffectiveness = 0.5
+	#Mobs with the Flight effect fly after targets they can't reach on foot, and glide down instead of taking fall damage
+	mobFlight = true
+	#Flying speed of mobs with Flight, in blocks per tick
+	# Default: 0.3
+	# Range: 0.05 ~ 2.0
+	mobFlightSpeed = 0.3
+	#Mobs that never get armor effects, e.g. "minecraft:zombie"
+	mobEffectBlacklist = []
+	#Mobs that never fly with Flight, e.g. "minecraft:creeper"
+	mobFlightBlacklist = []
+
+#coal equipment
+[coal]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:night_vision|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:blindness|1|10"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#lapis equipment
+[lapis]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:water_breathing|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:nausea|1|10"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#redstone equipment
+[redstone]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:haste|2"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:mining_fatigue|2|10"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#chicken equipment
+[chicken]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:speed|4"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:levitation|1|2"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#slime equipment
+[slime]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:jump_boost|4", "minecraft:slow_falling|2"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:slowness|2|5"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#emerald equipment
+[emerald]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:speed|2"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:slowness|1|20"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#obsidian equipment
+[obsidian]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:resistance|2"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:weakness|3|20"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#infused_lava equipment
+[infused_lava]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:fire_resistance|1", "armorplus:fire_extinguish"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["armorplus:ignite"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#frost equipment
+[frost]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["armorplus:fire_weakness", "armorplus:powdered_snow_immunity"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:slowness|3|5", "minecraft:mining_fatigue|1|5"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#frost_lava equipment
+[frost_lava]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["armorplus:natural_immunity", "armorplus:powdered_snow_immunity"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:slowness|2|5", "armorplus:ignite"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#guardian equipment
+[guardian]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:night_vision|1", "minecraft:conduit_power|2", "minecraft:dolphins_grace|3", "armorplus:fire_extinguish", "armorplus:mining_fatigue_immunity"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:weakness|2|4"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = ["armorplus:piercing"]
+
+#super_star equipment
+[super_star]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:regeneration|1|200", "minecraft:fire_resistance|1", "minecraft:absorption|1|200", "armorplus:wither_immunity", "armorplus:fire_extinguish"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:wither|2|4", "minecraft:glowing|1|20"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = ["armorplus:volley|1"]
+
+#ender_dragon equipment
+[ender_dragon]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:fire_resistance|1", "minecraft:slow_falling|1", "armorplus:flight", "armorplus:wither_immunity", "armorplus:fire_extinguish"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:wither|4|4", "minecraft:slowness|2|20"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = ["armorplus:ender_shot"]
+
+#warden equipment
+[warden]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:night_vision|1", "minecraft:slow_falling|1", "armorplus:sculk_immunity", "armorplus:warden_pacify", "armorplus:darkness_immunity"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:darkness|1|20"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = ["armorplus:seeker"]
+
+#slayer equipment
+[slayer]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:night_vision|1", "minecraft:water_breathing|1", "minecraft:jump_boost|2", "minecraft:regeneration|1|200", "minecraft:fire_resistance|1", "minecraft:absorption|1|200", "minecraft:slow_falling|1", "armorplus:flight", "armorplus:wither_immunity", "armorplus:natural_immunity", "armorplus:fire_extinguish", "minecraft:conduit_power|2", "minecraft:dolphins_grace|3", "armorplus:sculk_immunity", "armorplus:warden_pacify", "armorplus:darkness_immunity", "armorplus:mining_fatigue_immunity"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:wither|4|4", "minecraft:slowness|2|20", "minecraft:glowing|1|20", "minecraft:weakness|2|4"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = ["armorplus:volley|1", "armorplus:seeker", "armorplus:ender_shot", "armorplus:piercing"]
+
+#ardite equipment
+[ardite]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:fire_resistance|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["armorplus:ignite"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#cobalt equipment
+[cobalt]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:haste|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:weakness|1|5"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#knight_slime equipment
+[knight_slime]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:resistance|1", "minecraft:jump_boost|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:slowness|1|5", "minecraft:glowing|1|10"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#pig_iron equipment
+[pig_iron]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:saturation|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:hunger|2|10"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#manyullyn equipment
+[manyullyn]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:strength|1", "minecraft:fire_resistance|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:wither|1|4", "armorplus:ignite"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#enhanced equipment
+[enhanced]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = []
+
+#enhanced_chainmail equipment
+[enhanced_chainmail]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:speed|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:slowness|1|3"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#enhanced_golden equipment
+[enhanced_golden]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:absorption|1", "minecraft:luck|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:glowing|1|10", "minecraft:weakness|1|4"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#enhanced_copper equipment
+[enhanced_copper]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:haste|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:mining_fatigue|1|5"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#enhanced_iron equipment
+[enhanced_iron]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:resistance|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:slowness|1|4"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#enhanced_diamond equipment
+[enhanced_diamond]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:strength|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:weakness|2|6"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#enhanced_netherite equipment
+[enhanced_netherite]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:resistance|1", "minecraft:fire_resistance|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:wither|1|4"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#amethyst equipment
+[amethyst]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:regeneration|1", "armorplus:illuminate"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:glowing|1|20"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#quartz equipment
+[quartz]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:absorption|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:blindness|1|20"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#glowstone equipment
+[glowstone]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:night_vision|1", "armorplus:illuminate"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:nausea|1|10"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []
+
+#honey equipment
+[honey]
+	#Enable/disable the set effects of the armor
+	enableArmorEffects = true
+	#Enable/disable the on hit effects of the weapons, tools and bows
+	enableWeaponEffects = true
+	#Armor set effects, e.g. "minecraft:haste|1", "minecraft:night_vision|1@head" or "!minecraft:haste|1" (off), see the top of this file
+	armorBuffs = ["minecraft:saturation|1"]
+	#Effects applied to hit targets, e.g. "minecraft:wither|2|4" (level 2 for 4 seconds), see the top of this file
+	weaponBuffs = ["minecraft:slowness|1|10"]
+	#What the bows add to the weapon effects: ranged abilities and on-hit effects, e.g. "armorplus:piercing|2" or "armorplus:seeker"
+	bowBuffs = []

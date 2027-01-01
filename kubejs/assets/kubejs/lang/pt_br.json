@@ -1,0 +1,17 @@
+{
+  "item.kubejs.fragmento_natureza": "Fragmento da Natureza",
+  "item.kubejs.fragmento_arcano": "Fragmento Arcano",
+  "item.kubejs.fragmento_industrial": "Fragmento Industrial",
+  "item.kubejs.fragmento_digital": "Fragmento Digital",
+  "item.kubejs.fragmento_aventura": "Fragmento da Aventura",
+  "item.kubejs.nucleo_sem_limites": "Núcleo Sem Limites",
+  "item.kubejs.selo_aprendiz": "Selo do Aprendiz",
+  "item.kubejs.engrenagem_aprendiz": "Engrenagem do Aprendiz",
+  "item.kubejs.nucleo_mecanico": "Núcleo Mecânico",
+  "item.kubejs.matriz_ender": "Matriz de Ender",
+  "item.kubejs.cristal_arcano": "Cristal Arcano",
+  "item.kubejs.runa_espiritual": "Runa Espiritual",
+  "item.kubejs.celula_energizada": "Célula Energizada",
+  "item.kubejs.processador_quantico": "Processador Quântico",
+  "item.kubejs.sigilo_proibido": "Sigilo Proibido"
+}

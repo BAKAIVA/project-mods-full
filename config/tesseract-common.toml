@@ -1,9 +1,15 @@
+# Config of Tesseract (tesseract).
+# Used by the game and by servers. On a server, the server's copy counts and is sent to its players.
+# Client values are only used by the game on this computer.
+# Edit it in game with the Mod configs button in the pause menu, or the Config button in the mod list.
+
+[Client]
+    # Should the inside of tesseracts be drawn as a static texture instead of the animated end portal effect? This can improve performance when many tesseracts are visible.
+    # Default: false
+    staticPortalTexture = false
+
 [General]
     # At what interval should tesseract data be saved? A value of '5' means tesseract data gets saved every 5 minutes.
-    # Allowed range: 1 ~ 30 - Default: 3
+    # Range: 1 to 30
+    # Default: 3
     saveInterval = 3
-
-    # Should the alternative Thermal Series recipe be used when the Thermal Series mods are installed?
-    # Allowed values: true, false - Default: false
-    enableThermalRecipe = false
-

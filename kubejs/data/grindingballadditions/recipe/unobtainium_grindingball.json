@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "U": "allthemodium:unobtainium_ingot"
+  },
+  "pattern": [
+    " U ",
+    "UUU",
+    " U "
+  ],
+  "result": {
+    "count": 64,
+    "id": "grindingballadditions:unobtainium_grindingball"
+  }
+}

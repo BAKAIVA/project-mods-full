@@ -1,0 +1,232 @@
+{
+  "quest.152A594DF2A93FF9.title": "&6Phase 8: Quantum",
+  "quest.152A594DF2A93FF9.quest_desc": [
+    "Goal: craft the &dQuantum Processor&r.",
+    "",
+    "It needs: &dSpirit Rune&r (Phase 6), &dEnergized Cell&r (Phase 7).",
+    "",
+    "Crafting it unlocks the next phase. The machines on the right are what it opens up."
+  ],
+  "quest.39C7C1D35818ED34.title": "Inscriber",
+  "quest.39C7C1D35818ED34.quest_desc": [
+    "&e💡&r Unlocked by the Energized Cell. Find Presses in meteorites."
+  ],
+  "quest.57F97AD356F60E0A.title": "Fluix Crystal",
+  "quest.57F97AD356F60E0A.quest_desc": [],
+  "quest.7AC8B79165B72918.title": "Calculation Processor",
+  "quest.7AC8B79165B72918.quest_desc": [],
+  "quest.7F60932B3FD5CC35.title": "Engineering Processor",
+  "quest.7F60932B3FD5CC35.quest_desc": [],
+  "quest.6CCC02D59E950B0E.title": "Quantum Processor",
+  "quest.6CCC02D59E950B0E.quest_desc": [
+    "&e💡&r The recipe makes 2. Keep some: many machines need it."
+  ],
+  "quest.4C9EE2F3BE1128B5.title": "Reaction Chamber",
+  "quest.4C9EE2F3BE1128B5.quest_desc": [
+    "&e💡&r Advanced AE - needs the Quantum Processor."
+  ],
+  "quest.321B11A26488264B.title": "Guidance Computer",
+  "quest.321B11A26488264B.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.5F91DC954D243D7C.title": "Nuclear Rocket Motor",
+  "quest.5F91DC954D243D7C.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.74854184F3B59D30.title": "Observatory",
+  "quest.74854184F3B59D30.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.610218C99731D59E.title": "Precision Assembler",
+  "quest.610218C99731D59E.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.2AB04410274064C9.title": "Railgun",
+  "quest.2AB04410274064C9.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.6AAFA5DB85A58C7F.title": "Rocket Builder",
+  "quest.6AAFA5DB85A58C7F.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.140C67ACC27F0F27.title": "Rocket Motor",
+  "quest.140C67ACC27F0F27.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.01B0DB6993D7100E.title": "Satellite Builder",
+  "quest.01B0DB6993D7100E.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.0497E5146533A84F.title": "Station Builder",
+  "quest.0497E5146533A84F.quest_desc": [
+    "&e💡&r Advanced Rocketry - needs the Quantum Processor."
+  ],
+  "quest.41C8845E30E68A68.title": "256k ME Storage Component",
+  "quest.41C8845E30E68A68.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Quantum Processor."
+  ],
+  "quest.44757DED4FA94313.title": "ME Quantum Link Chamber",
+  "quest.44757DED4FA94313.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Quantum Processor."
+  ],
+  "quest.635AA9E0CD886FE7.title": "ME Quantum Ring",
+  "quest.635AA9E0CD886FE7.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Quantum Processor."
+  ],
+  "quest.76B726C36E87FFC5.title": "Spatial Anchor",
+  "quest.76B726C36E87FFC5.quest_desc": [
+    "&e💡&r Applied Energistics 2 - needs the Quantum Processor."
+  ],
+  "quest.13C75839FF96B30F.title": "Extended Machine Frame",
+  "quest.13C75839FF96B30F.quest_desc": [
+    "&e💡&r ExtendedAE - needs the Quantum Processor."
+  ],
+  "quest.15C4F8C72F87E5D3.title": "Allthemodium Furnace",
+  "quest.15C4F8C72F87E5D3.quest_desc": [
+    "&e💡&r Iron Furnaces - needs the Quantum Processor."
+  ],
+  "quest.5EBBCFF236639093.title": "Rainbow Furnace",
+  "quest.5EBBCFF236639093.quest_desc": [
+    "&e💡&r Iron Furnaces - needs the Quantum Processor."
+  ],
+  "quest.08CBDFCC98219A43.title": "Unobtainium Furnace",
+  "quest.08CBDFCC98219A43.quest_desc": [
+    "&e💡&r Iron Furnaces - needs the Quantum Processor."
+  ],
+  "quest.785564C928591F47.title": "Vibranium Furnace",
+  "quest.785564C928591F47.quest_desc": [
+    "&e💡&r Iron Furnaces - needs the Quantum Processor."
+  ],
+  "quest.6EA54631BCEA669E.title": "Advanced Portal Gun",
+  "quest.6EA54631BCEA669E.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Quantum Processor."
+  ],
+  "quest.74A44A60F7942114.title": "Eclipsegate Wand",
+  "quest.74A44A60F7942114.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Quantum Processor."
+  ],
+  "quest.6F37A23ABD98F159.title": "Paradox Machine",
+  "quest.6F37A23ABD98F159.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Quantum Processor."
+  ],
+  "quest.5A43BB690326421E.title": "Time Wand",
+  "quest.5A43BB690326421E.quest_desc": [
+    "&e💡&r Just Dire Things - needs the Quantum Processor."
+  ],
+  "quest.5F773675DAFC1F4E.title": "Fusion Controller",
+  "quest.5F773675DAFC1F4E.quest_desc": [
+    "&e💡&r NauTec 2 - needs the Quantum Processor."
+  ],
+  "quest.64D095975BE8E4A4.title": "Bedrock Extractor",
+  "quest.64D095975BE8E4A4.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.524A1511C8CEE370.title": "Enderic Railgun",
+  "quest.524A1511C8CEE370.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.544C31AEFE2ED3C9.title": "Exo Jetpack",
+  "quest.544C31AEFE2ED3C9.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.0C79DCBA8BB75843.title": "Nuclear Reactor Controller",
+  "quest.0C79DCBA8BB75843.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.22ED70959096E0A4.title": "Particle Accelerator",
+  "quest.22ED70959096E0A4.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.3675B6087C1D1072.title": "Particle Accelerator Guide Ring",
+  "quest.3675B6087C1D1072.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.2E2C202A91ED35F8.title": "Particle Accelerator Linear Motor",
+  "quest.2E2C202A91ED35F8.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.5142F4B62D248424.title": "Particle Accelerator Sensor",
+  "quest.5142F4B62D248424.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.052063DDB7FD94D1.title": "Reactor Coolant Absorber Port",
+  "quest.052063DDB7FD94D1.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.565E7DA4FB324D22.title": "Reactor Double Rod",
+  "quest.565E7DA4FB324D22.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.374381A75B86B426.title": "Reactor Energy Port",
+  "quest.374381A75B86B426.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.4D7BDFADFADCA0BF.title": "Reactor Fuel Port",
+  "quest.4D7BDFADFADCA0BF.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.620DDC2E345EBFE9.title": "Reactor Heat Absorber",
+  "quest.620DDC2E345EBFE9.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.7669DC6BAE008F77.title": "Reactor Heat Pipe",
+  "quest.7669DC6BAE008F77.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.329AB32CE149D82C.title": "Reactor Heat Vent",
+  "quest.329AB32CE149D82C.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.6FB213152B390967.title": "Reactor Neutron Reflector",
+  "quest.6FB213152B390967.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.0DE7A5BC3C6A5937.title": "Reactor Quad Rod",
+  "quest.0DE7A5BC3C6A5937.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.1E2A541947E09031.title": "Reactor Redstone Port",
+  "quest.1E2A541947E09031.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.4DBB2CA6A68C34CB.title": "Reactor Wall",
+  "quest.4DBB2CA6A68C34CB.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.2606CCAF1A4A3F23.title": "Single Reactor Rod",
+  "quest.2606CCAF1A4A3F23.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.6A523A3580F04BD9.title": "Ultimate Machine Core",
+  "quest.6A523A3580F04BD9.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.54E99FD3B01F1F84.title": "Ultra Machine Core",
+  "quest.54E99FD3B01F1F84.quest_desc": [
+    "&e💡&r Oritech - needs the Quantum Processor."
+  ],
+  "quest.057134187332AC7E.title": "Nitro Capacitor",
+  "quest.057134187332AC7E.quest_desc": [
+    "&e💡&r Powah - needs the Quantum Processor."
+  ],
+  "quest.77DF9AFF7C5EA158.title": "Spirited Capacitor",
+  "quest.77DF9AFF7C5EA158.quest_desc": [
+    "&e💡&r Powah - needs the Quantum Processor."
+  ],
+  "quest.4317336E859E8B3D.title": "64k Storage Part",
+  "quest.4317336E859E8B3D.quest_desc": [
+    "&e💡&r Refined Storage - needs the Quantum Processor."
+  ],
+  "quest.668D71C689612C8A.title": "Network Transmitter",
+  "quest.668D71C689612C8A.quest_desc": [
+    "&e💡&r Refined Storage - needs the Quantum Processor."
+  ],
+  "quest.0085EFFF90E4C95D.title": "Environmental Controller",
+  "quest.0085EFFF90E4C95D.quest_desc": [
+    "&e💡&r RFToolsUtility - needs the Quantum Processor."
+  ],
+  "quest.0F7556E515D6C88C.title": "Ultimate Solar Core",
+  "quest.0F7556E515D6C88C.quest_desc": [
+    "&e💡&r SolarGeneration - needs the Quantum Processor."
+  ]
+}

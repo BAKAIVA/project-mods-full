@@ -1,9 +1,5 @@
 #Configure Items
 [items]
-	#slayer armor: enable/disable full set effects
-	enableArmorEffects = true
-	#slayer weapons: enable/disable on hit effects
-	enableWeaponEffects = true
 
 	#coal equipment Configuration
 	[items.coal]
@@ -11,6 +7,12 @@
 		enableArmorEffects = true
 		#coal weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#coal armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:night_vision|1"]
+		#coal weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:blindness|1|10"]
+		#coal: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#lapis equipment Configuration
 	[items.lapis]
@@ -18,6 +20,12 @@
 		enableArmorEffects = true
 		#lapis weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#lapis armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:water_breathing|1"]
+		#lapis weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:nausea|1|10"]
+		#lapis: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#redstone equipment Configuration
 	[items.redstone]
@@ -25,6 +33,12 @@
 		enableArmorEffects = true
 		#redstone weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#redstone armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:haste|2"]
+		#redstone weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:mining_fatigue|2|10"]
+		#redstone: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#chicken equipment Configuration
 	[items.chicken]
@@ -32,6 +46,12 @@
 		enableArmorEffects = true
 		#chicken weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#chicken armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:speed|4"]
+		#chicken weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:levitation|1|2"]
+		#chicken: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#slime equipment Configuration
 	[items.slime]
@@ -39,6 +59,12 @@
 		enableArmorEffects = true
 		#slime weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#slime armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:jump_boost|4", "minecraft:slow_falling|2"]
+		#slime weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:slowness|2|5"]
+		#slime: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#emerald equipment Configuration
 	[items.emerald]
@@ -46,6 +72,12 @@
 		enableArmorEffects = true
 		#emerald weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#emerald armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:speed|2"]
+		#emerald weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:slowness|1|20"]
+		#emerald: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#obsidian equipment Configuration
 	[items.obsidian]
@@ -53,6 +85,12 @@
 		enableArmorEffects = true
 		#obsidian weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#obsidian armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:resistance|2"]
+		#obsidian weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:weakness|3|20"]
+		#obsidian: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#infused_lava equipment Configuration
 	[items.infused_lava]
@@ -60,6 +98,12 @@
 		enableArmorEffects = true
 		#infused_lava weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#infused_lava armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:fire_resistance|1", "armorplus:fire_extinguish"]
+		#infused_lava weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["armorplus:ignite"]
+		#infused_lava: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#frost equipment Configuration
 	[items.frost]
@@ -67,6 +111,12 @@
 		enableArmorEffects = true
 		#frost weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#frost armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["armorplus:fire_weakness", "armorplus:powdered_snow_immunity"]
+		#frost weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:slowness|3|5", "minecraft:mining_fatigue|1|5"]
+		#frost: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#frost_lava equipment Configuration
 	[items.frost_lava]
@@ -74,394 +124,64 @@
 		enableArmorEffects = true
 		#frost_lava weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#frost_lava armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["armorplus:natural_immunity", "armorplus:powdered_snow_immunity"]
+		#frost_lava weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:slowness|2|5", "armorplus:ignite"]
+		#frost_lava: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
-	#guardian extended equipment Configuration
+	#guardian equipment Configuration
 	[items.guardian]
+		#guardian armor: enable/disable full set effects
+		enableArmorEffects = true
+		#guardian weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#guardian armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:night_vision|1", "conduit_power|2", "dolphins_grace|3", "armorplus:fire_extinguish", "armorplus:mining_fatigue_immunity"]
+		#guardian weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:weakness|2|4", "minecraft:nausea|2|20"]
+		#guardian: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
-		[items.guardian.effects]
-			#guardian armor: enable/disable night vision
-			enableNIGHT_VISION = true
-			#guardian armor: night vision amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierNIGHT_VISION = 0
-			#guardian armor: enable/disable water breathing
-			enableWATER_BREATHING = true
-			#guardian armor: water breathing amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierWATER_BREATHING = 0
-			#guardian armor: enable/disable strength
-			enableSTRENGTH = false
-			#guardian armor: strength amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSTRENGTH = 0
-			#guardian armor: enable/disable speed
-			enableSPEED = false
-			#guardian armor: speed amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSPEED = 0
-			#guardian armor: enable/disable haste
-			enableHASTE = false
-			#guardian armor: haste amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierHASTE = 0
-			#guardian armor: enable/disable jump boost
-			enableJUMP_BOOST = true
-			#guardian armor: jump boost amplifier
-			# Default: 1
-			# Range: > 0
-			amplifierJUMP_BOOST = 1
-			#guardian armor: enable/disable regeneration
-			enableREGENERATION = false
-			#guardian armor: regeneration amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierREGENERATION = 0
-			#guardian armor: enable/disable resistance
-			enableRESISTANCE = false
-			#guardian armor: resistance amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierRESISTANCE = 0
-			#guardian armor: enable/disable fire resistance
-			enableFIRE_RESISTANCE = false
-			#guardian armor: fire resistance amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierFIRE_RESISTANCE = 0
-			#guardian armor: enable/disable saturation
-			enableSATURATION = false
-			#guardian armor: saturation amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSATURATION = 0
-			#guardian armor: enable/disable invisibility
-			enableINVISIBILITY = false
-			#guardian armor: invisibility amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierINVISIBILITY = 0
-			#guardian armor: enable/disable health boost
-			enableHEALTH_BOOST = false
-			#guardian armor: health boost amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierHEALTH_BOOST = 0
-			#guardian armor: enable/disable absorption
-			enableABSORPTION = false
-			#guardian armor: absorption amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierABSORPTION = 0
-			#guardian armor: enable/disable slow falling
-			enableSLOW_FALLING = false
-			#guardian armor: slow falling amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSLOW_FALLING = 0
-			#guardian armor: enable/disable flight
-			enableFLIGHT = false
-			#guardian armor: enable/disable wither immunity
-			enableWITHER_IMMUNITY = false
-			#guardian armor: enable/disable natural immunity
-			enableNATURAL_IMMUNITY = false
-			#guardian armor: enable/disable fire extinguish
-			enableFIRE_EXTINGUISH = true
-
-	#super_star extended equipment Configuration
+	#super_star equipment Configuration
 	[items.super_star]
+		#super_star armor: enable/disable full set effects
+		enableArmorEffects = true
+		#super_star weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#super_star armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:regeneration|1|200", "minecraft:fire_resistance|1", "minecraft:absorption|1|200", "armorplus:wither_immunity", "armorplus:fire_extinguish"]
+		#super_star weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:wither|2|4", "minecraft:glowing|1|20"]
+		#super_star: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
-		[items.super_star.effects]
-			#super_star armor: enable/disable night vision
-			enableNIGHT_VISION = false
-			#super_star armor: night vision amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierNIGHT_VISION = 0
-			#super_star armor: enable/disable water breathing
-			enableWATER_BREATHING = false
-			#super_star armor: water breathing amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierWATER_BREATHING = 0
-			#super_star armor: enable/disable strength
-			enableSTRENGTH = false
-			#super_star armor: strength amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSTRENGTH = 0
-			#super_star armor: enable/disable speed
-			enableSPEED = false
-			#super_star armor: speed amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSPEED = 0
-			#super_star armor: enable/disable haste
-			enableHASTE = false
-			#super_star armor: haste amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierHASTE = 0
-			#super_star armor: enable/disable jump boost
-			enableJUMP_BOOST = false
-			#super_star armor: jump boost amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierJUMP_BOOST = 0
-			#super_star armor: enable/disable regeneration
-			enableREGENERATION = true
-			#super_star armor: regeneration amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierREGENERATION = 0
-			#super_star armor: enable/disable resistance
-			enableRESISTANCE = false
-			#super_star armor: resistance amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierRESISTANCE = 0
-			#super_star armor: enable/disable fire resistance
-			enableFIRE_RESISTANCE = true
-			#super_star armor: fire resistance amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierFIRE_RESISTANCE = 0
-			#super_star armor: enable/disable saturation
-			enableSATURATION = false
-			#super_star armor: saturation amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSATURATION = 0
-			#super_star armor: enable/disable invisibility
-			enableINVISIBILITY = false
-			#super_star armor: invisibility amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierINVISIBILITY = 0
-			#super_star armor: enable/disable health boost
-			enableHEALTH_BOOST = false
-			#super_star armor: health boost amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierHEALTH_BOOST = 0
-			#super_star armor: enable/disable absorption
-			enableABSORPTION = true
-			#super_star armor: absorption amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierABSORPTION = 0
-			#super_star armor: enable/disable slow falling
-			enableSLOW_FALLING = false
-			#super_star armor: slow falling amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSLOW_FALLING = 0
-			#super_star armor: enable/disable flight
-			enableFLIGHT = false
-			#super_star armor: enable/disable wither immunity
-			enableWITHER_IMMUNITY = true
-			#super_star armor: enable/disable natural immunity
-			enableNATURAL_IMMUNITY = false
-			#super_star armor: enable/disable fire extinguish
-			enableFIRE_EXTINGUISH = true
-
-	#ender_dragon extended equipment Configuration
+	#ender_dragon equipment Configuration
 	[items.ender_dragon]
+		#ender_dragon armor: enable/disable full set effects
+		enableArmorEffects = true
+		#ender_dragon weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#ender_dragon armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:fire_resistance|1", "minecraft:slow_falling|1", "armorplus:flight", "armorplus:wither_immunity", "armorplus:fire_extinguish"]
+		#ender_dragon weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:wither|4|4", "minecraft:slowness|2|20"]
+		#ender_dragon: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
-		[items.ender_dragon.effects]
-			#ender_dragon armor: enable/disable night vision
-			enableNIGHT_VISION = false
-			#ender_dragon armor: night vision amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierNIGHT_VISION = 0
-			#ender_dragon armor: enable/disable water breathing
-			enableWATER_BREATHING = false
-			#ender_dragon armor: water breathing amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierWATER_BREATHING = 0
-			#ender_dragon armor: enable/disable strength
-			enableSTRENGTH = false
-			#ender_dragon armor: strength amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSTRENGTH = 0
-			#ender_dragon armor: enable/disable speed
-			enableSPEED = false
-			#ender_dragon armor: speed amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSPEED = 0
-			#ender_dragon armor: enable/disable haste
-			enableHASTE = false
-			#ender_dragon armor: haste amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierHASTE = 0
-			#ender_dragon armor: enable/disable jump boost
-			enableJUMP_BOOST = false
-			#ender_dragon armor: jump boost amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierJUMP_BOOST = 0
-			#ender_dragon armor: enable/disable regeneration
-			enableREGENERATION = false
-			#ender_dragon armor: regeneration amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierREGENERATION = 0
-			#ender_dragon armor: enable/disable resistance
-			enableRESISTANCE = false
-			#ender_dragon armor: resistance amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierRESISTANCE = 0
-			#ender_dragon armor: enable/disable fire resistance
-			enableFIRE_RESISTANCE = true
-			#ender_dragon armor: fire resistance amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierFIRE_RESISTANCE = 0
-			#ender_dragon armor: enable/disable saturation
-			enableSATURATION = false
-			#ender_dragon armor: saturation amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSATURATION = 0
-			#ender_dragon armor: enable/disable invisibility
-			enableINVISIBILITY = false
-			#ender_dragon armor: invisibility amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierINVISIBILITY = 0
-			#ender_dragon armor: enable/disable health boost
-			enableHEALTH_BOOST = false
-			#ender_dragon armor: health boost amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierHEALTH_BOOST = 0
-			#ender_dragon armor: enable/disable absorption
-			enableABSORPTION = false
-			#ender_dragon armor: absorption amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierABSORPTION = 0
-			#ender_dragon armor: enable/disable slow falling
-			enableSLOW_FALLING = true
-			#ender_dragon armor: slow falling amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSLOW_FALLING = 0
-			#ender_dragon armor: enable/disable flight
-			enableFLIGHT = true
-			#ender_dragon armor: enable/disable wither immunity
-			enableWITHER_IMMUNITY = true
-			#ender_dragon armor: enable/disable natural immunity
-			enableNATURAL_IMMUNITY = false
-			#ender_dragon armor: enable/disable fire extinguish
-			enableFIRE_EXTINGUISH = true
-
-	#slayer extended equipment Configuration
+	#slayer equipment Configuration
 	[items.slayer]
-
-		[items.slayer.effects]
-			#slayer armor: enable/disable night vision
-			enableNIGHT_VISION = false
-			#slayer armor: night vision amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierNIGHT_VISION = 0
-			#slayer armor: enable/disable water breathing
-			enableWATER_BREATHING = true
-			#slayer armor: water breathing amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierWATER_BREATHING = 0
-			#slayer armor: enable/disable strength
-			enableSTRENGTH = false
-			#slayer armor: strength amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSTRENGTH = 0
-			#slayer armor: enable/disable speed
-			enableSPEED = false
-			#slayer armor: speed amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSPEED = 0
-			#slayer armor: enable/disable haste
-			enableHASTE = false
-			#slayer armor: haste amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierHASTE = 0
-			#slayer armor: enable/disable jump boost
-			enableJUMP_BOOST = true
-			#slayer armor: jump boost amplifier
-			# Default: 1
-			# Range: > 0
-			amplifierJUMP_BOOST = 1
-			#slayer armor: enable/disable regeneration
-			enableREGENERATION = true
-			#slayer armor: regeneration amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierREGENERATION = 0
-			#slayer armor: enable/disable resistance
-			enableRESISTANCE = false
-			#slayer armor: resistance amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierRESISTANCE = 0
-			#slayer armor: enable/disable fire resistance
-			enableFIRE_RESISTANCE = true
-			#slayer armor: fire resistance amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierFIRE_RESISTANCE = 0
-			#slayer armor: enable/disable saturation
-			enableSATURATION = false
-			#slayer armor: saturation amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSATURATION = 0
-			#slayer armor: enable/disable invisibility
-			enableINVISIBILITY = false
-			#slayer armor: invisibility amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierINVISIBILITY = 0
-			#slayer armor: enable/disable health boost
-			enableHEALTH_BOOST = false
-			#slayer armor: health boost amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierHEALTH_BOOST = 0
-			#slayer armor: enable/disable absorption
-			enableABSORPTION = true
-			#slayer armor: absorption amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierABSORPTION = 0
-			#slayer armor: enable/disable slow falling
-			enableSLOW_FALLING = true
-			#slayer armor: slow falling amplifier
-			# Default: 0
-			# Range: > 0
-			amplifierSLOW_FALLING = 0
-			#slayer armor: enable/disable flight
-			enableFLIGHT = true
-			#slayer armor: enable/disable wither immunity
-			enableWITHER_IMMUNITY = true
-			#slayer armor: enable/disable natural immunity
-			enableNATURAL_IMMUNITY = true
-			#slayer armor: enable/disable fire extinguish
-			enableFIRE_EXTINGUISH = true
+		#slayer armor: enable/disable full set effects
+		enableArmorEffects = true
+		#slayer weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#slayer armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:night_vision|1", "minecraft:water_breathing|1", "minecraft:jump_boost|2", "minecraft:regeneration|1|200", "minecraft:fire_resistance|1", "minecraft:absorption|1|200", "minecraft:slow_falling|1", "armorplus:flight", "armorplus:wither_immunity", "armorplus:natural_immunity", "armorplus:fire_extinguish", "conduit_power|2", "dolphins_grace|3", "armorplus:sculk_immunity", "armorplus:warden_pacify", "armorplus:darkness_immunity", "armorplus:mining_fatigue_immunity"]
+		#slayer weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:wither|4|4", "minecraft:slowness|2|20", "minecraft:glowing|1|20", "minecraft:weakness|2|4", "minecraft:nausea|2|20", "minecraft:darkness|1|20"]
+		#slayer: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 	#enhanced equipment Configuration
 	[items.enhanced]
@@ -469,6 +189,218 @@
 		enableArmorEffects = true
 		#enhanced weapons: enable/disable on hit effects
 		enableWeaponEffects = true
+		#enhanced armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = []
+		#enhanced: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#warden equipment Configuration
+	[items.warden]
+		#warden armor: enable/disable full set effects
+		enableArmorEffects = true
+		#warden weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#warden armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:night_vision|1", "minecraft:slow_falling|1", "armorplus:sculk_immunity", "armorplus:warden_pacify", "armorplus:darkness_immunity"]
+		#warden weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:darkness|1|20", "minecraft:nausea|2|20"]
+		#warden: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#ardite equipment Configuration
+	[items.ardite]
+		#ardite armor: enable/disable full set effects
+		enableArmorEffects = true
+		#ardite weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#ardite armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:fire_resistance|1"]
+		#ardite weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["armorplus:ignite"]
+		#ardite: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#cobalt equipment Configuration
+	[items.cobalt]
+		#cobalt armor: enable/disable full set effects
+		enableArmorEffects = true
+		#cobalt weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#cobalt armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:haste|1"]
+		#cobalt weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:weakness|1|5"]
+		#cobalt: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#knight_slime equipment Configuration
+	[items.knight_slime]
+		#knight_slime armor: enable/disable full set effects
+		enableArmorEffects = true
+		#knight_slime weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#knight_slime armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:resistance|1", "minecraft:jump_boost|1"]
+		#knight_slime weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:slowness|1|5", "minecraft:glowing|1|10"]
+		#knight_slime: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#pig_iron equipment Configuration
+	[items.pig_iron]
+		#pig_iron armor: enable/disable full set effects
+		enableArmorEffects = true
+		#pig_iron weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#pig_iron armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:saturation|1"]
+		#pig_iron weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:hunger|2|10"]
+		#pig_iron: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#manyullyn equipment Configuration
+	[items.manyullyn]
+		#manyullyn armor: enable/disable full set effects
+		enableArmorEffects = true
+		#manyullyn weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#manyullyn armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:strength|1", "minecraft:fire_resistance|1"]
+		#manyullyn weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:wither|1|4", "armorplus:ignite"]
+		#manyullyn: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#enhanced_chainmail equipment Configuration
+	[items.enhanced_chainmail]
+		#enhanced_chainmail armor: enable/disable full set effects
+		enableArmorEffects = true
+		#enhanced_chainmail weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#enhanced_chainmail armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:speed|1"]
+		#enhanced_chainmail weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:slowness|1|3"]
+		#enhanced_chainmail: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#enhanced_golden equipment Configuration
+	[items.enhanced_golden]
+		#enhanced_golden armor: enable/disable full set effects
+		enableArmorEffects = true
+		#enhanced_golden weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#enhanced_golden armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:absorption|1", "minecraft:luck|1"]
+		#enhanced_golden weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:glowing|1|10", "minecraft:weakness|1|4"]
+		#enhanced_golden: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#enhanced_copper equipment Configuration
+	[items.enhanced_copper]
+		#enhanced_copper armor: enable/disable full set effects
+		enableArmorEffects = true
+		#enhanced_copper weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#enhanced_copper armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:haste|1"]
+		#enhanced_copper weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:mining_fatigue|1|5"]
+		#enhanced_copper: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#enhanced_iron equipment Configuration
+	[items.enhanced_iron]
+		#enhanced_iron armor: enable/disable full set effects
+		enableArmorEffects = true
+		#enhanced_iron weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#enhanced_iron armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:resistance|1"]
+		#enhanced_iron weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:slowness|1|4"]
+		#enhanced_iron: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#enhanced_diamond equipment Configuration
+	[items.enhanced_diamond]
+		#enhanced_diamond armor: enable/disable full set effects
+		enableArmorEffects = true
+		#enhanced_diamond weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#enhanced_diamond armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:strength|1"]
+		#enhanced_diamond weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:weakness|2|6"]
+		#enhanced_diamond: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#enhanced_netherite equipment Configuration
+	[items.enhanced_netherite]
+		#enhanced_netherite armor: enable/disable full set effects
+		enableArmorEffects = true
+		#enhanced_netherite weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#enhanced_netherite armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:resistance|1", "minecraft:fire_resistance|1"]
+		#enhanced_netherite weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:wither|1|4"]
+		#enhanced_netherite: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#amethyst equipment Configuration
+	[items.amethyst]
+		#amethyst armor: enable/disable full set effects
+		enableArmorEffects = true
+		#amethyst weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#amethyst armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:regeneration|1", "armorplus:illuminate"]
+		#amethyst weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:glowing|1|20"]
+		#amethyst: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#quartz equipment Configuration
+	[items.quartz]
+		#quartz armor: enable/disable full set effects
+		enableArmorEffects = true
+		#quartz weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#quartz armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:absorption|1"]
+		#quartz weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:blindness|1|20"]
+		#quartz: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#glowstone equipment Configuration
+	[items.glowstone]
+		#glowstone armor: enable/disable full set effects
+		enableArmorEffects = true
+		#glowstone weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#glowstone armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:night_vision|1", "armorplus:illuminate"]
+		#glowstone weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:nausea|1|10"]
+		#glowstone: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
+
+	#honey equipment Configuration
+	[items.honey]
+		#honey armor: enable/disable full set effects
+		enableArmorEffects = true
+		#honey weapons: enable/disable on hit effects
+		enableWeaponEffects = true
+		#honey armor: full set effects, formatted as "modid:effect|level" (e.g. "minecraft:haste|1"), optionally "|seconds" for the duration. ArmorPlus abilities: armorplus:flight, armorplus:illuminate, armorplus:wither_immunity, armorplus:fire_weakness, armorplus:natural_immunity, armorplus:fire_extinguish, armorplus:darkness_immunity, armorplus:mining_fatigue_immunity, armorplus:powdered_snow_immunity, armorplus:sculk_immunity, armorplus:warden_pacify
+		armorBuffs = ["minecraft:saturation|1"]
+		#honey weapons: effects applied to hit targets, formatted as "modid:effect|level|seconds" (e.g. "minecraft:wither|2|4"). ArmorPlus abilities: armorplus:ignite
+		weaponBuffs = ["minecraft:slowness|1|10"]
+		#honey: ids of individual buffs to disable (e.g. "minecraft:night_vision") while keeping them in the lists above
+		disabledBuffs = []
 
 #Mob Drops Configuration
 [drops]
@@ -481,6 +413,22 @@
 		enableBossRegularDrops = true
 		#ArmorPlus's wither_boss soul drops: enable/disable
 		enableBossSoulDrops = true
+		#wither_boss regular drops: chance (0.0 - 1.0) that the material drops on death
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		regularDropChance = 1.0
+		#wither_boss regular drops: minimum amount
+		# Default: 4
+		# Range: 0 ~ 64
+		regularDropMin = 4
+		#wither_boss regular drops: maximum amount
+		# Default: 6
+		# Range: 0 ~ 64
+		regularDropMax = 6
+		#wither_boss soul drops: chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the boss soul
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		soulDropChance = 1.0
 
 	#ender_dragon drop configuration
 	[drops.ender_dragon]
@@ -490,6 +438,22 @@
 		enableBossRegularDrops = true
 		#ArmorPlus's ender_dragon soul drops: enable/disable
 		enableBossSoulDrops = true
+		#ender_dragon regular drops: chance (0.0 - 1.0) that the material drops on death
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		regularDropChance = 1.0
+		#ender_dragon regular drops: minimum amount
+		# Default: 4
+		# Range: 0 ~ 64
+		regularDropMin = 4
+		#ender_dragon regular drops: maximum amount
+		# Default: 6
+		# Range: 0 ~ 64
+		regularDropMax = 6
+		#ender_dragon soul drops: chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the boss soul
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		soulDropChance = 1.0
 
 	#elder_guardian drop configuration
 	[drops.elder_guardian]
@@ -499,6 +463,22 @@
 		enableBossRegularDrops = true
 		#ArmorPlus's elder_guardian soul drops: enable/disable
 		enableBossSoulDrops = true
+		#elder_guardian regular drops: chance (0.0 - 1.0) that the material drops on death
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		regularDropChance = 1.0
+		#elder_guardian regular drops: minimum amount
+		# Default: 4
+		# Range: 0 ~ 64
+		regularDropMin = 4
+		#elder_guardian regular drops: maximum amount
+		# Default: 6
+		# Range: 0 ~ 64
+		regularDropMax = 6
+		#elder_guardian soul drops: chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the boss soul
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		soulDropChance = 1.0
 
 	#wither_skeleton drop configuration
 	[drops.wither_skeleton]
@@ -506,6 +486,22 @@
 		enableRegularDrops = true
 		#ArmorPlus's wither_skeleton soul drops: enable/disable
 		enableSoulDrops = true
+		#wither_skeleton regular drops: chance (0.0 - 1.0) that the material drops on death
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		regularDropChance = 1.0
+		#wither_skeleton regular drops: minimum amount
+		# Default: 0
+		# Range: 0 ~ 64
+		regularDropMin = 0
+		#wither_skeleton regular drops: maximum amount
+		# Default: 3
+		# Range: 0 ~ 64
+		regularDropMax = 3
+		#wither_skeleton soul drops: chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		soulDropChance = 0.25
 
 	#guardian drop configuration
 	[drops.guardian]
@@ -513,6 +509,22 @@
 		enableRegularDrops = true
 		#ArmorPlus's guardian soul drops: enable/disable
 		enableSoulDrops = true
+		#guardian regular drops: chance (0.0 - 1.0) that the material drops on death
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		regularDropChance = 1.0
+		#guardian regular drops: minimum amount
+		# Default: 0
+		# Range: 0 ~ 64
+		regularDropMin = 0
+		#guardian regular drops: maximum amount
+		# Default: 3
+		# Range: 0 ~ 64
+		regularDropMax = 3
+		#guardian soul drops: chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		soulDropChance = 0.25
 
 	#enderman drop configuration
 	[drops.enderman]
@@ -520,6 +532,10 @@
 		enableRegularDrops = true
 		#ArmorPlus's enderman soul drops: enable/disable
 		enableSoulDrops = true
+		#enderman soul drops: chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		soulDropChance = 0.25
 
 	#blaze drop configuration
 	[drops.blaze]
@@ -527,3 +543,57 @@
 		enableRegularDrops = true
 		#ArmorPlus's blaze soul drops: enable/disable
 		enableSoulDrops = true
+		#blaze soul drops: chance (0.0 - 1.0) that a kill with a Soul Stealer weapon drops the soul
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		soulDropChance = 0.25
+
+	#warden drop configuration
+	[drops.warden]
+		#ArmorPlus's warden regular drops: enable/disable
+		enableRegularDrops = true
+		#ArmorPlus's warden soul drops: enable/disable
+		enableSoulDrops = true
+		#warden regular drops: chance (0.0 - 1.0) that the material drops on death
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		regularDropChance = 1.0
+		#warden regular drops: minimum amount
+		# Default: 1
+		# Range: 0 ~ 64
+		regularDropMin = 1
+		#warden regular drops: maximum amount
+		# Default: 1
+		# Range: 0 ~ 64
+		regularDropMax = 1
+
+#Infused Lava tool auto-smelting
+[autoSmelting]
+	#Enable automatic smelting of configured mined blocks
+	enabled = true
+	#Infused Lava Tools: Smelting Recipes, formatted as "block|result" (e.g. "minecraft:sand|minecraft:glass")
+	smeltingRecipes = ["minecraft:iron_ore|minecraft:iron_ingot", "minecraft:gold_ore|minecraft:gold_ingot", "minecraft:sand|minecraft:glass", "minecraft:sandstone|minecraft:smooth_sandstone", "minecraft:wet_sponge|minecraft:sponge", "minecraft:clay|minecraft:terracotta", "minecraft:stone_bricks|minecraft:cracked_stone_bricks", "minecraft:cobblestone|minecraft:stone", "minecraft:stone|minecraft:stone", "minecraft:acacia_log|minecraft:charcoal", "minecraft:birch_log|minecraft:charcoal", "minecraft:dark_oak_log|minecraft:charcoal", "minecraft:jungle_log|minecraft:charcoal", "minecraft:oak_log|minecraft:charcoal", "minecraft:spruce_log|minecraft:charcoal", "minecraft:netherrack|minecraft:nether_brick", "minecraft:ancient_debris|minecraft:netherite_scrap", "armorplus:ore_lava_crystal|armorplus:infused_lava_crystal", "armorplus:ore_frost_crystal|armorplus:infused_frost_crystal"]
+
+#Feature-flag-independent availability (requires restart)
+[availability]
+	#Item IDs disabled in commands, recipes' feature checks and creative visibility. Block items follow hiddenBlocks too.
+	hiddenItems = []
+	#Block IDs disabled in /setblock and item visibility where applicable.
+	hiddenBlocks = []
+
+#Enchantment Configuration
+[enchantments]
+	#is a list of registry names that will not work with the enchantment "Soul Harden"
+	disallowWithSoulHardenList = ["minecraft:mending", "minecraft:unbreaking", "minecraft:vanishing_curse"]
+
+#Configure advancements
+[advancements]
+	#Enable/Disable the Thank You 6M advancement
+	enableThankYou6M = true
+
+#Configure item tooltips (client side)
+[tooltips]
+	#Show the flavor (lore) line on items and materials
+	enableFlavorText = true
+	#Show the detailed info lines (sources, usage, ...) on items and materials. When disabled, the "Press Shift" hint is hidden too
+	enableInfoText = true

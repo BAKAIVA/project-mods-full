@@ -1,0 +1,2 @@
+#Play a click sound when pressing buttons of the Flux screens
+enableButtonSound = true

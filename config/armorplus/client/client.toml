@@ -1,0 +1,6 @@
+#Show the flavor (lore) line on items and materials
+enableFlavorText = true
+#Show the detailed info lines (sources, usage, ...) on items and materials. When disabled, the "Press Shift" hint is hidden too
+enableInfoText = true
+#Show the socket symbol on equipment in inventories, including vanilla and other mods' equipment
+showSocketOverlay = true
