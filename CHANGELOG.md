@@ -25,10 +25,10 @@ Minecraft 26.1.2 · NeoForge 26.1.2.130 · Discord: https://discord.gg/TgPugQhS7
 - New title screen and loading screen.
 
 ### Mods added
-Absolute AFK Cinema, Absolute Core, Advanced Rocketry, AE2 Crafting Core, Amalgam Lib, Animus, Applied Agristics, ATM x Mystical Agriculture Support, Building Gadgets Extra, CrestofKnowledge, crlib, Cyclic, DespawnTweaks, Distraction Free Recipes, Drippy Loading Screen, Ender IO Conduit Optimization, FancyMenu, Flux Networks, Hostile Neural Networks, HPS Lib, Illager Structures, Jungle Treehouse Village, Just Enough Oritech, LimaCore, LTXI, McJtyLib, OpenBlocks, OpenUI, PacketWeave, Papyrus, Rampart, Rats, Re:Avaritia, Redirected, Replication, Resourceful Lib, RFTools (Base, Builder, Power, Utility), RS Gauges, Sophisticated Backpacks Digital Storages Expansion, Stellara, TorchMaster, Twilight Forest, TxniLib, XNet
+Absolute AFK Cinema, Absolute Core, Advanced Rocketry, AE2 Crafting Core, Amalgam Lib, Animus, Applied Agristics, ATM x Mystical Agriculture Support, Building Gadgets Extra, CrestofKnowledge, crlib, Cyclic, DespawnTweaks, Distraction Free Recipes, Drippy Loading Screen, Ender IO Conduit Optimization, FancyMenu, Flux Networks, Hostile Neural Networks, HPS Lib, Illager Structures, Jungle Treehouse Village, Just Enough Oritech, LimaCore, LTXI, McJtyLib, Mystical Customization, OpenBlocks, OpenUI, PacketWeave, Papyrus, Rampart, Rats, Re:Avaritia, Redirected, Replication, Resourceful Lib, RFTools (Base, Builder, Power, Utility), RS Gauges, Sophisticated Backpacks Digital Storages Expansion, Stellara, TorchMaster, Twilight Forest, TxniLib, XNet
 
 ### Mods removed
-Better FPS Distance, Colossal Reactors, Dark Loading Screen, FerriteCore, Hats, Iska Lib, Mob Flow Utilities, Stellaris, Storage Organizer, SuperMartijn642 Config Lib, TT20
+ArmorPlus, Better FPS Distance, Colossal Reactors, Dark Loading Screen, FerriteCore, Hats, Iska Lib, Mob Flow Utilities, Stellaris, Storage Organizer, SuperMartijn642 Config Lib, TT20
 
 Many other mods were updated. The full list is in [MODS.txt](MODS.txt).
 
